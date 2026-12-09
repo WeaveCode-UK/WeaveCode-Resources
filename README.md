@@ -16,6 +16,7 @@ The first collection accompanies the WeaveCode articles. Each resource will have
 | 04 — Website evaluation with AI | [WeaveCode Website Auditor](skills/weavecode-website-auditor/README.md) | AI agent skill | Planned |
 | 05 — VPS infrastructure and deployment | [WeaveCode VPS Starter Kit](frameworks/vps-starter-kit/README.md) | Infrastructure framework | Planned |
 | 06 — AI agent pipelines | [WeaveCode Agent Pipeline Starter Kit](frameworks/agent-pipeline-starter-kit/README.md) | Agent orchestration framework | Planned |
+| 07 — Git, GitHub and CI/CD | [WeaveCode Git & CI/CD Starter Kit](frameworks/git-cicd-starter-kit/README.md) | Version control and CI/CD framework | Planned |
 
 These are catalogue entries, not released resources. Individual download links will be added when the resources are approved and released.
 
