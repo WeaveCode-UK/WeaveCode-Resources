@@ -8,13 +8,14 @@ Free educational resources, AI agent skills, engineering frameworks, templates a
 
 The first collection accompanies the WeaveCode articles. Each resource will have its own documentation, version and independent download link.
 
-| Resource | Category | Status |
-| --- | --- | --- |
-| [WeaveCode Skill Builder](skills/weavecode-skill-builder/README.md) | AI agent skill | Planned |
-| [WeaveCode Business Technology Assessment](templates/business-technology-assessment/README.md) | Business assessment | Planned |
-| [WeaveCode AI Engineering Starter Kit](frameworks/ai-engineering-starter-kit/README.md) | Engineering framework | Planned |
-| [WeaveCode Website Auditor](skills/weavecode-website-auditor/README.md) | AI agent skill | Planned |
-| [WeaveCode VPS Starter Kit](frameworks/vps-starter-kit/README.md) | Infrastructure framework | Planned |
+| Article | Resource | Category | Status |
+| --- | --- | --- | --- |
+| 01 — AI skills | [WeaveCode Skill Builder](skills/weavecode-skill-builder/README.md) | AI agent skill | Planned |
+| 02 — Technology partnership | [WeaveCode Business Technology Assessment](templates/business-technology-assessment/README.md) | Business assessment | Planned |
+| 03 — AI-assisted software engineering | [WeaveCode AI Engineering Starter Kit](frameworks/ai-engineering-starter-kit/README.md) | Engineering framework | Planned |
+| 04 — Website evaluation with AI | [WeaveCode Website Auditor](skills/weavecode-website-auditor/README.md) | AI agent skill | Planned |
+| 05 — VPS infrastructure and deployment | [WeaveCode VPS Starter Kit](frameworks/vps-starter-kit/README.md) | Infrastructure framework | Planned |
+| 06 — AI agent pipelines | [WeaveCode Agent Pipeline Starter Kit](frameworks/agent-pipeline-starter-kit/README.md) | Agent orchestration framework | Planned |
 
 These are catalogue entries, not released resources. Individual download links will be added when the resources are approved and released.
 
