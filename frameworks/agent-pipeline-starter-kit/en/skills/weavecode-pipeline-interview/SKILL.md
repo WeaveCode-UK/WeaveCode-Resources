@@ -10,3 +10,7 @@ Hear the entire request before turning ideas into requirements. Record the probl
 For each requirement, assign a stable identifier, record the decision source and describe input, expected outcome and exception. Include a boundary case. Use fictional examples in place of personal data.
 
 Deliver confirmed rules in a table, exclusions and unresolved questions with owners. Separate suggestions from facts and confirm your interpretation with the decision maker. Identify work that should wait for an answer.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

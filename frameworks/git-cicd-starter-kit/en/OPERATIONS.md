@@ -27,3 +27,5 @@
 - [ ] Deployment ___ · time ___ · functional test ___ · errors, latency and observation window ___.
 
 If threshold ___ is exceeded, pause the rollout. Record impact, preserve evidence and notify ___. The owner decides whether to return to a known artifact, open a corrective PR or run an approved data recovery. Reconcile recent transactions before restoring data. Recheck the user journey and record outcome, time and recurrence prevention.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

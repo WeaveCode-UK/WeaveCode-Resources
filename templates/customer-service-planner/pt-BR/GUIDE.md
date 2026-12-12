@@ -6,9 +6,13 @@ Escolha um pedido de atendimento. Registre a condição que precisa ser preserva
 
 ## Confira o exemplo
 
-1. Carregue a instalação de quinta. Para aceitar a troca, a equipe precisa terminar antes do meio-dia de sexta. A identidade ainda precisa de conferência. O resultado inicial exige revisão humana.
+1. Carregue a instalação de quinta. Para aceitar a troca, a equipe precisa terminar até o meio-dia de sexta, inclusive. A identidade ainda precisa de conferência. O resultado inicial exige revisão humana.
 2. Simule a existência de um procedimento de identificação marcando a última opção. A ferramenta passa a propor um ensaio. Marcar uma caixa não verifica a identidade de ninguém.
 3. No ambiente de demonstração, deixe livre apenas meia hora na sexta para uma instalação de duas horas. A reserva original deve continuar válida. Repita o pedido por áudio e ligue. Um único responsável deve encontrar a condição e o compromisso original.
 4. Apague a fonte da informação. Confira se a ferramenta volta a pedir revisão humana.
 
 Registre o resultado de cada teste, o que o cliente ouviu e quem dará o retorno. Esta ferramenta gera um roteiro para sua equipe. Não acessa conversas, centrais telefônicas ou agendas.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

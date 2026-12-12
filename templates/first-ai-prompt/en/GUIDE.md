@@ -12,3 +12,7 @@ Pick an outcome you can verify. This tool assembles your input into a request fo
 4. Edit a field. The tool requires a fresh check before you copy or download. The text file contains only the request.
 
 Try comparing offers, mapping a process or learning a concept. Give both offers against the same criteria. Check that missing information stays distinct from confirmed facts.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

@@ -33,3 +33,5 @@ Registre a prova de cada conclusão. Para qualquer campo sem evidência, use `nu
 - [ ] Executar um pedido sintético. Conferir quantidade, arquivo relacionado e horário.
 - [ ] Comparar erros e latência com o limite definido. Reverter pelo plano aprovado se necessário.
 - [ ] Confirmar dados e alertas novamente. Registrar resultado ___ e próxima revisão ___.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

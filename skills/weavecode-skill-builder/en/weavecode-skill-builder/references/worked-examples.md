@@ -45,3 +45,5 @@ The correction includes £500. The definition of an urgent purchase is still mis
 | £500, one quote, routine purchase | Request a second quote. |
 | £499.99, one quote, routine purchase | State that the two-quote threshold does not apply. Leave approval to the buyer. |
 | £780, urgent | Record the open point and ask the manager for a decision. |
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

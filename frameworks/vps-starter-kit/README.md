@@ -1,6 +1,6 @@
 # WeaveCode VPS Starter Kit
 
-**05 · 1.0.0-rc.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0-rc.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**05 · 1.0.0** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
 
 ## Infraestrutura e deploy
 
@@ -8,7 +8,7 @@ Revise evidências de operação e recuperação com um diagnóstico local em JS
 
 **Verificação** — O exemplo inclui três pendências intencionais. O exercício funciona sem acesso a uma VPS real.
 
-Prévia pública para avaliação. [Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
+[Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
 ## Infrastructure and deployment
 
@@ -16,4 +16,8 @@ Review operations and recovery evidence with a local JSON check. Extract the ZIP
 
 **Check** — The exercise includes three deliberate gaps. You can run it without access to a live server.
 
-Public preview for evaluation. [Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)
+[Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

@@ -24,3 +24,5 @@ Copy this file for each task. Mark missing evidence as pending. Redact any real 
 - Business acceptance and evidence —
 - Release decision, owner and date —
 - Signal to reverse the change and person to confirm recovery —
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

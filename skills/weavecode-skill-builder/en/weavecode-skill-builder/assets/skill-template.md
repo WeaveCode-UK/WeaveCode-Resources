@@ -39,3 +39,5 @@ Use [fields and format]. Separate customer-facing text from internal notes.
 ```
 
 Remove anything irrelevant. Where there is a threshold, define what happens **exactly** at that threshold.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

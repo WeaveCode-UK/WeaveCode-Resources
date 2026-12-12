@@ -31,3 +31,5 @@ Forneça só a primeira coluna e confira a análise com as demais.
 | E2 isolada | Priorizar o atrito e descrever o caminho alternativo observado. | Alegar que nenhum cliente consegue avançar. |
 | E3 isolada | Solicitar evidência de recebimento. | Afirmar entrega ou perda do pedido. |
 | Nenhuma captura, endereço ou relato | Pedir tarefa e material mínimo. | Criar uma nota numérica para o site. |
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

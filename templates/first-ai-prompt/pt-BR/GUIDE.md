@@ -12,3 +12,7 @@ Escolha um resultado que você saiba conferir. A ferramenta combina suas informa
 4. Edite um campo. A ferramenta exige nova conferência antes de copiar ou baixar. O arquivo de texto contém apenas o pedido.
 
 Experimente também comparar propostas, organizar uma rotina ou aprender um conceito. Ao comparar duas propostas, forneça as duas sob os mesmos critérios. Veja se a resposta separa as lacunas de informação dos fatos conhecidos.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

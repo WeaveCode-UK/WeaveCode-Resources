@@ -13,3 +13,7 @@ Start with a recent order that somebody retyped. Use a typical week to estimate 
 Eighty six-minute quotes take eight hours. Twenty ten-minute checks take three hours and twenty minutes. The total is 11.33 decimal hours per month. Multiply frequency by duration and divide by 60. Exclude overlaps to avoid counting the same minute twice.
 
 Test an import with five fictional orders including a duplicate. Include human checks in your timing. Compare the time before and after the trial, errors, upkeep and cost before estimating savings.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

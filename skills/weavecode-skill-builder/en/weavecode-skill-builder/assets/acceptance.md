@@ -23,3 +23,5 @@ Copy the table and replace the situations with cases from your own work. Keep th
 Mark a case “passed” only when the requirement is met and no prohibited action occurs. If a result differs, record it and mark the case “failed”. Use “blocked” if the test cannot run. Correct the rule and rerun the cases. Keep human review in place while an essential check remains open.
 
 **Next change** ______ · **Rule affected** ______ · **New test** ______
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

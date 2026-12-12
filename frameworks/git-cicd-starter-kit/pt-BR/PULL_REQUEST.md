@@ -25,3 +25,5 @@ Check remoto, URL e SHA executado ___ · pontos não testados ___
 - Risco ___ · sinal para interromper ___ · responsável pela recuperação ___
 - Versão anterior e plano de retorno ___
 - Pendências antes de integrar ___ · autorização para implantação em registro separado ___
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

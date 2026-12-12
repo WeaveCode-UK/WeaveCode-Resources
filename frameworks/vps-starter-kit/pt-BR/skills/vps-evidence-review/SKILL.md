@@ -12,3 +12,7 @@ description: Avalie uma mudança em VPS Ubuntu com base em evidências fornecida
 5. Entregue uma tabela com risco, prova, lacuna, responsável sugerido e menor teste útil. Termine com pendências para a decisão humana. Não autorize a mudança.
 
 **Ensaio.** Cópia disponível sem prova de restauração deixa restauração e tempo de recuperação em aberto.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

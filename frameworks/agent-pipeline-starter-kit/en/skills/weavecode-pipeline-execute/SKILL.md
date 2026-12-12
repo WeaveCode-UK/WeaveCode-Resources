@@ -10,3 +10,7 @@ Confirm ID, base, existing edits, integrated dependencies, allowed files, checks
 Reproduce the problem where possible. Make the smallest in-scope change. If another file or broader contract is needed, stop and record the reason for the orchestrator. Near the context limit, save a handover including outstanding checks.
 
 Inspect new files, the diff and regression checks. For each criterion return the input, expected result, observation, revision, command or manual step and redacted evidence. Declare skipped checks. Hand over to a fresh review session. Leave approval, integration and deployment to their respective owners.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

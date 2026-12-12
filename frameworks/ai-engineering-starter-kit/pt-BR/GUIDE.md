@@ -46,3 +46,7 @@ Para consultar a solução de referência, execute `python3 -B lab/verify.py sol
 ## 5. Entregue algo que o responsável consiga conferir
 
 Preencha o [registro](RECORD.md). Num sistema real, peça que a loja simule os três orçamentos no ambiente de teste e veja também o valor na confirmação. Se a tela mostrar outro preço, reabra o caso. O exercício verifica uma função. A tela, a cobrança e a autorização para publicar dependem de verificações próprias.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

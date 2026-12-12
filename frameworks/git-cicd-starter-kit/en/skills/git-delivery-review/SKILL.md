@@ -12,3 +12,7 @@ description: Check Git and GitHub change readiness when reviewing a PR, diagnosi
 5. Report recommended decision, evidence, gap and next action per stage. Mark a check as passed only with matching results.
 
 **Exercise.** Four local tests pass while a required remote check is queued. Record local success and pending integration.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

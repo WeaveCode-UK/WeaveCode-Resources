@@ -1,3 +1,4 @@
+# Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0
 """Synthetic calendar rule in minutes after midnight."""
 
 

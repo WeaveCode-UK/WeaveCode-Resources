@@ -25,3 +25,5 @@ Remote check, URL and tested SHA ___ · untested areas ___
 - Risk ___ · stop signal ___ · recovery owner ___
 - Previous version and return plan ___
 - Remaining integration conditions ___ · separate deployment authorisation record ___
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

@@ -3,190 +3,360 @@
     "article": "01",
     "slug": "skills-de-ia",
     "name": "WeaveCode Skill Builder",
-    "version": "1.0.0-rc.1",
-    "status": "preview",
+    "version": "1.0.0",
+    "status": "published",
     "languages": [
       "pt-BR",
       "en"
     ],
     "format": "skill",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/skills/weavecode-skill-builder",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.0-rc.1.zip",
-    "sha256": "321207493f4713a1f93e3ac7f06a2238d29346ae1e6aabf11d09265793cabf57",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.0.zip",
+    "sha256": "dc2f467af03ff538d92c5993affb76458d00c3a6f044dba49f83f129c5c5b34a",
+    "bytes": 22111,
     "description": {
       "pt-BR": "Converta uma explicação por voz ou texto em uma skill com critérios de aceite.",
       "en": "Turn a spoken or written explanation into an agent skill with acceptance checks."
+    },
+    "guide": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-skill-builder/pt-BR/GUIDE.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-skill-builder/en/GUIDE.md"
+    },
+    "credit": "WeaveCode",
+    "license": "SUL-1.0",
+    "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
+    "cta": {
+      "pt-BR": {
+        "title": "Crie sua primeira skill a partir de uma conversa",
+        "body": "Escolha uma tarefa que você já explicou duas vezes. Conte ao agente como resolve o caso mais difícil e use a ficha de testes para descobrir se faltou alguma regra.",
+        "button": "Baixar o criador de skills",
+        "instructions": "Use em um chat de IA ou em um aplicativo compatível com skills.",
+        "placement": "before-references"
+      }
     }
   },
   {
     "article": "02",
     "slug": "parceria-tecnologica",
     "name": "WeaveCode Business Technology Assessment",
-    "version": "1.0.0-rc.1",
-    "status": "preview",
+    "version": "1.0.0",
+    "status": "published",
     "languages": [
       "pt-BR",
       "en"
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/business-technology-assessment",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.0-rc.1.zip",
-    "sha256": "f7aba60444f8bfcfa21c3811b1b98c0618033b93dd2bcfa76d8ad1d542d9dbf5",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.0.zip",
+    "sha256": "7631a4197fb36164ecd64481031a5d5b2ccb7e3f21e9efbd28ccde22c3c18472",
+    "bytes": 13947,
     "description": {
       "pt-BR": "Compare o tempo gasto em três rotinas e escolha uma melhoria para experimentar.",
       "en": "Compare three workloads and pick one improvement to try."
+    },
+    "guide": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/business-technology-assessment/pt-BR/GUIDE.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/business-technology-assessment/en/GUIDE.md"
+    },
+    "credit": "WeaveCode",
+    "license": "SUL-1.0",
+    "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
+    "cta": {
+      "pt-BR": {
+        "title": "Qual rotina ocupa mais tempo na sua empresa?",
+        "body": "Compare até três tarefas pelo número de vezes que se repetem e pelos minutos gastos em cada uma. O resultado mostra a carga mensal e sugere um teste para a primeira melhoria.",
+        "button": "Baixar o diagnóstico de rotinas",
+        "instructions": "Abra index.html no navegador. Funciona offline.",
+        "placement": "end"
+      }
     }
   },
   {
     "article": "03",
     "slug": "evolucao-ia-na-programacao",
     "name": "WeaveCode AI Engineering Starter Kit",
-    "version": "1.0.0-rc.1",
-    "status": "preview",
+    "version": "1.0.0",
+    "status": "published",
     "languages": [
       "pt-BR",
       "en"
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/ai-engineering-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.0-rc.1.zip",
-    "sha256": "2b762a80deb1f6fdddc5703135bbc4b863d63e8ad2df18d3713844a3ff85fe93",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.0.zip",
+    "sha256": "7efb57e8f7c382a52acdab1a13c671e49b7a8c55b22bf1547715c8203d4f9b6c",
+    "bytes": 22187,
     "description": {
       "pt-BR": "Planeje, implemente e revise uma regra de frete com nove testes.",
       "en": "Plan, implement and review a delivery rule with nine tests."
+    },
+    "guide": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/ai-engineering-starter-kit/pt-BR/GUIDE.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/ai-engineering-starter-kit/en/GUIDE.md"
+    },
+    "credit": "WeaveCode",
+    "license": "SUL-1.0",
+    "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
+    "cta": {
+      "pt-BR": {
+        "title": "Frete grátis a partir de R$ 500 inclui R$ 500?",
+        "body": "A loja prometeu frete grátis, mas o carrinho ainda cobra R$ 15 no limite da oferta. Use o exemplo para pedir uma correção à IA e conferir a entrega com nove testes.",
+        "button": "Baixar o exercício de frete",
+        "instructions": "O roteiro pode ser lido sem instalar nada. O exercício usa Python 3.9 ou superior.",
+        "placement": "end"
+      }
     }
   },
   {
     "article": "04",
     "slug": "avaliar-site-com-ia",
     "name": "WeaveCode Website Auditor",
-    "version": "1.0.0-rc.1",
-    "status": "preview",
+    "version": "1.0.0",
+    "status": "published",
     "languages": [
       "pt-BR",
       "en"
     ],
     "format": "skill",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/skills/weavecode-website-auditor",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.0-rc.1.zip",
-    "sha256": "09bd5cded2f407e9d1a42a7b051da3dd7700c4139bcec24a4b0ced64b208cb87",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.0.zip",
+    "sha256": "4a63e70a7f0c25cbf060894a5c1b433a42d9a91d4ba05eb7f9689f476b870c4c",
+    "bytes": 22728,
     "description": {
       "pt-BR": "Avalie a navegação e a jornada de contato e entregue um relatório com evidências.",
       "en": "Review navigation and contact journeys and produce an evidence-based report."
+    },
+    "guide": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-website-auditor/pt-BR/GUIDE.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-website-auditor/en/GUIDE.md"
+    },
+    "credit": "WeaveCode",
+    "license": "SUL-1.0",
+    "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
+    "cta": {
+      "pt-BR": {
+        "title": "Seu cliente consegue pedir um orçamento pelo celular?",
+        "body": "Percorra o site como se fosse a primeira visita. A lista de verificação e o modelo de relatório ajudam a separar os obstáculos que você viu do que ainda precisa testar com a equipe.",
+        "button": "Baixar o auditor de sites",
+        "instructions": "Use a lista manualmente ou leve a skill ao seu agente de IA.",
+        "placement": "before-references"
+      }
     }
   },
   {
     "article": "05",
     "slug": "infraestrutura-vps-deploy-com-ia",
     "name": "WeaveCode VPS Starter Kit",
-    "version": "1.0.0-rc.1",
-    "status": "preview",
+    "version": "1.0.0",
+    "status": "published",
     "languages": [
       "pt-BR",
       "en"
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/vps-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0-rc.1.zip",
-    "sha256": "33d4cbff0a0fc3a6af6fd43f89894c812d9e3fbdb9bf282ad2467a1ae63ecb47",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0.zip",
+    "sha256": "6dd72d6d8ac3c743c4cc9071374b4ade53e64cb741a116112dfe3edb18b55872",
+    "bytes": 24968,
     "description": {
       "pt-BR": "Revise evidências de operação e recuperação com um diagnóstico local em JSON.",
       "en": "Review operations and recovery evidence with a local JSON check."
+    },
+    "guide": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/vps-starter-kit/pt-BR/GUIDE.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/vps-starter-kit/en/GUIDE.md"
+    },
+    "credit": "WeaveCode",
+    "license": "SUL-1.0",
+    "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
+    "cta": {
+      "pt-BR": {
+        "title": "O que você conseguiria recuperar se a VPS parasse agora?",
+        "body": "Uma loja aceita perder até uma hora de pedidos, mas a última cópia recuperável tem 90 minutos. Confira o diagnóstico da loja fictícia e depois preencha a ficha da sua operação.",
+        "button": "Baixar o kit de revisão da VPS",
+        "instructions": "O diagnóstico roda localmente com Python 3.9 ou superior, sem acesso ao servidor.",
+        "placement": "before-references"
+      }
     }
   },
   {
     "article": "06",
     "slug": "esteiras-de-agentes-de-ia",
     "name": "WeaveCode Agent Pipeline Starter Kit",
-    "version": "1.0.0-rc.1",
-    "status": "preview",
+    "version": "1.0.0",
+    "status": "published",
     "languages": [
       "pt-BR",
       "en"
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/agent-pipeline-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.0.0-rc.1.zip",
-    "sha256": "0506d29b3b36936616834d1de58d10b924f5c729dfdf4ac681a14be03bb9d13b",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.0.0.zip",
+    "sha256": "c72e84bfba3ea54c91d61d381d7b24d503c6e9f60214a674bbc637f52b8ccf4a",
+    "bytes": 47550,
     "description": {
       "pt-BR": "Coordene seis papéis de IA e verifique escopo, dependências e paralelismo.",
       "en": "Coordinate six AI roles and check scope, dependencies and parallel work."
+    },
+    "guide": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/agent-pipeline-starter-kit/pt-BR/GUIDE.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/agent-pipeline-starter-kit/en/GUIDE.md"
+    },
+    "credit": "WeaveCode",
+    "license": "SUL-1.0",
+    "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
+    "cta": {
+      "pt-BR": {
+        "title": "Quais agentes podem trabalhar ao mesmo tempo?",
+        "body": "Um agente altera o cálculo do frete e outro escreve o aviso no carrinho. Mude uma dependência da matriz e veja quando os dois precisam trabalhar em sequência. O kit inclui seis papéis de agente.",
+        "button": "Baixar a matriz e as seis skills",
+        "instructions": "Use Python 3.9 ou superior para verificar a matriz. O verificador não executa os agentes.",
+        "placement": "before-references"
+      }
     }
   },
   {
     "article": "07",
     "slug": "git-github-cicd",
     "name": "WeaveCode Git & CI/CD Starter Kit",
-    "version": "1.0.0-rc.1",
-    "status": "preview",
+    "version": "1.0.0",
+    "status": "published",
     "languages": [
       "pt-BR",
       "en"
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/git-cicd-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.0-rc.1.zip",
-    "sha256": "b8d18e588a431a3060f7b32af2fdeffee35fe69526b8f8621ad580e3318edb8f",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.0.zip",
+    "sha256": "b41e28443d3d8f8e1c09a4d1599953b92c54381b10380f8e6b788de0ab54470d",
+    "bytes": 24688,
     "description": {
       "pt-BR": "Reproduza uma falha em uma agenda, aplique a correção e ensaie a revisão e a entrega.",
       "en": "Reproduce a booking failure, apply the fix and rehearse review and delivery."
+    },
+    "guide": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/git-cicd-starter-kit/pt-BR/GUIDE.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/git-cicd-starter-kit/en/GUIDE.md"
+    },
+    "credit": "WeaveCode",
+    "license": "SUL-1.0",
+    "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
+    "cta": {
+      "pt-BR": {
+        "title": "Corrija uma falha realista de agenda com Git",
+        "body": "Uma visita começa às 10h, dura duas horas e pode terminar ao meio-dia. Por que a agenda recusa o horário? Reproduza a falha, corrija a regra e confira os quatro testes em uma cópia separada. O kit inclui uma skill de revisão, um modelo de pull request e dois exemplos de workflow.",
+        "button": "Baixar o kit de Git e CI/CD",
+        "instructions": "Use Git 2.28 ou superior e Python 3.9 ou superior. O exercício começa no seu computador.",
+        "placement": "replace-kit-announcement"
+      }
     }
   },
   {
     "article": "08",
     "slug": "atendimento-com-ia",
     "name": "WeaveCode Customer Service Planner",
-    "version": "1.0.0-rc.1",
-    "status": "preview",
+    "version": "1.0.0",
+    "status": "published",
     "languages": [
       "pt-BR",
       "en"
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/customer-service-planner",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.0-rc.1.zip",
-    "sha256": "efe3d5f8186ccff99f6463f7b52a51ae6a6427f8252b36d66476f542d2acc9ae",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.0.zip",
+    "sha256": "6ef7b86b6684a01b34302289d364e4afbe5d8cb2a81eba43cad750d66df06cee",
+    "bytes": 14199,
     "description": {
       "pt-BR": "Monte um roteiro de teste para WhatsApp, site e telefone com passagem para uma pessoa.",
       "en": "Build a test plan for WhatsApp, web and phone with a handover to staff."
+    },
+    "guide": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/customer-service-planner/pt-BR/GUIDE.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/customer-service-planner/en/GUIDE.md"
+    },
+    "credit": "WeaveCode",
+    "license": "SUL-1.0",
+    "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
+    "cta": {
+      "pt-BR": {
+        "title": "O que acontece quando o cliente troca de canal?",
+        "body": "A cliente só quer trocar a visita de quinta se a equipe puder terminar até o meio-dia de sexta. Monte um teste por WhatsApp, site e telefone e confira quem assume o caso se não houver horário.",
+        "button": "Baixar o planejador de atendimento",
+        "instructions": "Abra index.html no navegador. O roteiro funciona offline e não acessa a agenda.",
+        "placement": "end"
+      }
     }
   },
   {
     "article": "09",
     "slug": "voz-como-interface",
     "name": "WeaveCode Voice vs Keyboard",
-    "version": "1.0.0-rc.1",
-    "status": "preview",
+    "version": "1.0.0",
+    "status": "published",
     "languages": [
       "pt-BR",
       "en"
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/voice-vs-keyboard",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.0-rc.1.zip",
-    "sha256": "e7cbf15ee98c05e583eb274507642644fc595b2511884df61fc1b6a06367ed1f",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.0.zip",
+    "sha256": "8ca13297c5a6cbecde5fa0186d8c40ba9a3247114ee53d76a8fc2219869f7ea7",
+    "bytes": 13701,
     "description": {
       "pt-BR": "Cronometre ditado e digitação, incluindo o tempo para revisar e corrigir.",
       "en": "Time dictation and typing, including review and correction."
+    },
+    "guide": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/voice-vs-keyboard/pt-BR/GUIDE.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/voice-vs-keyboard/en/GUIDE.md"
+    },
+    "credit": "WeaveCode",
+    "license": "SUL-1.0",
+    "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
+    "cta": {
+      "pt-BR": {
+        "title": "Ditar ainda é mais rápido depois das correções?",
+        "body": "Cronometre o pedido e a revisão em cada método. Inclua o tempo para corrigir um nome, uma data ou um “não” que ficou de fora. Compare os totais quando os dois pedidos estiverem certos.",
+        "button": "Baixar o comparador de voz e teclado",
+        "instructions": "Abra index.html no navegador. Use o ditado do seu aplicativo. O comparador não grava áudio.",
+        "placement": "end"
+      }
     }
   },
   {
     "article": "10",
     "slug": "descomplicando-ia-para-iniciantes",
     "name": "WeaveCode First AI Prompt",
-    "version": "1.0.0-rc.1",
-    "status": "preview",
+    "version": "1.0.0",
+    "status": "published",
     "languages": [
       "pt-BR",
       "en"
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/first-ai-prompt",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-1.0.0-rc.1.zip",
-    "sha256": "bbd9acb50bb0af05216dc5b13dba416314102b74e32cf75414c7f71b9f039245",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-1.0.0.zip",
+    "sha256": "666dda7fe86737b792427a283909f40ef706d2828d9bda5088c4559a80260573",
+    "bytes": 13663,
     "description": {
       "pt-BR": "Transforme uma tarefa em um pedido pronto para revisar e levar ao seu chat.",
       "en": "Turn a task into a prompt you can review and take to your chat."
+    },
+    "guide": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/first-ai-prompt/pt-BR/GUIDE.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/first-ai-prompt/en/GUIDE.md"
+    },
+    "credit": "WeaveCode",
+    "license": "SUL-1.0",
+    "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
+    "cta": {
+      "pt-BR": {
+        "title": "Monte seu primeiro pedido para uma IA",
+        "body": "Refaça o teste da confeitaria com o exemplo preenchido. Confira se a resposta respeita o preço de R$ 180, o horário de fechamento e a necessidade de consultar a agenda. Depois, troque a encomenda por uma tarefa sua.",
+        "button": "Baixar o guia interativo de prompts",
+        "instructions": "Abra index.html no navegador. Só você decide se quer copiar o pedido para um chat.",
+        "placement": "end"
+      }
     }
   }
 ]

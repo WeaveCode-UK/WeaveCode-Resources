@@ -31,3 +31,7 @@ Cover clarity, navigation, mobile use, contact, performance, accessibility and v
 Use the [report template](assets/report.md). Return up to three priority actions with evidence, a suggested change, a proposed owner and an acceptance test. If there are no confirmed issues, report the limits and next useful test. Avoid inventing findings to fill the list. Phrase hypotheses conditionally. On a follow-up, repeat the original steps and mark the result as resolved, persists or inconclusive.
 
 See the [example and calibration cases](references/worked-examples.md) for how to match claims to evidence.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

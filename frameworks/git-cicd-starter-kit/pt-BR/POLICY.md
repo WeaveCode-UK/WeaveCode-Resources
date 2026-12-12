@@ -18,3 +18,5 @@ Copie, adapte e mantenha a versão acordada no projeto.
 - [ ] Revisar os acessos e as exceções em ___.
 
 Prefira permissões mínimas e runners descartáveis. Em runners próprios use ambientes isolados sem credenciais permanentes, com descarte entre execuções. Evite código de origem não confiável em máquinas internas. Para PRs externas use verificações sem segredos e sem privilégios de escrita.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

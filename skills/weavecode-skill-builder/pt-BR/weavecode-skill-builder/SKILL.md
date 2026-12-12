@@ -31,3 +31,7 @@ Se os anexos não estiverem acessíveis, siga esta estrutura no próprio chat. S
 Procure referências vagas como “faça como da última vez”, dados privados, decisões escondidas no exemplo, contradições, permissões implícitas e campos sem preenchimento. Troque cada lacuna por uma pergunta ou regra de parada. Se houver pedido de revisão, preserve os trechos úteis, explique qual teste motivou cada ajuste e reaplique os casos anteriores.
 
 Consulte os [exemplos](references/worked-examples.md) para calibrar a profundidade. Entregue o texto completo dos arquivos quando não puder criá-los. Distinga teste proposto, simulação no chat e execução observada.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

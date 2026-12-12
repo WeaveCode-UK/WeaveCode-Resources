@@ -40,3 +40,7 @@ Exit code 0 means the supplied evidence has no open items. 1 indicates a failure
 Share only the redacted worksheet. Use the [evidence skill](skills/vps-evidence-review/SKILL.md) to identify gaps or the [restore skill](skills/vps-restore-drill/SKILL.md) to prepare a recovery exercise. Paste the instructions into an agent or use the skill folder in a compatible tool. Ask for a read-only plan.
 
 Review one version at a time. Reassess the evidence whenever the image, provider or backup strategy changes.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

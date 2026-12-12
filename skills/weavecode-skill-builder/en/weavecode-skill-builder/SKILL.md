@@ -31,3 +31,7 @@ If the supporting files are unavailable, follow the same structure directly in c
 Look for vague references such as “as we did last time”, private information, decisions hidden in examples, conflicting rules, implied permission and unfilled fields. Resolve gaps through questions or explicit stopping conditions. When revising a skill, preserve useful parts, explain which test justified each change and rerun previous cases.
 
 See the [examples](references/worked-examples.md) for the expected level of detail. Provide complete file contents if you cannot create files. Distinguish a proposed test from a chat simulation or an observed run.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

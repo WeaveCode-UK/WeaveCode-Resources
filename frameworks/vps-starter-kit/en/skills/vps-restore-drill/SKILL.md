@@ -12,3 +12,7 @@ description: Prepare a database and file recovery exercise when planning or asse
 5. Return timings, targets, differences, record counts, attachments, gaps and next owner. Separate estimates from measurements.
 
 **Example.** Recovery point 08:30, incident 10:00, first transaction 10:42. Potential loss is 90 minutes and downtime is 42 minutes. With 60-minute targets the loss exceeds its limit by 30.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

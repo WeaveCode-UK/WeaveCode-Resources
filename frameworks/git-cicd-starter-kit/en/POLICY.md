@@ -18,3 +18,5 @@ Copy and adapt this template. Keep the agreed version in the project.
 - [ ] Review access and exceptions on ___.
 
 Prefer minimal permissions and disposable runners. Isolate self-hosted runners, avoid persistent credentials and discard the environment between runs. Keep untrusted code off internal machines. Run external PR checks without secrets or write privileges.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

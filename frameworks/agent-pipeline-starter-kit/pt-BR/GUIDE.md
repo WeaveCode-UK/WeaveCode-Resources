@@ -56,3 +56,7 @@ Para uma edição pequena com regra estável, experimente um modelo econômico j
 Copie o [registro de execução e auditoria](RECORD.md) por tarefa. Só o orquestrador consolida o estado geral. Salve as evidências em local de acesso autorizado. Para retomar, confira a base, a revisão atual, o último parecer e as dependências antes de liberar o próximo grupo.
 
 Suponha que B calcule R$ 15 de frete para R$ 500 exatos. O auditor devolve B com a entrada e o valor observado. C pode avançar se continuar independente. D aguarda B corrigido, auditado de novo e integrado junto com C. Ao retomar, confira os totais esperados de R$ 514,99, R$ 500,00 e R$ 500,01 para os três subtotais da matriz. A queda no primeiro limite explica por que vale conferir o carrinho inteiro.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

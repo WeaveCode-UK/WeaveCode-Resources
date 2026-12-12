@@ -12,3 +12,7 @@ description: Confira a prontidão de uma mudança de software no Git e no GitHub
 5. Apresente por etapa a decisão recomendada, prova, lacuna e próxima ação. Evite afirmar que um check passou sem resultado associado.
 
 **Exercício.** Quatro testes locais passam e o check obrigatório ainda está na fila. Registre sucesso local e integração pendente.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

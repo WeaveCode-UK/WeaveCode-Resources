@@ -42,3 +42,5 @@ Tick completed checks and record what happened. If access or evidence is missing
 
 - [ ] Compare the service name, terms, opening hours and next action across home, service and contact pages. Record only relevant inconsistencies.
 - [ ] Explain what a proposed change would solve for the visitor. Keep stylistic preferences separate from observed difficulties.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

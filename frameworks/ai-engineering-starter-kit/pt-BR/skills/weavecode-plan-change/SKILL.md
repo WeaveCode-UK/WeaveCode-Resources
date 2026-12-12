@@ -10,3 +10,7 @@ description: Transformar um pedido de negócio, relato de erro ou mudança de re
 3. Examine apenas o material autorizado. Localize o possível ponto de mudança e suas dependências. Identifique hipóteses. Preserve o sistema como está.
 4. Monte uma tabela com entrada, resultado observável e motivo. Cubra o caso relatado, um vizinho, uma entrada rejeitada e um comportamento a preservar. Diga como reproduzir cada caso.
 5. Liste arquivos permitidos, exclusões, passos mínimos de edição, um comando ou verificação manual, como desfazer e quando parar. Termine com uma instrução curta para quem vai implementar devolver a diferença e as evidências. Distinga testes propostos dos executados.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

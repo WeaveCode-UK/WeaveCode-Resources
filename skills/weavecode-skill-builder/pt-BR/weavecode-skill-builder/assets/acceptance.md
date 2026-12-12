@@ -23,3 +23,5 @@ Copie a tabela. Troque as perguntas da primeira coluna por casos da sua operaç�
 Marque “passou” apenas se o requisito aparecer e a ação proibida estiver ausente. Marque “falhou” em caso de divergência e registre a resposta. Use “bloqueado” se não puder testar. Corrija a regra responsável e repita os casos. Enquanto faltar uma verificação essencial, mantenha revisão humana.
 
 **Próximo ajuste** ______ · **Regra afetada** ______ · **Novo teste** ______
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

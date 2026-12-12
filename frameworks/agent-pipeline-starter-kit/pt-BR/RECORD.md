@@ -40,3 +40,5 @@ Use uma cópia por tarefa. Preserve as transições anteriores ao registrar uma 
 - [ ] A verificação após publicação tem responsável, observação e decisão registrada.
 
 Marque uma etapa como pendente ou sem aplicação, com motivo, se não houver evidência para concluí-la. Um pull request aberto ainda pode estar aguardando revisão.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

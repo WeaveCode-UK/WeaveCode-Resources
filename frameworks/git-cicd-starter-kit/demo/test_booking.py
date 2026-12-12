@@ -1,3 +1,4 @@
+# Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0
 import unittest
 
 from booking import fits

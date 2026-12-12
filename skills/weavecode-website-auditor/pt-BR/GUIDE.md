@@ -24,3 +24,7 @@ Se o agente não tiver navegador, faça o percurso você mesmo com a lista. Anot
 Escolha o primeiro obstáculo comprovado. Dê a uma pessoa a tarefa de corrigi-lo e a outra a de repetir o percurso nas mesmas condições. Havendo dúvida sobre a chegada de um pedido, combine uma simulação autorizada em ambiente de teste e peça à equipe que procure a referência fictícia. Apague dados de teste conforme o processo da empresa.
 
 Veja [um relatório de exemplo e casos para testar a análise](weavecode-website-auditor/references/worked-examples.md).
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

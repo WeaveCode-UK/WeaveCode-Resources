@@ -31,3 +31,7 @@ Avalie clareza, navegação, celular, contato, desempenho, acessibilidade e cons
 Use o [modelo de relatório](assets/report.md). Entregue até três ações prioritárias com evidência, mudança sugerida, responsável proposto e teste de aceite. Se não houver achados comprovados, declare os limites e o próximo teste útil. Evite inventar problemas para preencher a lista. Registre hipóteses com linguagem condicional. Em revisões, repita os passos originais e classifique o resultado como resolvido, persiste ou inconclusivo.
 
 Consulte o [exemplo e os casos de calibração](references/worked-examples.md) para decidir o que uma evidência permite afirmar.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

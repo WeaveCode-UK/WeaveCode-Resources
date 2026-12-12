@@ -13,3 +13,7 @@ Faça dois pedidos de dificuldade parecida. Dite um no aplicativo que costuma us
 A digitação leva 55 + 5 = 60 segundos. O ditado leva 25 + 20 = 45 segundos. A diferença de 15 segundos é 25% do tempo do teclado. O cálculo usa o valor absoluto da diferença sobre o total do teclado. Se a voz for mais lenta, o relatório informa a vantagem do teclado com a mesma base.
 
 Se o celular suspender a página, confira o tempo com um relógio e ajuste o registro manualmente. Compare condições semelhantes, inclusive o uso de atalhos.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

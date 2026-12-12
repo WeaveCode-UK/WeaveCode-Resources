@@ -1,3 +1,4 @@
+# Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0
 """Check the local teaching example with the old or requested business rule."""
 
 from argparse import ArgumentParser

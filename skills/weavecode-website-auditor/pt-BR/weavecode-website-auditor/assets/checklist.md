@@ -42,3 +42,5 @@ Marque cada verificação concluída e registre o resultado ao lado. Onde faltar
 
 - [ ] Compare nome do serviço, condições, horário e ação entre a página inicial, o serviço e o contato. Transcreva somente as divergências relevantes.
 - [ ] Aponte o que uma mudança resolve para o visitante. Separe preferências de estilo das dificuldades observadas.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

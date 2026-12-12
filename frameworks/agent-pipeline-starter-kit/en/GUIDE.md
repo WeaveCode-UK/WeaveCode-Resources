@@ -56,3 +56,7 @@ For a small edit with a stable rule, try a lower-cost model already evaluated on
 Copy the [execution and audit record](RECORD.md) per task. Only the orchestrator updates the overall state. Store evidence in an authorised location. When resuming, confirm the base, current revision, latest review and dependency status before starting another group.
 
 Suppose B charges $15 delivery at exactly $500. The auditor sends B back with the input and observed result. C can progress if it remains independent. D waits for B to be corrected, reviewed again and integrated alongside C. On resumption, check for totals of $514.99, $500.00 and $500.01 across the three subtotals in the matrix. The drop at the threshold is a useful reason to check the whole basket.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

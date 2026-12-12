@@ -76,3 +76,7 @@ To delegate a review, supply the [review skill](skills/git-delivery-review/SKILL
 ## Documentation
 
 [Git](https://git-scm.com/downloads/) · [Worktrees](https://git-scm.com/docs/git-worktree) · [GitHub CLI](https://cli.github.com/manual/gh_auth_login) · [GitHub Actions](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax) · [Actions security](https://docs.github.com/en/actions/reference/security/secure-use) · [Branch protection](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) · [actions/checkout v6.0.2](https://github.com/actions/checkout/releases/tag/v6.0.2)
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

@@ -31,3 +31,5 @@ Supply only the first column and check the analysis against the remaining two.
 | E2 alone | Prioritise the friction and describe the workaround observed. | Claiming no customer can proceed. |
 | E3 alone | Request proof of receipt. | Claiming the enquiry arrived or was lost. |
 | No screenshots, address or account | Ask for the task and the minimum material. | Inventing a numeric rating for the site. |
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

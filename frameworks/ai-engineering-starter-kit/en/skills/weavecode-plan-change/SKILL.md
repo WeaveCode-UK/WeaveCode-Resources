@@ -10,3 +10,7 @@ description: Turn a business request, bug report or new rule into a minimal engi
 3. Inspect only authorised materials. Trace the likely point of change and dependencies. Label unconfirmed details as assumptions. Keep the system unchanged.
 4. Provide a table of input, expected observable result and reason. Cover the reported case, a neighbour, a rejected input and existing behaviour to protect. Define how to reproduce each case.
 5. List permitted files, exclusions, a small edit plan, a verification command or manual check, an undo step and a condition to pause. Finish with a short instruction for an implementer to return a diff and evidence. Separate proposed tests from completed tests.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

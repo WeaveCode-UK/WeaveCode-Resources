@@ -13,3 +13,7 @@ Pense no último pedido que alguém precisou copiar de uma ferramenta para outra
 Oitenta orçamentos de seis minutos ocupam oito horas. Vinte conferências de dez minutos ocupam três horas e vinte minutos. O total é 11,33 horas decimais por mês. A carga é calculada multiplicando frequência por duração e dividindo por 60. Exclua sobreposições para evitar contar o mesmo minuto duas vezes.
 
 Separe cinco pedidos fictícios, incluindo um repetido. Teste a importação sugerida. Cronometre também a conferência. Para avaliar a economia, compare o tempo antes e depois e registre erros, esforço de manutenção e custo da solução.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

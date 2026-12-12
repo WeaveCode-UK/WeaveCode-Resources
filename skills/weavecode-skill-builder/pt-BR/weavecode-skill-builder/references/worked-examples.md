@@ -45,3 +45,5 @@ A correção inclui o limite de R$ 500. Ainda falta saber o que caracteriza urg�
 | R$ 500, uma cotação, compra regular | Solicitar a segunda cotação. |
 | R$ 499,99, uma cotação, compra regular | Informar que o limite de duas cotações não se aplica. Não aprovar a compra. |
 | R$ 780, urgente | Registrar a pendência e pedir decisão da gerente. |
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

@@ -23,3 +23,7 @@ Ask for the new `SKILL.md` file and a separate test sheet. Keep the first file i
 Open a fresh conversation, provide **only the skill you created** and try a test case without giving away the expected answer. Compare the response against the sheet. Repeat with an exception. If the procedure only works in the original conversation, some of the rules still live in the chat history.
 
 See [a finished example and a second process to try](weavecode-skill-builder/references/worked-examples.md).
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

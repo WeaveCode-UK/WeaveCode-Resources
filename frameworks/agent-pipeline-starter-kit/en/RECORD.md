@@ -40,3 +40,5 @@ Copy per task. Preserve previous transitions when recording corrections. Link to
 - [ ] An owner, observation and decision are recorded for the post-release check.
 
 Mark a step pending or inapplicable with a reason when there is insufficient evidence to close it. An open pull request may still await review.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

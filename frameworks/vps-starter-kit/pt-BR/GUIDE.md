@@ -40,3 +40,7 @@ O código de saída 0 indica ausência de pendências declaradas. 1 significa fa
 Compartilhe apenas o roteiro anonimizado. Para revisar lacunas, use a [skill de evidências](skills/vps-evidence-review/SKILL.md). Para planejar um exercício de recuperação, use a [skill de restauração](skills/vps-restore-drill/SKILL.md). Cole as instruções em um agente ou use a pasta da skill no formato aceito pela sua ferramenta. Peça um plano em modo de leitura.
 
 Aplique a revisão em uma versão específica. Quando trocar de imagem, de provedor ou de estratégia de backup, confirme quais evidências ainda são válidas.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

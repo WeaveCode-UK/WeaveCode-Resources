@@ -1,3 +1,4 @@
+# Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0
 """Offline review of supplied VPS evidence. Python 3.9+ standard library."""
 import argparse
 import json

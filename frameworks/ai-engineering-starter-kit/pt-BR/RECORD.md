@@ -24,3 +24,5 @@ Copie este arquivo por tarefa. Use “pendente” quando faltar prova. Retire da
 - Aceite pelo responsável do negócio e evidência —
 - Decisão de publicação, responsável e data —
 - Sinal que exigiria reversão e quem confirmará a recuperação —
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

@@ -33,3 +33,5 @@ Record evidence for each conclusion. Set any unsupported field to `null` in the 
 - [ ] Place a synthetic order. Check count, associated file and timestamp.
 - [ ] Compare errors and latency against the agreed limit. Use the approved rollback plan if needed.
 - [ ] Recheck data and alerts. Record outcome ___ and next review ___.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

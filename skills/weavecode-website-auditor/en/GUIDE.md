@@ -24,3 +24,7 @@ If the agent cannot browse, use the checklist to walk through the site yourself.
 Choose the first obstacle supported by evidence. Ask one person to fix it and another to repeat the journey under the same conditions. If you are unsure whether enquiries arrive, arrange an authorised simulation in a test environment and ask the receiving team to locate the fictional reference. Remove test records following your organisation's process.
 
 See [a sample report and cases for checking the analysis](weavecode-website-auditor/references/worked-examples.md).
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

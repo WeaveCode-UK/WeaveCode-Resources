@@ -23,3 +23,7 @@ Peça ao agente o arquivo `SKILL.md` e a ficha de testes separadamente. Guarde o
 Abra uma conversa nova, forneça **apenas a skill criada** e envie um caso de teste sem mostrar a resposta esperada. Compare o resultado com a ficha. Repita com uma exceção. Uma instrução que só funciona quando a conversa original está aberta ainda depende de algo que ficou de fora.
 
 Veja [um exemplo pronto e um segundo processo para experimentar](weavecode-skill-builder/references/worked-examples.md).
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

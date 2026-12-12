@@ -1,3 +1,4 @@
+# Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0
 """Run with python3 -B -m unittest -v test_check in the kit directory."""
 import json
 import unittest

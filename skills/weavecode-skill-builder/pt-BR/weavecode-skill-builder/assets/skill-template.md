@@ -39,3 +39,5 @@ Entregue [campos e formato]. Separe o texto para o cliente das anotações da eq
 ```
 
 Remova itens sem utilidade para o processo. Se um limite for necessário, defina o que ocorre **exatamente** nesse limite.
+
+<!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

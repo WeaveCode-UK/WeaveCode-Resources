@@ -1,3 +1,4 @@
+# Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0
 """Check declared dependencies and file scopes offline. Python 3.9+."""
 
 import argparse

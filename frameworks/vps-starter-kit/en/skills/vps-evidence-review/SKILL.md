@@ -12,3 +12,7 @@ description: Evaluate an Ubuntu VPS change from supplied evidence when preparing
 5. Return a table of risk, evidence, gap, proposed owner and smallest useful test. End with outstanding items for human review. Never authorise a release.
 
 **Exercise.** An available copy without restore evidence leaves restoration and recovery time unknown.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](LICENSE)

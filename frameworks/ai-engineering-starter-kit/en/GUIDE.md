@@ -46,3 +46,7 @@ Run `python3 -B lab/verify.py solution` to check [the reference answer](../lab/s
 ## 5. Hand over a result the owner can check
 
 Complete the [record](RECORD.md). In a real system, have the owner try the three quotes in a test environment and check the confirmation too. Reopen the case if the displayed price differs. The exercise tests one function. The screen, payment and permission to release each need separate checks.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)

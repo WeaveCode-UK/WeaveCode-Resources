@@ -13,3 +13,7 @@ Choose two requests of similar difficulty. Dictate one in your usual app and typ
 Typing takes 55 + 5 = 60 seconds. Dictation takes 25 + 20 = 45 seconds. The 15-second difference is 25% of keyboard time. The percentage uses the absolute difference divided by total keyboard time. If voice takes longer, the report shows the keyboard advantage using the same denominator.
 
 If your phone suspends the page, check against a clock and correct the entry manually. Use comparable conditions including shortcuts.
+
+---
+
+Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)
