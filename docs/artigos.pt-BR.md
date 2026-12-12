@@ -1,6 +1,6 @@
 # Materiais dos artigos da WeaveCode
 
-Versão 1.0.0 · [Catálogo em português](../README.pt-BR.md) · [Dados para integração](../catalog.json) · [Licença](../LICENSE)
+Kit 06 · v1.1.0 · Demais recursos · v1.0.0 · [Catálogo em português](../README.pt-BR.md) · [Dados para integração](../catalog.json) · [Licença](../LICENSE)
 
 Cada artigo tem um único material gratuito em ZIP. O leitor pode consultar o guia antes de baixar. Os dois idiomas estão no mesmo pacote.
 
@@ -89,15 +89,15 @@ ZIP · 24,4 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCod
 
 `esteiras-de-agentes-de-ia` · Antes de “Referências e documentação técnica”.
 
-### Quais agentes podem trabalhar ao mesmo tempo?
+### Quem coordena a esteira quando o orquestrador é um script?
 
-Um agente altera o cálculo do frete e outro escreve o aviso no carrinho. Mude uma dependência da matriz e veja quando os dois precisam trabalhar em sequência. O kit inclui seis papéis de agente.
+O cálculo do frete falhou, mas o aviso do carrinho está certo. Rode o exemplo e veja como o script repete apenas a tarefa reprovada. A fila, a revisão e a retomada funcionam sem chamar uma IA. O kit inclui seis skills e instruções para conectar seus próprios agentes.
 
-Use Python 3.9 ou superior para verificar a matriz. O verificador não executa os agentes.
+Extraia o ZIP e abra o guia em português. O exemplo usa Python 3.9 ou superior e funciona offline, sem chave de API.
 
-[Baixar a matriz e as seis skills](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.0.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/agent-pipeline-starter-kit/pt-BR/GUIDE.md)
+[Baixar o orquestrador e as seis skills](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/agent-pipeline-starter-kit/pt-BR/GUIDE.md)
 
-ZIP · 46,4 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 65,9 KiB · v1.1.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
 
 ## 07 · Git e entrega de software
 

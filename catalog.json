@@ -183,7 +183,7 @@
     "article": "06",
     "slug": "esteiras-de-agentes-de-ia",
     "name": "WeaveCode Agent Pipeline Starter Kit",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -191,12 +191,12 @@
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/agent-pipeline-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.0.0.zip",
-    "sha256": "c72e84bfba3ea54c91d61d381d7b24d503c6e9f60214a674bbc637f52b8ccf4a",
-    "bytes": 47550,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.0.zip",
+    "sha256": "dabe03bb17b947b94a1bd38c73174149743a5fd18f28d0da9d640149c5275983",
+    "bytes": 67433,
     "description": {
-      "pt-BR": "Coordene seis papéis de IA e verifique escopo, dependências e paralelismo.",
-      "en": "Coordinate six AI roles and check scope, dependencies and parallel work."
+      "pt-BR": "Rode uma esteira com um orquestrador em Python. O script distribui tarefas, pede revisão e refaz só o que falhou. O exemplo funciona sem IA.",
+      "en": "Run a Python orchestrator that schedules tasks, requests reviews and retries only failed work. The example runs without AI."
     },
     "guide": {
       "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/agent-pipeline-starter-kit/pt-BR/GUIDE.md",
@@ -207,10 +207,10 @@
     "licenseUrl": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE",
     "cta": {
       "pt-BR": {
-        "title": "Quais agentes podem trabalhar ao mesmo tempo?",
-        "body": "Um agente altera o cálculo do frete e outro escreve o aviso no carrinho. Mude uma dependência da matriz e veja quando os dois precisam trabalhar em sequência. O kit inclui seis papéis de agente.",
-        "button": "Baixar a matriz e as seis skills",
-        "instructions": "Use Python 3.9 ou superior para verificar a matriz. O verificador não executa os agentes.",
+        "title": "Quem coordena a esteira quando o orquestrador é um script?",
+        "body": "O cálculo do frete falhou, mas o aviso do carrinho está certo. Rode o exemplo e veja como o script repete apenas a tarefa reprovada. A fila, a revisão e a retomada funcionam sem chamar uma IA. O kit inclui seis skills e instruções para conectar seus próprios agentes.",
+        "button": "Baixar o orquestrador e as seis skills",
+        "instructions": "Extraia o ZIP e abra o guia em português. O exemplo usa Python 3.9 ou superior e funciona offline, sem chave de API.",
         "placement": "before-references"
       }
     }

@@ -1,4 +1,4 @@
-# WeaveCode Resources · 1.0.0
+# WeaveCode Resources · SUL-1.0
 
 Originally created by WeaveCode  
 Copyright © 2026 WeaveCode  
@@ -7,7 +7,7 @@ Licensed under the Sustainable Use License 1.0 (SPDX identifier SUL-1.0).
 
 ## Português
 
-A WeaveCode oferece as dez ferramentas nesta versão sob a **Sustainable Use License 1.0**. Nesta coleção, cada ferramenta inclui o código, as skills, os prompts, os modelos, os exercícios, os exemplos e os guias originais que a acompanham. O texto integral em inglês está no arquivo `LICENSE` da raiz do repositório e de cada pacote. [Consulte a licença](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE).
+A WeaveCode oferece as dez ferramentas desta coleção sob a **Sustainable Use License 1.0**. Nesta coleção, cada ferramenta inclui o código, as skills, os prompts, os modelos, os exercícios, os exemplos e os guias originais que a acompanham. O texto integral em inglês está no arquivo `LICENSE` da raiz do repositório e de cada pacote. [Consulte a licença](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE).
 
 - Você pode usar e adaptar as ferramentas para as operações internas da sua empresa, para uso pessoal ou para fins não comerciais.
 - Só repasse a ferramenta ou parte dela gratuitamente e para fins não comerciais. Isso vale também para cópias modificadas. A licença não autoriza revender os arquivos, oferecer acesso pago à ferramenta ou incluí-la como recurso de um pacote pago.
@@ -18,7 +18,7 @@ Os artigos do site e os conteúdos externos mencionados nos guias ficam fora des
 
 ## English
 
-WeaveCode offers the ten tools in this release under the **Sustainable Use License 1.0**. Each tool includes its original code, skills, prompts, templates, exercises, examples and accompanying guides. The full terms are in `LICENSE` at the root of the repository and of each package. [Read the licence](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE).
+WeaveCode offers the ten tools in this collection under the **Sustainable Use License 1.0**. Each tool includes its original code, skills, prompts, templates, exercises, examples and accompanying guides. The full terms are in `LICENSE` at the root of the repository and of each package. [Read the licence](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE).
 
 - You may use and adapt the tools for your own internal business operations, personal use or non-commercial purposes.
 - You may provide a tool or any part of it to others only free of charge and for non-commercial purposes. This also applies to modified copies. The licence does not allow reselling the files, charging for access to the tool or supplying it as part of a paid bundle.

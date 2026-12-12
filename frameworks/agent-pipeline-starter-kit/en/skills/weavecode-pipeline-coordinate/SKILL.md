@@ -1,9 +1,17 @@
 ---
 name: weavecode-pipeline-coordinate
-description: Coordinate an approved agent task matrix, decide which work can run in parallel and resume interrupted work from persisted evidence.
+description: Supervise a script-driven agent pipeline, check dependencies and resume an approved task matrix after a failure, review request or blocked delivery.
 ---
 
 # Orchestrator
+
+## Supervise the queue
+
+If the kit includes `orchestrate.py`, check the approved plan and the latest checkpoint first. Use the script as the default coordinator. Avoid competing queues or asking an AI model to select every next job. If you only received this skill directory, request the kit or the matrix and latest status. Without the script, prepare a manual plan and label unverified steps.
+
+Check `status.md` in the authorised run directory and investigate blocked work. Preserve the exact output if a reviewer fails. After three rejections, refer the problem to the owner. Record the decision before requesting another attempt. Do not approve your own deliveries or edit saved state to release dependencies.
+
+## Manual coordination when needed
 
 Load the reviewed matrix and last persisted record. Check the base revision and each dependency's status. If the base moved, revalidate affected items. Require integration evidence before handing downstream work the outputs of prior tasks.
 

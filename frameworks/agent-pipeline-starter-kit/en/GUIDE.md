@@ -2,7 +2,19 @@
 
 A shop wants free delivery on orders of $500 or more. Can the developer calculating the fee and the person writing the basket message work in parallel? Yes, once both know what happens at exactly $500. This exercise shows where to split the work and where to bring the changes together.
 
-## Try the example in two minutes
+## Run the pipeline without an AI coordinator
+
+The scheduling rules determine what to start, review or retry. The script stores progress. This example also uses two local programs for the worker and reviewer roles. You can replace those two programs with agents and keep the same coordinator.
+
+From the kit directory, use Python 3.9 or later. On Windows, substitute `py -3` for `python3` if needed.
+
+```sh
+python3 -B orchestrate.py en/matrix.json --run demo-en
+```
+
+Open `demo-en/status.md`. The worker gets the fee wrong on its first attempt. See [how the script recovers B without repeating C](ORCHESTRATOR.md). Use a separate run directory for each matrix and language.
+
+## Check the planned order
 
 Open a terminal at the root of this kit, alongside `check_matrix.py`. Use Python 3.9 or later. No extra packages are needed. On Windows, substitute `py -3` for `python3` if necessary.
 
@@ -11,7 +23,7 @@ python3 -B check_matrix.py en/matrix.json
 python3 -B test_matrix.py
 ```
 
-The [worked matrix](matrix.json) describes a fictional shop. Its paths refer to files in an imaginary project. The program only reads the JSON and computes a possible order. It never opens the paths listed, calls models, runs project commands or creates branches.
+The [worked matrix](matrix.json) describes a fictional shop. Its paths refer to files in an imaginary project. The checker `check_matrix.py` only reads the JSON and computes a possible order. It never opens the paths listed, calls models, runs project commands or creates branches.
 
 | Expected round | Decision |
 | --- | --- |
@@ -40,20 +52,20 @@ The checker detects invalid IDs, missing dependencies, cycles and declared write
 
 ## Assign work
 
-Choose one language. Open each instruction in a compatible agent or paste its body into a dedicated session. One person can cover several roles. Assign independent review to someone other than the author.
+Six roles do not require six AI sessions. The coordinator skill helps a person or an agent set up and oversee the script. The queue runs by itself. Choose one language. Open each instruction in a compatible agent or paste its body into a dedicated session. One person can cover several roles. Assign independent review to someone other than the author.
 
 1. [Interviewer](skills/weavecode-pipeline-interview/SKILL.md) records decisions and examples.
 2. [Manager](skills/weavecode-pipeline-plan/SKILL.md) splits work and requests matrix review.
-3. [Orchestrator](skills/weavecode-pipeline-coordinate/SKILL.md) releases ready tasks and persists progress.
+3. [Orchestrator](skills/weavecode-pipeline-coordinate/SKILL.md) checks the scheduling rules and handles exceptions flagged by the script.
 4. [Executor](skills/weavecode-pipeline-execute/SKILL.md) implements in an isolated branch and work area for each task.
 5. [Auditor](skills/weavecode-pipeline-audit/SKILL.md) verifies the exact revision in a fresh session.
 6. [Dispatcher](skills/weavecode-pipeline-dispatch/SKILL.md) tracks the pull request, checks and decisions on integration and release.
 
-For a small edit with a stable rule, try a lower-cost model already evaluated on that work. For concurrency, hard-to-reverse changes or ambiguous rules, choose an experienced reviewer and a model with demonstrated ability on similar reasoning. When the budget cannot fit the files, split the task. If two attempts repeat a failure, preserve the reproduction and reconsider the plan or model. A pending business decision needs its owner.
+For a small edit with a stable rule, try a lower-cost model already evaluated on that work. For concurrency, hard-to-reverse changes or ambiguous rules, choose an experienced reviewer and a model with demonstrated ability on similar reasoning. When the budget cannot fit the files, split the task. Reconsider the plan or model if a failure persists. The script blocks the task after three rejections. A pending business decision needs its owner.
 
 ## Resume without relying on chat history
 
-Copy the [execution and audit record](RECORD.md) per task. Only the orchestrator updates the overall state. Store evidence in an authorised location. When resuming, confirm the base, current revision, latest review and dependency status before starting another group.
+The script saves progress automatically. To track outside decisions, copy the [execution and audit record](RECORD.md) per task. Only the orchestrator updates the overall state. Store evidence in an authorised location. When resuming, confirm the base, current revision, latest review and dependency status before starting another group.
 
 Suppose B charges $15 delivery at exactly $500. The auditor sends B back with the input and observed result. C can progress if it remains independent. D waits for B to be corrected, reviewed again and integrated alongside C. On resumption, check for totals of $514.99, $500.00 and $500.01 across the three subtotals in the matrix. The drop at the threshold is a useful reason to check the whole basket.
 

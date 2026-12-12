@@ -1,6 +1,6 @@
 # WeaveCode Resources
 
-[Português brasileiro](README.pt-BR.md) · [WeaveCode](https://weavecode.co.uk/) · **Version 1.0.0**
+[Português brasileiro](README.pt-BR.md) · [WeaveCode](https://weavecode.co.uk/) · **Kit 06 · v1.1.0 · Other resources · v1.0.0**
 
 Choose an article and download just its companion ZIP. Both languages are included. After extraction, open the guide in the language you prefer. For 02, 08, 09 and 10, open **index.html** in your browser and select English. No account or installation is required for these four tools.
 
@@ -11,7 +11,7 @@ Choose an article and download just its companion ZIP. Both languages are includ
 | 03 · AI-assisted engineering | [AI Engineering Starter Kit](frameworks/ai-engineering-starter-kit/en/GUIDE.md) | Plan, implement and review a delivery rule with nine tests. | [ZIP 03](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.0.zip) |
 | 04 · Website evaluation | [Website Auditor](skills/weavecode-website-auditor/en/GUIDE.md) | Review navigation and contact journeys and produce an evidence-based report. | [ZIP 04](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.0.zip) |
 | 05 · Infrastructure and deployment | [VPS Starter Kit](frameworks/vps-starter-kit/en/GUIDE.md) | Review operations and recovery evidence with a local JSON check. | [ZIP 05](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0.zip) |
-| 06 · Agent pipelines | [Agent Pipeline Starter Kit](frameworks/agent-pipeline-starter-kit/en/GUIDE.md) | Coordinate six AI roles and check scope, dependencies and parallel work. | [ZIP 06](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.0.0.zip) |
+| 06 · Agent pipelines | [Agent Pipeline Starter Kit](frameworks/agent-pipeline-starter-kit/en/GUIDE.md) | Run a Python orchestrator that schedules tasks, requests reviews and retries only failed work. The example runs without AI. | [ZIP 06](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.0.zip) |
 | 07 · Git and software delivery | [Git & CI/CD Starter Kit](frameworks/git-cicd-starter-kit/en/GUIDE.md) | Reproduce a booking failure, apply the fix and rehearse review and delivery. | [ZIP 07](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.0.zip) |
 | 08 · AI customer service | [Customer Service Planner](templates/customer-service-planner/en/GUIDE.md) | Build a test plan for WhatsApp, web and phone with a handover to staff. | [ZIP 08](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.0.zip) |
 | 09 · Voice as an interface | [Voice vs Keyboard](templates/voice-vs-keyboard/en/GUIDE.md) | Time dictation and typing, including review and correction. | [ZIP 09](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.0.zip) |

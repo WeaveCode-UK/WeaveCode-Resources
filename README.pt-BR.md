@@ -1,6 +1,6 @@
 # WeaveCode Resources
 
-[English](README.md) · [WeaveCode](https://weavecode.co.uk/pt-br) · **Versão 1.0.0**
+[English](README.md) · [WeaveCode](https://weavecode.co.uk/pt-br) · **Kit 06 · v1.1.0 · Demais recursos · v1.0.0**
 
 Escolha um artigo e baixe o ZIP correspondente. Cada pacote inclui os dois idiomas. Extraia os arquivos e abra o guia em português. Nos recursos 02, 08, 09 e 10, abra **index.html** no navegador. Essas quatro ferramentas funcionam sem cadastro e sem instalação.
 
@@ -11,7 +11,7 @@ Escolha um artigo e baixe o ZIP correspondente. Cada pacote inclui os dois idiom
 | 03 · Engenharia com IA | [AI Engineering Starter Kit](frameworks/ai-engineering-starter-kit/pt-BR/GUIDE.md) | Planeje, implemente e revise uma regra de frete com nove testes. | [ZIP 03](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.0.zip) |
 | 04 · Avaliação de sites | [Website Auditor](skills/weavecode-website-auditor/pt-BR/GUIDE.md) | Avalie a navegação e a jornada de contato e entregue um relatório com evidências. | [ZIP 04](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.0.zip) |
 | 05 · Infraestrutura e deploy | [VPS Starter Kit](frameworks/vps-starter-kit/pt-BR/GUIDE.md) | Revise evidências de operação e recuperação com um diagnóstico local em JSON. | [ZIP 05](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0.zip) |
-| 06 · Esteiras de agentes | [Agent Pipeline Starter Kit](frameworks/agent-pipeline-starter-kit/pt-BR/GUIDE.md) | Coordene seis papéis de IA e verifique escopo, dependências e paralelismo. | [ZIP 06](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.0.0.zip) |
+| 06 · Esteiras de agentes | [Agent Pipeline Starter Kit](frameworks/agent-pipeline-starter-kit/pt-BR/GUIDE.md) | Rode uma esteira com um orquestrador em Python. O script distribui tarefas, pede revisão e refaz só o que falhou. O exemplo funciona sem IA. | [ZIP 06](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.0.zip) |
 | 07 · Git e entrega de software | [Git & CI/CD Starter Kit](frameworks/git-cicd-starter-kit/pt-BR/GUIDE.md) | Reproduza uma falha em uma agenda, aplique a correção e ensaie a revisão e a entrega. | [ZIP 07](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.0.zip) |
 | 08 · Atendimento com IA | [Customer Service Planner](templates/customer-service-planner/pt-BR/GUIDE.md) | Monte um roteiro de teste para WhatsApp, site e telefone com passagem para uma pessoa. | [ZIP 08](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.0.zip) |
 | 09 · Voz como interface | [Voice vs Keyboard](templates/voice-vs-keyboard/pt-BR/GUIDE.md) | Cronometre ditado e digitação, incluindo o tempo para revisar e corrigir. | [ZIP 09](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.0.zip) |
