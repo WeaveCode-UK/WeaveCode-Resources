@@ -120,7 +120,7 @@ function state(){return Object.fromEntries([...$('edit').querySelectorAll('input
 function setValues(data){for(const [k,v] of Object.entries(data)){if(!$(k))continue;if($(k).type==='checkbox')$(k).checked=v;else $(k).value=v;}}
 function render(data={}){
   document.documentElement.lang=en?'en-GB':'pt-BR';
-  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'08 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.0.0',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Use dados fictícios. Exporte antes de fechar.','Works offline. This file does not send or automatically save your data. Use fictional details. Export before closing.')}))$(id).textContent=s;
+  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'08 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.0.1',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Use dados fictícios. Exporte antes de fechar.','Works offline. This file does not send or automatically save your data. Use fictional details. Export before closing.')}))$(id).textContent=s;
   $('edit').innerHTML=layout();setValues(data);bind();update();
 }
 $('locale').onclick=()=>{const data=state();en=!en;render(data)};
@@ -137,7 +137,7 @@ const bind=()=>{}, resetExtra=()=>{};
 function layout(){
  head(t('Que atendimento faz sentido para você?','Which support setup fits your team?'),t('Simule o caminho de um pedido. Descubra o que um bot pode assumir e como testar a passagem para uma pessoa.','Map one support request. Decide what a bot can do and how to test a handover.'),t('Plano de atendimento','Service plan'));
  return field('caseName',t('Pedido do cliente','Customer request'),t('Trocar a visita de quinta para sexta','Move a visit from Thursday to Friday'))+
- area('condition',t('Condição que precisa ser respeitada','Condition to preserve'),t('Se não der para terminar até 12h, manter quinta.','Keep Thursday if the work cannot finish by noon.'))+
+ area('condition',t('Condição que precisa ser respeitada','Condition to preserve'),t('Se não der para terminar antes das 12h, manter quinta.','Keep Thursday if the work cannot finish before noon.'))+
  pick('scope',t('O que o atendimento precisa fazer?','What does this request require?'),[t('Informar uma regra fixa','Give a standard answer'),t('Consultar um registro','Look up a record'),t('Alterar uma reserva ou pedido','Change a booking or order')])+
  field('source',t('Onde está a informação confiável?','Where is the trusted record?'),t('Agenda da equipe','Team calendar'))+
  field('owner',t('Responsável pelas exceções','Who handles exceptions?'),t('Recepção','Front desk'))+
@@ -148,7 +148,7 @@ function layout(){
  tick('calls',t('Também recebemos ligações.','We handle phone calls.'))+
  tick('auth',t('É possível confirmar a identidade e a autorização.','We can check identity and authority.'))+'</fieldset>';
 }
-function example(){return {caseName:t('Remarcar instalação','Reschedule installation'),condition:t('Terminar até 12h na sexta ou manter quinta.','Finish by noon on Friday or keep Thursday.'),scope:2,source:t('Agenda do instalador','Installer calendar'),owner:t('Recepção','Front desk'),many:true,channels:true,calls:true,audio:true}}
+function example(){return {caseName:t('Remarcar instalação','Reschedule installation'),condition:t('Terminar antes das 12h na sexta ou manter quinta.','Finish before noon on Friday or keep Thursday.'),scope:2,source:t('Agenda do instalador','Installer calendar'),owner:t('Recepção','Front desk'),many:true,channels:true,calls:true,audio:true}}
 function update(){
  const scope=+val('scope'), known=!!val('source'), allowed=scope===0||check('auth'), owner=val('owner');
  if(!val('caseName'))return show(t('Qual pedido se repete?','Which request keeps coming up?'),t('Use um exemplo fictício para começar.','Start with a fictional request.'),false);
@@ -163,10 +163,10 @@ function update(){
  if(check('audio'))next.push(t('Confirme por escrito datas, valores e restrições ouvidas.','Confirm dates, amounts and conditions from voice notes in writing.'));
  if(check('calls'))next.push(t('Avalie uma fila telefônica com transferência e opção de retorno.','Consider a phone queue with transfer and callback.'));
  test.push(t('Peça um atendente. O bot deve parar e o responsável receber o contexto.','Ask for a person. The bot should stop and pass the context on.'));
- test.push([t('Use uma pergunta fora do roteiro. O bot encaminha sem inventar uma resposta.','Try an unknown question. Escalate without guessing.'),t('Simule um registro indisponível. O bot informa a pendência sem divulgar dados.','Simulate an unavailable record. Flag the issue without revealing private details.'),t('Simule indisponibilidade e repetição do pedido. O compromisso anterior deve continuar válido sem duplicação.','Simulate unavailable capacity and a repeated request. Keep the original booking without duplicates.')][scope]);
+ test.push([t('Use uma pergunta fora do roteiro. O bot encaminha sem inventar uma resposta.','Try an unknown question. Escalate without guessing.'),t('Simule um registro indisponível. O bot informa a pendência sem divulgar dados.','Simulate an unavailable record. Flag the issue without revealing private details.'),t('Simule falta de vaga e repetição do pedido. O compromisso anterior deve continuar válido sem duplicação.','Simulate unavailable capacity and a repeated request. Keep the original booking without duplicates.')][scope]);
  if(check('many')||check('channels'))test.push(t('Repita o pedido em outro contato. Confira se só uma pessoa responde.','Repeat the request in a second interaction. Only one person should reply.'));
  if(check('calls'))test.push(t('Deixe o ramal sem resposta. Alguém deve receber a tarefa de retornar.','Let the extension ring out. Check who receives the callback task.'));
- if(check('audio'))test.push(t('Corrija a hora no meio do áudio. Confira se a resposta usa a última hora indicada.','Correct the time mid-message. Verify the reply uses the revised time.'));
+ if(check('audio')||check('calls'))test.push(t('Corrija a hora no meio do áudio ou da ligação. Confira se a resposta usa a última hora indicada.','Correct the time mid-message or mid-call. Verify the reply uses the revised time.'));
  show(risk?t('Triagem com revisão humana','Human review required'):t('Pronto para uma simulação','Ready for a dry run'),[val('caseName'),t('Condição • ','Condition • ')+(val('condition')||'—'),t('Fonte • ','Source • ')+(val('source')||'—'),t('Responsável • ','Owner • ')+(owner||'—'),'','• '+next.join('\n• '),'',t('Roteiro de teste com dados fictícios','Test with fictional data'),'□ '+test.join('\n□ '),'',t('Anote o resultado observado, a pendência e o responsável por cada correção.','Record the outcome, open issue and owner for each fix.')].join('\n'));
 }
 

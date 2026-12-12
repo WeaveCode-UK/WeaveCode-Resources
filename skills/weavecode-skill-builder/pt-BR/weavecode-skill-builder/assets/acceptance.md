@@ -1,8 +1,8 @@
-# Ficha de validação
+# Ficha de testes
 
 **Skill** ______ · **Versão** ______ · **Responsável** ______ · **Data** ______
 
-Copie a tabela. Troque as perguntas da primeira coluna por casos da sua operação. Guarde o gabarito separado do arquivo que o agente recebe. Cada linha deve ter um resultado que outra pessoa consiga reconhecer.
+Copie a tabela. Troque as situações da primeira coluna por casos da sua operação. Guarde o gabarito separado do arquivo que o agente recebe. Cada linha deve ter um resultado que outra pessoa consiga reconhecer.
 
 | Situação | Entrada do usuário | Resultado necessário | O que invalidaria a resposta | Resultado observado e evidência | Estado |
 | --- | --- | --- | --- | --- | --- |

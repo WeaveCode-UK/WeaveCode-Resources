@@ -1,6 +1,6 @@
 # WeaveCode Agent Pipeline Starter Kit
 
-**06 · 1.1.0** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.0.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**06 · 1.1.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
 
 ## Quem distribui as tarefas quando o orquestrador é um script?
 

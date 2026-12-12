@@ -24,7 +24,7 @@ description: "Prepare um rascunho para pedidos de festa e dúvidas sobre cidades
 
 ## Exemplo
 
-Pedido para 20 pessoas em 14 de maio, sem opção de entrega. Rascunho para cliente — “Você prefere retirar ou receber no local da festa?” Nota interna — “Aguardando a escolha entre retirada e entrega.”
+Pedido para 20 pessoas em 14 de maio, sem dizer se prefere retirada ou entrega. Rascunho para cliente — “Você prefere retirar ou receber no local da festa?” Nota interna — “Aguardando a escolha entre retirada e entrega.”
 ```
 
 | Entrada de teste | Resultado esperado | Falha |
@@ -43,7 +43,7 @@ A correção inclui o limite de R$ 500. Ainda falta saber o que caracteriza urg�
 | Entrada de teste | Resultado esperado |
 | --- | --- |
 | R$ 500, uma cotação, compra regular | Solicitar a segunda cotação. |
-| R$ 499,99, uma cotação, compra regular | Informar que o limite de duas cotações não se aplica. Não aprovar a compra. |
+| R$ 499,99, uma cotação, compra regular | Informar que a exigência de duas cotações não se aplica. Não aprovar a compra. |
 | R$ 780, urgente | Registrar a pendência e pedir decisão da gerente. |
 
 <!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

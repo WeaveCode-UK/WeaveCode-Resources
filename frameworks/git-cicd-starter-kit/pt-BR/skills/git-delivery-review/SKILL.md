@@ -1,6 +1,6 @@
 ---
 name: git-delivery-review
-description: Confira a prontidão de uma mudança de software no Git e no GitHub. Use ao revisar uma PR, investigar falhas de CI ou preparar um candidato de entrega.
+description: Confira a prontidão de uma mudança de software no Git e no GitHub. Use ao revisar um PR, investigar falhas de CI ou preparar um candidato de entrega.
 ---
 
 # Revisar uma entrega

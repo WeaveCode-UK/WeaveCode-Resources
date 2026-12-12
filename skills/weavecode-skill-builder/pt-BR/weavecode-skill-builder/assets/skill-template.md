@@ -1,6 +1,6 @@
 # Modelo de uma skill
 
-Substitua os trechos entre colchetes. Salve apenas o conteúdo do bloco como `nome-da-skill/SKILL.md`. Use um nome de até 64 caracteres, sem hífens no início ou no fim.
+Substitua os trechos entre colchetes. Salve apenas o conteúdo do bloco como `nome-da-skill/SKILL.md`. Use um nome de até 64 caracteres, sem hífens no início ou no fim. No artigo, as partes de uma skill aparecem como Objetivo, Procedimento, Entrega e Limitações. Neste modelo, **Escopo** reúne o objetivo e os limites, e **Resposta** é a entrega.
 
 ```markdown
 ---

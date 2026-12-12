@@ -12,11 +12,11 @@ Copie, adapte e mantenha a versão acordada no projeto.
 
 - [ ] Confirmar permissões e recursos disponíveis para o plano e o repositório.
 - [ ] Exigir PR e, se houver equipe, aprovação independente. Rever aprovações após novos commits.
-- [ ] Selecionar checks com nomes únicos e origem confirmada após uma execução real. Conferir a fila de merge, quando usada.
+- [ ] Selecionar checks com nomes únicos e origem confirmada após uma execução real. Conferir a merge queue do GitHub, quando usada.
 - [ ] Restringir push direto, reescrita de histórico, exclusão e exceções administrativas.
 - [ ] Proteger mudanças nos workflows. Testar em PR descartável que uma falha impede a integração e que a correção libera o caminho.
 - [ ] Revisar os acessos e as exceções em ___.
 
-Prefira permissões mínimas e runners descartáveis. Em runners próprios use ambientes isolados sem credenciais permanentes, com descarte entre execuções. Evite código de origem não confiável em máquinas internas. Para PRs externas use verificações sem segredos e sem privilégios de escrita.
+Prefira permissões mínimas e runners descartáveis. Em runners próprios use ambientes isolados sem credenciais permanentes, com descarte entre execuções. Evite código de origem não confiável em máquinas internas. Para PRs externos use verificações sem segredos e sem privilégios de escrita.
 
 <!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

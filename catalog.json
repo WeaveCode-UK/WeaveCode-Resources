@@ -3,7 +3,7 @@
     "article": "01",
     "slug": "skills-de-ia",
     "name": "WeaveCode Skill Builder",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -11,11 +11,11 @@
     ],
     "format": "skill",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/skills/weavecode-skill-builder",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.0.zip",
-    "sha256": "dc2f467af03ff538d92c5993affb76458d00c3a6f044dba49f83f129c5c5b34a",
-    "bytes": 22111,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.1.zip",
+    "sha256": "3cd1168c8b9c992232dc2100d7131c2c9600070fd5e48110f8271b1d08bc7063",
+    "bytes": 22242,
     "description": {
-      "pt-BR": "Converta uma explicação por voz ou texto em uma skill com critérios de aceite.",
+      "pt-BR": "Converta uma explicação por voz ou texto em uma skill com critérios de aceitação.",
       "en": "Turn a spoken or written explanation into an agent skill with acceptance checks."
     },
     "guide": {
@@ -39,7 +39,7 @@
     "article": "02",
     "slug": "parceria-tecnologica",
     "name": "WeaveCode Business Technology Assessment",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -47,11 +47,11 @@
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/business-technology-assessment",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.0.zip",
-    "sha256": "7631a4197fb36164ecd64481031a5d5b2ccb7e3f21e9efbd28ccde22c3c18472",
-    "bytes": 13947,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.1.zip",
+    "sha256": "a8b3c844cbc227ede6d12629aab5e12742ded3f670e6b8ba331d26c56f0f6085",
+    "bytes": 14034,
     "description": {
-      "pt-BR": "Compare o tempo gasto em três rotinas e escolha uma melhoria para experimentar.",
+      "pt-BR": "Compare o tempo gasto em até três rotinas e escolha uma melhoria para experimentar.",
       "en": "Compare three workloads and pick one improvement to try."
     },
     "guide": {
@@ -66,7 +66,7 @@
         "title": "Qual rotina ocupa mais tempo na sua empresa?",
         "body": "Compare até três tarefas pelo número de vezes que se repetem e pelos minutos gastos em cada uma. O resultado mostra a carga mensal e sugere um teste para a primeira melhoria.",
         "button": "Baixar o diagnóstico de rotinas",
-        "instructions": "Abra index.html no navegador. Funciona offline.",
+        "instructions": "Extraia o ZIP e abra index.html no navegador. Funciona offline.",
         "placement": "end"
       }
     }
@@ -75,7 +75,7 @@
     "article": "03",
     "slug": "evolucao-ia-na-programacao",
     "name": "WeaveCode AI Engineering Starter Kit",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -83,9 +83,9 @@
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/ai-engineering-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.0.zip",
-    "sha256": "7efb57e8f7c382a52acdab1a13c671e49b7a8c55b22bf1547715c8203d4f9b6c",
-    "bytes": 22187,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.1.zip",
+    "sha256": "3686f57cb9b7df80f7d836ad51a29c5f152be6192541941e1e6a3b7c4c653abc",
+    "bytes": 22237,
     "description": {
       "pt-BR": "Planeje, implemente e revise uma regra de frete com nove testes.",
       "en": "Plan, implement and review a delivery rule with nine tests."
@@ -100,7 +100,7 @@
     "cta": {
       "pt-BR": {
         "title": "Frete grátis a partir de R$ 500 inclui R$ 500?",
-        "body": "A loja prometeu frete grátis, mas o carrinho ainda cobra R$ 15 no limite da oferta. Use o exemplo para pedir uma correção à IA e conferir a entrega com nove testes.",
+        "body": "A loja prometeu frete grátis, mas o carrinho ainda cobra R$ 15 no limite da oferta. Use o exemplo para praticar o que o artigo defende: combinar a mudança, pedir a correção à IA e conferir a entrega em outra sessão, com nove testes.",
         "button": "Baixar o exercício de frete",
         "instructions": "O roteiro pode ser lido sem instalar nada. O exercício usa Python 3.9 ou superior.",
         "placement": "end"
@@ -111,7 +111,7 @@
     "article": "04",
     "slug": "avaliar-site-com-ia",
     "name": "WeaveCode Website Auditor",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -119,9 +119,9 @@
     ],
     "format": "skill",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/skills/weavecode-website-auditor",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.0.zip",
-    "sha256": "4a63e70a7f0c25cbf060894a5c1b433a42d9a91d4ba05eb7f9689f476b870c4c",
-    "bytes": 22728,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.1.zip",
+    "sha256": "495e4c849b9a169df23fd5dac65936b34722635510c0cd6b6033ce6baea05bf2",
+    "bytes": 23002,
     "description": {
       "pt-BR": "Avalie a navegação e a jornada de contato e entregue um relatório com evidências.",
       "en": "Review navigation and contact journeys and produce an evidence-based report."
@@ -147,7 +147,7 @@
     "article": "05",
     "slug": "infraestrutura-vps-deploy-com-ia",
     "name": "WeaveCode VPS Starter Kit",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -155,9 +155,9 @@
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/vps-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0.zip",
-    "sha256": "6dd72d6d8ac3c743c4cc9071374b4ade53e64cb741a116112dfe3edb18b55872",
-    "bytes": 24968,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.1.zip",
+    "sha256": "5555f4b645195f50a9ca6cf1e13708b9cebb9739adbf61e543f77d2a325fc2a6",
+    "bytes": 24985,
     "description": {
       "pt-BR": "Revise evidências de operação e recuperação com um diagnóstico local em JSON.",
       "en": "Review operations and recovery evidence with a local JSON check."
@@ -172,7 +172,7 @@
     "cta": {
       "pt-BR": {
         "title": "O que você conseguiria recuperar se a VPS parasse agora?",
-        "body": "Uma loja aceita perder até uma hora de pedidos, mas a última cópia recuperável tem 90 minutos. Confira o diagnóstico da loja fictícia e depois preencha a ficha da sua operação.",
+        "body": "Uma loja fictícia aceita perder até uma hora de pedidos, mas a última cópia recuperável tem 90 minutos. Confira o diagnóstico dessa loja e depois preencha o roteiro de decisão da sua operação.",
         "button": "Baixar o kit de revisão da VPS",
         "instructions": "O diagnóstico roda localmente com Python 3.9 ou superior, sem acesso ao servidor.",
         "placement": "before-references"
@@ -183,7 +183,7 @@
     "article": "06",
     "slug": "esteiras-de-agentes-de-ia",
     "name": "WeaveCode Agent Pipeline Starter Kit",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -191,9 +191,9 @@
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/agent-pipeline-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.0.zip",
-    "sha256": "dabe03bb17b947b94a1bd38c73174149743a5fd18f28d0da9d640149c5275983",
-    "bytes": 67433,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.1.zip",
+    "sha256": "df9fd13d575d282a09efe7d5d1886e6bf6f4d836a268f6e9c01a32137168a3ca",
+    "bytes": 68100,
     "description": {
       "pt-BR": "Rode uma esteira com um orquestrador em Python. O script distribui tarefas, pede revisão e refaz só o que falhou. O exemplo funciona sem IA.",
       "en": "Run a Python orchestrator that schedules tasks, requests reviews and retries only failed work. The example runs without AI."
@@ -208,7 +208,7 @@
     "cta": {
       "pt-BR": {
         "title": "Quem coordena a esteira quando o orquestrador é um script?",
-        "body": "O cálculo do frete falhou, mas o aviso do carrinho está certo. Rode o exemplo e veja como o script repete apenas a tarefa reprovada. A fila, a revisão e a retomada funcionam sem chamar uma IA. O kit inclui seis skills e instruções para conectar seus próprios agentes.",
+        "body": "No exemplo de uma loja fictícia, o cálculo do frete falhou, mas o aviso do carrinho está certo. Rode o exemplo e veja como o script repete apenas a tarefa reprovada. A fila, a revisão e a retomada funcionam sem chamar uma IA. O kit inclui seis skills e instruções para conectar seus próprios agentes.",
         "button": "Baixar o orquestrador e as seis skills",
         "instructions": "Extraia o ZIP e abra o guia em português. O exemplo usa Python 3.9 ou superior e funciona offline, sem chave de API.",
         "placement": "before-references"
@@ -219,7 +219,7 @@
     "article": "07",
     "slug": "git-github-cicd",
     "name": "WeaveCode Git & CI/CD Starter Kit",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -227,9 +227,9 @@
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/git-cicd-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.0.zip",
-    "sha256": "b41e28443d3d8f8e1c09a4d1599953b92c54381b10380f8e6b788de0ab54470d",
-    "bytes": 24688,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.1.zip",
+    "sha256": "042d3db5ff75f22c165faeb6b018f43b1696f5f9f375a62dbcd2c765ab797d56",
+    "bytes": 24758,
     "description": {
       "pt-BR": "Reproduza uma falha em uma agenda, aplique a correção e ensaie a revisão e a entrega.",
       "en": "Reproduce a booking failure, apply the fix and rehearse review and delivery."
@@ -255,7 +255,7 @@
     "article": "08",
     "slug": "atendimento-com-ia",
     "name": "WeaveCode Customer Service Planner",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -263,9 +263,9 @@
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/customer-service-planner",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.0.zip",
-    "sha256": "6ef7b86b6684a01b34302289d364e4afbe5d8cb2a81eba43cad750d66df06cee",
-    "bytes": 14199,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.1.zip",
+    "sha256": "cf7df5e6f6544ad0a6a66c70b731704fc7c0b7448852d0ccd7cce6a6a9e7ece8",
+    "bytes": 14259,
     "description": {
       "pt-BR": "Monte um roteiro de teste para WhatsApp, site e telefone com passagem para uma pessoa.",
       "en": "Build a test plan for WhatsApp, web and phone with a handover to staff."
@@ -280,9 +280,9 @@
     "cta": {
       "pt-BR": {
         "title": "O que acontece quando o cliente troca de canal?",
-        "body": "A cliente só quer trocar a visita de quinta se a equipe puder terminar até o meio-dia de sexta. Monte um teste por WhatsApp, site e telefone e confira quem assume o caso se não houver horário.",
+        "body": "A cliente só quer trocar a visita de quinta se a equipe puder terminar antes do meio-dia de sexta. Monte um teste por WhatsApp, site e telefone e confira quem assume o caso se não houver horário.",
         "button": "Baixar o planejador de atendimento",
-        "instructions": "Abra index.html no navegador. O roteiro funciona offline e não acessa a agenda.",
+        "instructions": "Extraia o ZIP e abra index.html no navegador. O roteiro funciona offline e não acessa a agenda.",
         "placement": "end"
       }
     }
@@ -291,7 +291,7 @@
     "article": "09",
     "slug": "voz-como-interface",
     "name": "WeaveCode Voice vs Keyboard",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -299,9 +299,9 @@
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/voice-vs-keyboard",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.0.zip",
-    "sha256": "8ca13297c5a6cbecde5fa0186d8c40ba9a3247114ee53d76a8fc2219869f7ea7",
-    "bytes": 13701,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.1.zip",
+    "sha256": "376406d53257a6e22d9072c9b4a415b72e13c3086f57c7443fb94c1d82f7cfac",
+    "bytes": 13874,
     "description": {
       "pt-BR": "Cronometre ditado e digitação, incluindo o tempo para revisar e corrigir.",
       "en": "Time dictation and typing, including review and correction."
@@ -318,7 +318,7 @@
         "title": "Ditar ainda é mais rápido depois das correções?",
         "body": "Cronometre o pedido e a revisão em cada método. Inclua o tempo para corrigir um nome, uma data ou um “não” que ficou de fora. Compare os totais quando os dois pedidos estiverem certos.",
         "button": "Baixar o comparador de voz e teclado",
-        "instructions": "Abra index.html no navegador. Use o ditado do seu aplicativo. O comparador não grava áudio.",
+        "instructions": "Extraia o ZIP e abra index.html no navegador. Use o ditado do seu aplicativo e anote os tempos em segundos. O comparador não grava áudio.",
         "placement": "end"
       }
     }
@@ -327,7 +327,7 @@
     "article": "10",
     "slug": "descomplicando-ia-para-iniciantes",
     "name": "WeaveCode First AI Prompt",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -335,9 +335,9 @@
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/first-ai-prompt",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-1.0.0.zip",
-    "sha256": "666dda7fe86737b792427a283909f40ef706d2828d9bda5088c4559a80260573",
-    "bytes": 13663,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-1.0.1.zip",
+    "sha256": "e4f6f1194620d44e3b1158e712ff08f3facc3c1783e9a63ae1328e9fa7857c60",
+    "bytes": 13723,
     "description": {
       "pt-BR": "Transforme uma tarefa em um pedido pronto para revisar e levar ao seu chat.",
       "en": "Turn a task into a prompt you can review and take to your chat."
@@ -352,9 +352,9 @@
     "cta": {
       "pt-BR": {
         "title": "Monte seu primeiro pedido para uma IA",
-        "body": "Refaça o teste da confeitaria com o exemplo preenchido. Confira se a resposta respeita o preço de R$ 180, o horário de fechamento e a necessidade de consultar a agenda. Depois, troque a encomenda por uma tarefa sua.",
-        "button": "Baixar o guia interativo de prompts",
-        "instructions": "Abra index.html no navegador. Só você decide se quer copiar o pedido para um chat.",
+        "body": "Clique em “Usar exemplo fictício” para montar o pedido da confeitaria. Confira se a resposta respeita o preço de R$ 180, o horário de fechamento e a necessidade de consultar a agenda. Depois, troque a encomenda por uma tarefa sua.",
+        "button": "Baixar o montador de pedidos",
+        "instructions": "Extraia o ZIP e abra index.html no navegador. Só você decide se quer copiar o pedido para um chat.",
         "placement": "end"
       }
     }

@@ -35,7 +35,7 @@ Para experimentar uma falha, copie a matriz para `minha-matriz.json` na raiz. Ac
 
 ## Crie sua matriz
 
-Substitua as linhas da cópia pelos seus dados. Use JSON sem comentários. Cada tarefa, também chamada de *chunk*, entrega um resultado que outra pessoa consegue testar.
+Substitua as linhas da cópia pelos seus dados. Use JSON sem comentários. Cada tarefa, também chamada de *chunk*, entrega um resultado que outra pessoa consegue testar. Outros nomes mudam em relação ao artigo: o parecer do auditor é o laudo, uma tarefa bloqueada é um impasse e a área de trabalho isolada é a worktree.
 
 | Campo | Como preencher |
 | --- | --- |
@@ -55,7 +55,7 @@ O verificador identifica IDs inválidos, dependências ausentes, ciclos e confli
 Seis papéis não exigem seis sessões de IA. A skill de coordenação ajuda uma pessoa ou um agente a configurar e supervisionar o script. A rotina de distribuição pode seguir sozinha. Escolha um idioma. Abra cada instrução em um agente compatível ou copie o corpo do arquivo para uma sessão dedicada. Uma pessoa pode assumir vários papéis. A revisão do próprio código deve ficar com outro revisor.
 
 1. [Entrevistador](skills/weavecode-pipeline-interview/SKILL.md) registra decisões e exemplos.
-2. [Gerente](skills/weavecode-pipeline-plan/SKILL.md) divide as tarefas e pede auditoria da matriz.
+2. [Gerente](skills/weavecode-pipeline-plan/SKILL.md) divide as tarefas e pede auditoria da matriz. No artigo, quem coordena a criação da matriz é o orquestrador, e o gerente resolve os impasses. Em uma esteira pequena, a mesma pessoa faz as duas coisas.
 3. [Orquestrador](skills/weavecode-pipeline-coordinate/SKILL.md) confere as regras da fila e trata as exceções que o script sinaliza.
 4. [Executor](skills/weavecode-pipeline-execute/SKILL.md) implementa em uma branch e área de trabalho isoladas por tarefa.
 5. [Auditor](skills/weavecode-pipeline-audit/SKILL.md) confere a revisão exata em sessão nova.

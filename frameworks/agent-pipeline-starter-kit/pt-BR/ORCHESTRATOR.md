@@ -4,6 +4,18 @@ Uma loja promete frete grátis a partir de R$ 500. Quem escreveu o aviso acertou
 
 O script lê as dependências da [matriz](matrix.json) e os pareceres do auditor para decidir o próximo passo. A cada tentativa, ele inicia um processo para executar a tarefa e outro para conferir o resultado. Neste exercício, ambos usam regras locais. Tudo funciona offline, sem modelo de IA, chave de API ou pacotes adicionais.
 
+## O que muda em relação ao script do artigo
+
+Este orquestrador é uma versão reduzida, feita para estudo. O artigo descreve o script que a WeaveCode usa em matrizes grandes. O princípio é o mesmo: o script cuida da fila e as decisões continuam com os agentes e com as pessoas. As diferenças:
+
+- **Ritmo.** O script do artigo repete a rotina a cada minuto. Este roda as rodadas em sequência e termina. Para continuar, repita o comando.
+- **Pausa e limite.** No artigo, os arquivos se chamam `PARAR` e `TETO`. Aqui, o arquivo de pausa é `PAUSE` e o limite de tarefas simultâneas é o campo `parallelism` da matriz.
+- **Fases e grupos.** Este kit não tem liberação de fase nem grupos. A ordem vem do campo `after` e dos arquivos que cada tarefa lê e escreve.
+- **Código.** Este script não cria worktrees nem incorpora o trabalho a uma branch. Ele registra tentativas e pareceres.
+- **Falhas.** Um erro do executor bloqueia a tarefa na primeira vez. No artigo, o script tenta de novo antes de registrar o impasse.
+- **Quem decide.** O arquivo de status tem a parte “Precisa do responsável”. No artigo, ela se chama “Precisa do gerente”.
+- **Tamanho.** A matriz aceita até 100 tarefas.
+
 ## Rode o exemplo
 
 Extraia o ZIP e abra um terminal na pasta que contém `orchestrate.py`. Use Python 3.9 ou superior. No Windows, troque `python3` por `py -3` se necessário.

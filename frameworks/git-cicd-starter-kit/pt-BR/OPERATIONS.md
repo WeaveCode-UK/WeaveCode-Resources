@@ -26,6 +26,6 @@
 - [ ] Recuperação preparada ___ · versão estável ___ · compatibilidade de dados ___ · perda admissível ___.
 - [ ] Implantação ___ · horário ___ · teste funcional ___ · erros, latência e janela de observação ___.
 
-Se o limite ___ for ultrapassado, interrompa a expansão. Registre o impacto, preserve as evidências e avise ___. O responsável decide entre retornar ao artefato conhecido, criar uma correção em PR ou executar uma recuperação de dados aprovada. Reconciliar operações recentes antes de restaurar dados. Verifique a jornada novamente e registre resultado, horário e prevenção da recorrência.
+Se o limite ___ for ultrapassado, interrompa a expansão. Registre o impacto, preserve as evidências e avise ___. O responsável decide entre retornar ao artefato conhecido, criar uma correção em PR ou executar uma recuperação de dados aprovada. Reconcilie as operações recentes antes de restaurar dados. Verifique a jornada novamente e registre resultado, horário e prevenção da recorrência.
 
 <!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

@@ -25,13 +25,13 @@ Use referências curtas como E1 e E2. Retire dados identificáveis dos registros
 | Contato | | |
 | Desempenho | | |
 | Acessibilidade | | |
-| Consistência | | |
+| Coerência | | |
 
 ## Correções em ordem de prioridade
 
-Repita o bloco apenas para problemas demonstrados. Use até três.
+Repita o bloco apenas para problemas demonstrados. Detalhe até três e liste os demais em uma linha cada, na mesma ordem de prioridade.
 
-- **Prioridade** — bloqueio, atrito ou ajuste
+- **Prioridade** — bloqueio, atrito ou ajuste (no artigo, alta, média e baixa)
 - **Fato e evidência** ______
 - **Consequência observada** ______
 - **Mudança sugerida** ______

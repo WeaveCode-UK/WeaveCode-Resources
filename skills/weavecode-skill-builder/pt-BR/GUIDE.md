@@ -4,7 +4,7 @@ Escolha uma tarefa que você já ensinou duas vezes. Ao terminar, terá instruç
 
 ## Faça o primeiro teste
 
-1. Se o aplicativo aceitar pastas de skills, siga a opção de importação dele para a pasta [weavecode-skill-builder](weavecode-skill-builder/), incluindo `assets` e `references`. Escolha um único idioma.
+1. Se o aplicativo aceitar pastas de skills, siga a opção de importação dele para a pasta [pt-BR/weavecode-skill-builder](weavecode-skill-builder/), a que contém `SKILL.md`, incluindo `assets` e `references`. Escolha um único idioma.
 2. Em um chat comum, anexe [SKILL.md](weavecode-skill-builder/SKILL.md), o [modelo](weavecode-skill-builder/assets/skill-template.md) e a [ficha de testes](weavecode-skill-builder/assets/acceptance.md). Se o chat não aceitar arquivos, cole o texto das instruções e do modelo. Nesta opção, mantenha o material na conversa em que vai usá-lo.
 3. Diga ou escreva o pedido abaixo. Todos os dados do exemplo são fictícios.
 

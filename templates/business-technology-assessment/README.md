@@ -1,10 +1,10 @@
 # WeaveCode Business Technology Assessment
 
-**02 · 1.0.0** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.0.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**02 · 1.0.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
 
 ## Parceria tecnológica
 
-Compare o tempo gasto em três rotinas e escolha uma melhoria para experimentar. Extraia o ZIP e abra **index.html** no navegador. Os dois idiomas estão no mesmo arquivo.
+Compare o tempo gasto em até três rotinas e escolha uma melhoria para experimentar. Extraia o ZIP e abra **index.html** no navegador. Os dois idiomas estão no mesmo arquivo.
 
 **Verificação** — No exemplo, a tarefa de 8 horas aparece antes da de 3 horas e 20 minutos.
 

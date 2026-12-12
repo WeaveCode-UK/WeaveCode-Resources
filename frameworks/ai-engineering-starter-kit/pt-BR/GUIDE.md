@@ -27,19 +27,19 @@ python3 -B lab/verify.py baseline
 python3 -B lab/verify.py request
 ```
 
-Com os arquivos originais, a primeira execução confirma o comportamento antigo em 9 de 9 casos. A segunda testa o pedido novo e falha em um caso, com código de saída 1. Procure a linha `50000 -> 1500  [expected 0]`. Você acabou de localizar a diferença entre manter o comportamento atual e atender ao pedido.
+Com os arquivos originais, a primeira execução confirma o comportamento antigo em 9 de 9 casos. A segunda testa o pedido novo e falha em um caso, com código de saída 1. Procure a linha `50000 -> 1500  [expected 0]`. O laboratório é o mesmo nos dois idiomas, por isso a saída aparece em inglês: `expected 0` quer dizer que o esperado era zero. Você acabou de localizar a diferença entre manter o comportamento atual e atender ao pedido.
 
 ## 3. Faça uma mudança pequena
 
-Se estiver num repositório Git, confira `git status --short`, registre a revisão de partida com `git rev-parse HEAD` e trabalhe em uma branch própria. Preserve mudanças de outras pessoas. Em uma cópia simples basta guardar o original em separado.
+Se estiver num repositório Git, confira `git status --short`, registre o commit de partida com `git rev-parse HEAD` e trabalhe em uma branch própria. Preserve mudanças de outras pessoas. Em uma cópia simples basta guardar o original em separado.
 
 > Altere somente lab/quote.py para cumprir os três exemplos. Deixe o verificador intacto. Rode python3 -B lab/verify.py request. Mostre a alteração e o resultado real, incluindo falhas e comandos não executados.
 
-Leia a diferença antes de fazer commit. Verifique o conjunto completo de arquivos modificados, inclusive novos. Em Git, prepare só a mudança combinada, confira `git diff --cached` e identifique o commit que seguirá para revisão.
+Leia a diferença antes de fazer commit. Verifique o conjunto completo de arquivos modificados, inclusive novos. Em Git, prepare só a mudança combinada, confira `git diff --staged` e identifique o commit que seguirá para revisão.
 
 ## 4. Confira sem entregar a resposta
 
-Em uma sessão nova, passe os critérios, a revisão inicial, a mudança e os testes à [skill de revisão](skills/weavecode-review-change/SKILL.md). Peça ao revisor para escolher mais uma entrada. Ele deve testar `request` no arquivo alterado. A comparação com a regra antiga agora falha no limite por uma razão prevista.
+Em uma sessão nova, passe os critérios, o commit de partida, a mudança e os testes à [skill de revisão](skills/weavecode-review-change/SKILL.md). Peça ao revisor para escolher mais uma entrada. Ele deve testar `request` no arquivo alterado. A comparação com a regra antiga agora falha no limite por uma razão prevista.
 
 Para consultar a solução de referência, execute `python3 -B lab/verify.py solution`. Ela roda [outro arquivo](../lab/solution/quote.py). Um resultado 9/9 nessa opção só valida a referência.
 

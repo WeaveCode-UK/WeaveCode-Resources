@@ -2,13 +2,13 @@
 
 ## Um pedido de instalação
 
-Cenário fictício. A oficina Brisa atende três bairros. Uma visitante quer conferir a área atendida e pedir um orçamento. A equipe forneceu uma gravação de tela de um teste autorizado em celular, com 390 pixels de largura, e uma captura da confirmação.
+Cenário fictício. A Brisa, empresa fictícia de ar-condicionado, atende três cidades. Uma visitante quer conferir a área atendida e pedir um orçamento. A equipe forneceu uma gravação de tela de um teste autorizado em celular, com 390 pixels de largura, e uma captura da confirmação.
 
 | ID | Evidência disponível |
 | --- | --- |
-| E1 | A gravação mostra que “Instalação” abre o serviço correto, com a lista de bairros legível. |
+| E1 | A gravação mostra que “Instalação” abre o serviço correto, com a lista de cidades legível. |
 | E2 | Ao abrir o formulário, o botão flutuante cobre “Continuar”. A primeira tentativa abre o painel de conversa. Depois de fechar o painel e rolar a tela, a visitante consegue avançar. |
-| E3 | Uma captura mostra “Recebemos seu pedido”. A equipe não forneceu o registro do destinatário. |
+| E3 | Uma captura mostra “Recebemos seu pedido”. A equipe não forneceu o registro de recebimento no destino. |
 
 ### Relatório curto
 

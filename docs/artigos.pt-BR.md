@@ -1,6 +1,6 @@
 # Materiais dos artigos da WeaveCode
 
-Kit 06 · v1.1.0 · Demais recursos · v1.0.0 · [Catálogo em português](../README.pt-BR.md) · [Dados para integração](../catalog.json) · [Licença](../LICENSE)
+Kit 06 · v1.1.1 · Demais recursos · v1.0.1 · [Catálogo em português](../README.pt-BR.md) · [Dados para integração](../catalog.json) · [Licença](../LICENSE)
 
 Cada artigo tem um único material gratuito em ZIP. O leitor pode consultar o guia antes de baixar. Os dois idiomas estão no mesmo pacote.
 
@@ -25,9 +25,9 @@ Escolha uma tarefa que você já explicou duas vezes. Conte ao agente como resol
 
 Use em um chat de IA ou em um aplicativo compatível com skills.
 
-[Baixar o criador de skills](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-skill-builder/pt-BR/GUIDE.md)
+[Baixar o criador de skills](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.1.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-skill-builder/pt-BR/GUIDE.md)
 
-ZIP · 21,6 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 21,7 KiB · v1.0.1 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
 
 ## 02 · Parceria tecnológica
 
@@ -37,11 +37,11 @@ ZIP · 21,6 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCod
 
 Compare até três tarefas pelo número de vezes que se repetem e pelos minutos gastos em cada uma. O resultado mostra a carga mensal e sugere um teste para a primeira melhoria.
 
-Abra index.html no navegador. Funciona offline.
+Extraia o ZIP e abra index.html no navegador. Funciona offline.
 
-[Baixar o diagnóstico de rotinas](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/business-technology-assessment/pt-BR/GUIDE.md)
+[Baixar o diagnóstico de rotinas](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.1.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/business-technology-assessment/pt-BR/GUIDE.md)
 
-ZIP · 13,6 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 13,7 KiB · v1.0.1 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
 
 ## 03 · Engenharia com IA
 
@@ -49,13 +49,13 @@ ZIP · 13,6 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCod
 
 ### Frete grátis a partir de R$ 500 inclui R$ 500?
 
-A loja prometeu frete grátis, mas o carrinho ainda cobra R$ 15 no limite da oferta. Use o exemplo para pedir uma correção à IA e conferir a entrega com nove testes.
+A loja prometeu frete grátis, mas o carrinho ainda cobra R$ 15 no limite da oferta. Use o exemplo para praticar o que o artigo defende: combinar a mudança, pedir a correção à IA e conferir a entrega em outra sessão, com nove testes.
 
 O roteiro pode ser lido sem instalar nada. O exercício usa Python 3.9 ou superior.
 
-[Baixar o exercício de frete](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/ai-engineering-starter-kit/pt-BR/GUIDE.md)
+[Baixar o exercício de frete](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.1.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/ai-engineering-starter-kit/pt-BR/GUIDE.md)
 
-ZIP · 21,7 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 21,7 KiB · v1.0.1 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
 
 ## 04 · Avaliação de sites
 
@@ -67,9 +67,9 @@ Percorra o site como se fosse a primeira visita. A lista de verificação e o mo
 
 Use a lista manualmente ou leve a skill ao seu agente de IA.
 
-[Baixar o auditor de sites](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-website-auditor/pt-BR/GUIDE.md)
+[Baixar o auditor de sites](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.1.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-website-auditor/pt-BR/GUIDE.md)
 
-ZIP · 22,2 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 22,5 KiB · v1.0.1 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
 
 ## 05 · Infraestrutura e deploy
 
@@ -77,13 +77,13 @@ ZIP · 22,2 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCod
 
 ### O que você conseguiria recuperar se a VPS parasse agora?
 
-Uma loja aceita perder até uma hora de pedidos, mas a última cópia recuperável tem 90 minutos. Confira o diagnóstico da loja fictícia e depois preencha a ficha da sua operação.
+Uma loja fictícia aceita perder até uma hora de pedidos, mas a última cópia recuperável tem 90 minutos. Confira o diagnóstico dessa loja e depois preencha o roteiro de decisão da sua operação.
 
 O diagnóstico roda localmente com Python 3.9 ou superior, sem acesso ao servidor.
 
-[Baixar o kit de revisão da VPS](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/vps-starter-kit/pt-BR/GUIDE.md)
+[Baixar o kit de revisão da VPS](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.1.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/vps-starter-kit/pt-BR/GUIDE.md)
 
-ZIP · 24,4 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 24,4 KiB · v1.0.1 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
 
 ## 06 · Esteiras de agentes
 
@@ -91,13 +91,13 @@ ZIP · 24,4 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCod
 
 ### Quem coordena a esteira quando o orquestrador é um script?
 
-O cálculo do frete falhou, mas o aviso do carrinho está certo. Rode o exemplo e veja como o script repete apenas a tarefa reprovada. A fila, a revisão e a retomada funcionam sem chamar uma IA. O kit inclui seis skills e instruções para conectar seus próprios agentes.
+No exemplo de uma loja fictícia, o cálculo do frete falhou, mas o aviso do carrinho está certo. Rode o exemplo e veja como o script repete apenas a tarefa reprovada. A fila, a revisão e a retomada funcionam sem chamar uma IA. O kit inclui seis skills e instruções para conectar seus próprios agentes.
 
 Extraia o ZIP e abra o guia em português. O exemplo usa Python 3.9 ou superior e funciona offline, sem chave de API.
 
-[Baixar o orquestrador e as seis skills](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/agent-pipeline-starter-kit/pt-BR/GUIDE.md)
+[Baixar o orquestrador e as seis skills](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.1.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/agent-pipeline-starter-kit/pt-BR/GUIDE.md)
 
-ZIP · 65,9 KiB · v1.1.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 66,5 KiB · v1.1.1 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
 
 ## 07 · Git e entrega de software
 
@@ -109,9 +109,9 @@ Uma visita começa às 10h, dura duas horas e pode terminar ao meio-dia. Por que
 
 Use Git 2.28 ou superior e Python 3.9 ou superior. O exercício começa no seu computador.
 
-[Baixar o kit de Git e CI/CD](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/git-cicd-starter-kit/pt-BR/GUIDE.md)
+[Baixar o kit de Git e CI/CD](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.1.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/git-cicd-starter-kit/pt-BR/GUIDE.md)
 
-ZIP · 24,1 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 24,2 KiB · v1.0.1 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
 
 ## 08 · Atendimento com IA
 
@@ -119,13 +119,13 @@ ZIP · 24,1 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCod
 
 ### O que acontece quando o cliente troca de canal?
 
-A cliente só quer trocar a visita de quinta se a equipe puder terminar até o meio-dia de sexta. Monte um teste por WhatsApp, site e telefone e confira quem assume o caso se não houver horário.
+A cliente só quer trocar a visita de quinta se a equipe puder terminar antes do meio-dia de sexta. Monte um teste por WhatsApp, site e telefone e confira quem assume o caso se não houver horário.
 
-Abra index.html no navegador. O roteiro funciona offline e não acessa a agenda.
+Extraia o ZIP e abra index.html no navegador. O roteiro funciona offline e não acessa a agenda.
 
-[Baixar o planejador de atendimento](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/customer-service-planner/pt-BR/GUIDE.md)
+[Baixar o planejador de atendimento](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.1.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/customer-service-planner/pt-BR/GUIDE.md)
 
-ZIP · 13,9 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 13,9 KiB · v1.0.1 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
 
 ## 09 · Voz como interface
 
@@ -135,11 +135,11 @@ ZIP · 13,9 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCod
 
 Cronometre o pedido e a revisão em cada método. Inclua o tempo para corrigir um nome, uma data ou um “não” que ficou de fora. Compare os totais quando os dois pedidos estiverem certos.
 
-Abra index.html no navegador. Use o ditado do seu aplicativo. O comparador não grava áudio.
+Extraia o ZIP e abra index.html no navegador. Use o ditado do seu aplicativo e anote os tempos em segundos. O comparador não grava áudio.
 
-[Baixar o comparador de voz e teclado](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/voice-vs-keyboard/pt-BR/GUIDE.md)
+[Baixar o comparador de voz e teclado](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.1.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/voice-vs-keyboard/pt-BR/GUIDE.md)
 
-ZIP · 13,4 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 13,5 KiB · v1.0.1 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
 
 ## 10 · IA para iniciantes
 
@@ -147,10 +147,10 @@ ZIP · 13,4 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCod
 
 ### Monte seu primeiro pedido para uma IA
 
-Refaça o teste da confeitaria com o exemplo preenchido. Confira se a resposta respeita o preço de R$ 180, o horário de fechamento e a necessidade de consultar a agenda. Depois, troque a encomenda por uma tarefa sua.
+Clique em “Usar exemplo fictício” para montar o pedido da confeitaria. Confira se a resposta respeita o preço de R$ 180, o horário de fechamento e a necessidade de consultar a agenda. Depois, troque a encomenda por uma tarefa sua.
 
-Abra index.html no navegador. Só você decide se quer copiar o pedido para um chat.
+Extraia o ZIP e abra index.html no navegador. Só você decide se quer copiar o pedido para um chat.
 
-[Baixar o guia interativo de prompts](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-1.0.0.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/first-ai-prompt/pt-BR/GUIDE.md)
+[Baixar o montador de pedidos](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-1.0.1.zip) · [Ver instruções](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/first-ai-prompt/pt-BR/GUIDE.md)
 
-ZIP · 13,3 KiB · v1.0.0 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode
+ZIP · 13,4 KiB · v1.0.1 · PT-BR + EN · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · WeaveCode

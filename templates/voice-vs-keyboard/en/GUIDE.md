@@ -5,7 +5,7 @@ Extract the ZIP and open [index.html](../index.html) in a current browser. Selec
 Choose two requests of similar difficulty. Dictate one in your usual app and type the other. This tool only measures time. Your dictation app handles the microphone.
 
 1. Agree the acceptance rule first, such as keeping Thursday booked if Friday is unavailable.
-2. Select a stage, start timing, then stop and record. Repeat for review and correction, including any rework. Alternatively type the seconds directly.
+2. Select a stage, start timing, then stop and record. Repeat for review and correction, including any rework. Each recording adds to the time already in the field. Clear the field first to redo a measurement. Alternatively type the seconds directly.
 3. Check both outputs. Only tick a method when its result is usable. Export each trial, reverse the order and repeat before drawing conclusions.
 
 ## Check the example

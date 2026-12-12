@@ -1,4 +1,4 @@
-# Minha aplicação está pronta para mudar de servidor?
+# O que você conseguiria recuperar se a VPS parasse agora?
 
 Antes de escolher o tamanho de uma VPS Ubuntu, descubra quanto tempo a empresa pode ficar sem o sistema e quantos pedidos admite reconstruir em uma recuperação. Uma loja que registra vinte pedidos por hora e aceita perder no máximo uma hora de dados precisa saber quais seriam os últimos vinte pedidos afetados, em média.
 
@@ -19,10 +19,10 @@ O programa lê um arquivo local. Dispensa contas, acesso à rede e conexão com 
 1. **Demanda.** Anote o pico de requisições, a memória sob carga, o tempo de resposta, o crescimento diário dos arquivos e as janelas de cópia. Compare a margem de capacidade com um pico representativo em ambiente de teste. Sem medidas, registre uma hipótese e um limite que acionará uma revisão.
 2. **Acesso.** Planeje contas administrativas individuais, chaves e recuperação pelo provedor. Defina quem aplica atualizações. Em uma mudança de acesso, preserve a sessão existente e valide outra antes de encerrá-la. Confira o [guia de OpenSSH do Ubuntu](https://documentation.ubuntu.com/server/how-to/security/openssh-server/).
 3. **Caminho do pedido.** Descreva o fluxo navegador → proxy reverso HTTPS → aplicação → banco privado. Mapeie cada porta publicada e o público previsto. A [publicação de portas do Docker](https://docs.docker.com/engine/network/port-publishing/) merece revisão separada das regras do host. Consulte também [Docker e firewalls](https://docs.docker.com/engine/network/packet-filtering-firewalls/).
-4. **Contêineres.** Identifique a versão exata da imagem, os volumes persistentes, as permissões necessárias e a origem dos segredos. Valide o destino do [proxy reverso](https://caddyserver.com/docs/caddyfile/directives/reverse_proxy). Só considere o serviço pronto depois de testar uma operação com as dependências necessárias. A [ordem de início do Compose](https://docs.docker.com/compose/how-tos/startup-order/) permite aguardar verificações de saúde.
+4. **Contêineres (containers).** Identifique a versão exata da imagem, os volumes persistentes, as permissões necessárias e a origem dos segredos. Valide o destino do [proxy reverso](https://nginx.org/en/docs/http/ngx_http_proxy_module.html). Só considere o serviço pronto depois de testar uma operação com as dependências necessárias. A [ordem de início do Compose](https://docs.docker.com/compose/how-tos/startup-order/) permite aguardar verificações de saúde.
 5. **Monitoramento.** Use o exemplo de uma compra fictícia. O pedido chegou uma única vez? Quanto demorou? Acompanhe volume, erros, latência e saturação. Registre como o plantonista recebe um alerta de teste e o que deve fazer.
 6. **Recuperação.** Inclua banco e arquivos no mesmo plano. Mantenha cópias protegidas fora da VPS. Restaure em um ambiente isolado com mensagens, cobranças e integrações externas desativadas. Confira dados e tempo até a primeira operação útil.
-7. **Entrega.** Registre imagem anterior e candidata, aprovador, critérios de interrupção e reversão. Se o banco mudar de formato, comprove compatibilidade ou ensaie uma recuperação alternativa. Rode a operação fictícia após a mudança e após a reversão.
+7. **Entrega (deploy).** Registre imagem anterior e candidata, aprovador, critérios de interrupção e reversão (rollback). Se o banco mudar de formato, comprove compatibilidade ou ensaie uma recuperação alternativa. Rode a operação fictícia após a mudança e após a reversão.
 
 ## Use evidências próprias
 

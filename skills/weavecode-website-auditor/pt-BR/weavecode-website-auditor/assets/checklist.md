@@ -24,6 +24,7 @@ Marque cada verificação concluída e registre o resultado ao lado. Onde faltar
 ## 4. Contato
 
 - [ ] Identifique o destino anunciado, rótulos dos campos, orientações e mensagens de erro disponíveis em material de teste.
+- [ ] Os botões de WhatsApp e de telefone mostram o contato da empresa? Confira o destino exibido sem abrir a conversa nem ligar.
 - [ ] Onde o percurso terminou? Separe os estados “botão visível”, “formulário aberto”, “envio registrado”, “confirmação exibida” e “recebimento conferido”. Para verificar o último, procure evidência da equipe com a mesma referência fictícia.
 - [ ] Caso o contato principal esteja indisponível, existe uma alternativa identificável?
 
@@ -38,7 +39,7 @@ Marque cada verificação concluída e registre o resultado ao lado. Onde faltar
 - [ ] Amplie o conteúdo e veja se consegue ler e operar os controles. O texto explica erros ou seleções sem depender só da cor?
 - [ ] Confira rótulos e descrições disponíveis. Sem teste de leitor de tela ou medição de contraste, deixe esses pontos em aberto.
 
-## 7. Consistência
+## 7. Coerência
 
 - [ ] Compare nome do serviço, condições, horário e ação entre a página inicial, o serviço e o contato. Transcreva somente as divergências relevantes.
 - [ ] Aponte o que uma mudança resolve para o visitante. Separe preferências de estilo das dificuldades observadas.

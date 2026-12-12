@@ -120,7 +120,7 @@ function state(){return Object.fromEntries([...$('edit').querySelectorAll('input
 function setValues(data){for(const [k,v] of Object.entries(data)){if(!$(k))continue;if($(k).type==='checkbox')$(k).checked=v;else $(k).value=v;}}
 function render(data={}){
   document.documentElement.lang=en?'en-GB':'pt-BR';
-  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'10 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.0.0',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Use dados fictícios. Exporte antes de fechar.','Works offline. This file does not send or automatically save your data. Use fictional details. Export before closing.')}))$(id).textContent=s;
+  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'10 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.0.1',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Não inclua dados pessoais nem confidenciais. Exporte antes de fechar.','Works offline. This file does not send or automatically save your data. Leave out personal and confidential details. Export before closing.')}))$(id).textContent=s;
   $('edit').innerHTML=layout();setValues(data);bind();update();
 }
 $('locale').onclick=()=>{const data=state();en=!en;render(data)};
@@ -140,14 +140,14 @@ function layout(){
  head(t('Seu primeiro pedido à IA','Your first AI request'),t('Descreva uma tarefa. Revise o pedido pronto e, se quiser, cole no chat de sua escolha. A página monta o texto no seu navegador.','Describe a task. Review the resulting request and paste it into your preferred chat. This page builds the text in your browser.'),t('Pedido pronto para copiar','Request to copy'));
  return pick('type',t('O que quer fazer?','What do you need?'),kinds())+
  field('goal',t('Qual resultado seria útil?','What outcome would help?'),t('Responder a uma encomenda de bolo','Reply to a cake enquiry'))+
- field('who',t('Para quem?','Who is this for?'),t('Cliente que quer retirar na sexta','Customer collecting on Friday'))+
+ field('who',t('Para quem?','Who is this for?'),t('Cliente que quer buscar na sexta','Customer collecting on Friday'))+
  area('facts',t('Informações confirmadas','Known facts'),t('Fechamos às 18h. Bolo simples por R$ 180.','We close at 6 pm. Plain cake costs £30.'))+
  area('unknown',t('O que ainda precisa ser conferido?','What still needs checking?'),t('Disponibilidade para sexta.','Availability on Friday.'))+
  area('limits',t('O que a IA deve evitar?','What should the AI avoid?'),t('Não confirmar a encomenda nem inventar prazo.','Do not confirm the order or guess dates.'))+
  field('format',t('Tamanho, tom ou formato','Length, tone or format'),t('Até três linhas, tom informal.','Up to three friendly lines.'))+
  tick('safe',t('Revisei e retirei dados pessoais, segredos e informações confidenciais.','I have removed private details, secrets and confidential information.'));
 }
-function example(){return {type:0,goal:t('Responder a uma encomenda de bolo de chocolate para 30 pessoas.','Reply to a request for a chocolate cake for 30 people.'),who:t('Cliente que quer retirar na sexta depois das 18h. A festa é sábado.','Customer asking for collection after 6 pm Friday for a Saturday party.'),facts:t('A loja fecha às 18h na sexta. O bolo simples custa R$ 180 e a decoração é à parte.','The shop closes at 6 pm on Friday. A plain cake costs £30. Decorations are extra.'),unknown:t('Agenda e possibilidade de retirada antes das 18h.','Availability and whether earlier collection is possible.'),limits:t('Não prometa a data ou desconto.','Do not promise a date or a discount.'),format:t('Até três linhas. Tom cordial.','Up to three friendly lines.')}}
+function example(){return {type:0,goal:t('Responder a uma encomenda de bolo de chocolate para 30 pessoas.','Reply to a request for a chocolate cake for 30 people.'),who:t('Cliente que quer buscar na sexta depois das 18h. A festa é sábado de manhã.','Customer asking for collection after 6 pm Friday for a Saturday party.'),facts:t('A loja fecha às 18h na sexta. O bolo simples custa R$ 180 e a decoração é à parte.','The shop closes at 6 pm on Friday. A plain cake costs £30. Decorations are extra.'),unknown:t('Agenda e se ela consegue buscar antes das 18h.','Availability and whether earlier collection is possible.'),limits:t('Não confirme a data nem ofereça entrega.','Do not promise a date or a discount.'),format:t('Até três linhas, do jeito que eu falaria no WhatsApp.','Up to three friendly lines.')}}
 function update(){
  if(!val('goal')||!val('facts'))return show(t('Comece pelo resultado e pelos fatos','Start with the goal and facts'),t('Preencha os dois campos ou experimente a encomenda fictícia.','Complete both fields or try the example order.'),false);
  const type=+val('type'), lines=[

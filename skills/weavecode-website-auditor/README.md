@@ -1,6 +1,6 @@
 # WeaveCode Website Auditor
 
-**04 · 1.0.0** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.0.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**04 · 1.0.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
 
 ## Avaliação de sites
 
