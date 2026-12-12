@@ -1,19 +1,19 @@
 # WeaveCode Website Auditor
 
-**Status: Planned / Planejado — not yet released / ainda não publicado.**
+**04 · 1.0.0-rc.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.0-rc.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
 
-Article 04 — Website evaluation with AI
+## Avaliação de sites
 
-## English
+Avalie a navegação e a jornada de contato e entregue um relatório com evidências. Extraia o ZIP e escolha uma das duas edições. Leia o guia antes de importar a pasta da skill ou de anexar os arquivos a um chat.
 
-Assess content clarity, navigation, mobile experience, contact journeys, performance and accessibility. Planned deliverables: a reusable skill, checklist and reporting template that distinguish observations from unverified claims.
+**Verificação** — Com uma captura de tela apenas, o relatório deve deixar o recebimento do formulário como pendente de verificação.
 
-## Português (Brasil)
+Prévia pública para avaliação. [Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
-Avaliar clareza, navegação, experiência mobile, contato, desempenho e acessibilidade. Entregáveis previstos: skill, checklist e relatório que diferenciem observações de hipóteses não verificadas.
+## Website evaluation
 
-## Downloads / Downloads
+Review navigation and contact journeys and produce an evidence-based report. Extract the ZIP and choose one edition. Read the guide before importing the skill directory or attaching files in a chat.
 
-Links will be added after release approval. / Os links serão adicionados após aprovação da publicação.
+**Check** — With only a screenshot, the report should leave message delivery unverified.
 
-[Resource catalogue / Catálogo](../../README.md) · [Proposed licence / Minuta de licença](../../docs/licensing/LICENSE-DRAFT.md)
+Public preview for evaluation. [Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)

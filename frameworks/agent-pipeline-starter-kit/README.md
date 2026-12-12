@@ -1,27 +1,19 @@
 # WeaveCode Agent Pipeline Starter Kit
 
-**Status: Planned / Planejado — not yet released / ainda não publicado.**
+**06 · 1.0.0-rc.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.0.0-rc.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
 
-Article 06 — AI agent pipelines / Esteiras de agentes de IA
+## Esteiras de agentes
 
-## English
+Coordene seis papéis de IA e verifique escopo, dependências e paralelismo. Extraia o ZIP e comece pelo guia. Use uma cópia de trabalho com os dados fictícios incluídos.
 
-A planned educational starter kit for coordinating AI agents in software engineering. It will cover six roles: interviewer, manager, orchestrator, executor, auditor and CI/CD dispatcher; small context-bounded chunks; serial and parallel execution groups; dependency and scope checks; model selection and escalation; independent audits with fresh sessions; persistent progress; and controlled pull request and CI/CD integration.
+**Verificação** — A matriz de exemplo deve produzir A → B e C em paralelo → D. Execute também os sete testes.
 
-Planned deliverables: a practical guide, independent role instructions or skills, a chunk matrix template, an execution and audit record template, a dispatcher checklist, and a small fictional worked example. The kit will focus on agent orchestration, complementing the more general AI Engineering Starter Kit.
+Prévia pública para avaliação. [Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
-This is a planned public educational adaptation, not a copy of the private agent pipelines repository or the internal Weave Flow package.
+## Agent pipelines
 
-## Português (Brasil)
+Coordinate six AI roles and check scope, dependencies and parallel work. Extract the ZIP and start with the guide. Work on a copy with the included fictional data.
 
-Kit introdutório educacional planejado para coordenar agentes de IA na engenharia de software. Abordará seis papéis: entrevistador, gerente, orquestrador, executor, auditor e despachante de CI/CD; chunks pequenos para contextos administráveis; grupos seriais e paralelos; dependências e escopos; seleção e escalonamento de modelos; auditorias independentes com sessões novas; persistência do progresso; e integração controlada de pull requests e CI/CD.
+**Check** — Expect A → B and C in parallel → D for the sample matrix. Run the seven tests too.
 
-Entregáveis previstos: guia prático, instruções ou skills independentes para os papéis, modelo de matriz de chunks, modelo de registro de execução e auditoria, checklist do despachante e um exemplo pequeno com dados fictícios. O kit terá foco em orquestração de agentes, complementando o AI Engineering Starter Kit, de escopo mais geral.
-
-Esta é uma adaptação educacional pública planejada, não uma cópia do repositório privado de esteiras de agentes nem do pacote interno Weave Flow.
-
-## Downloads / Downloads
-
-Links will be added after release approval. / Os links serão adicionados após aprovação da publicação.
-
-[Resource catalogue / Catálogo](../../README.md) · [Proposed licence / Minuta de licença](../../docs/licensing/LICENSE-DRAFT.md)
+Public preview for evaluation. [Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)

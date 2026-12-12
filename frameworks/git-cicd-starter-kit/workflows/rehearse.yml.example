@@ -1,0 +1,33 @@
+name: Localise candidate and rehearse only
+"on":
+  workflow_dispatch:
+    inputs:
+      candidate:
+        description: Full commit SHA on main to check
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  rehearsal:
+    name: candidate-rehearsal
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Match the chosen revision
+        env:
+          CANDIDATE: ${{ inputs.candidate }}
+        run: |
+          test "$GITHUB_REF" = "refs/heads/main"
+          test "$GITHUB_SHA" = "$CANDIDATE"
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Recheck without deploying
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -s demo/test_booking.py
+          python3 -B -m unittest discover -s demo -v
+          echo "Rehearsal passed for $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"

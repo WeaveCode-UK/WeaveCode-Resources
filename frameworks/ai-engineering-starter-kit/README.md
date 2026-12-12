@@ -1,19 +1,19 @@
 # WeaveCode AI Engineering Starter Kit
 
-**Status: Planned / Planejado — not yet released / ainda não publicado.**
+**03 · 1.0.0-rc.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.0-rc.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
 
-Article 03 — AI-assisted software engineering
+## Engenharia com IA
 
-## English
+Planeje, implemente e revise uma regra de frete com nove testes. Extraia o ZIP e comece pelo guia. Use uma cópia de trabalho com os dados fictícios incluídos.
 
-An introductory workflow for planning, implementation, independent review, version control and acceptance checks. Planned deliverables: practical guide, reusable skills and evidence templates.
+**Verificação** — Confira a linha de base, observe a falha prevista no limite e rode a solução. Preserve o teste de regressão.
 
-## Português (Brasil)
+Prévia pública para avaliação. [Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
-Fluxo introdutório de planejamento, implementação, revisão independente, versionamento e critérios de aceite. Entregáveis previstos: guia prático, skills e modelos de evidência.
+## AI-assisted engineering
 
-## Downloads / Downloads
+Plan, implement and review a delivery rule with nine tests. Extract the ZIP and start with the guide. Work on a copy with the included fictional data.
 
-Links will be added after release approval. / Os links serão adicionados após aprovação da publicação.
+**Check** — Run the baseline, observe the expected threshold failure and check the corrected version. Keep the regression test.
 
-[Resource catalogue / Catálogo](../../README.md) · [Proposed licence / Minuta de licença](../../docs/licensing/LICENSE-DRAFT.md)
+Public preview for evaluation. [Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)

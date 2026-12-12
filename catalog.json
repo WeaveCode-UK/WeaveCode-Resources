@@ -1,0 +1,192 @@
+[
+  {
+    "article": "01",
+    "slug": "skills-de-ia",
+    "name": "WeaveCode Skill Builder",
+    "version": "1.0.0-rc.1",
+    "status": "preview",
+    "languages": [
+      "pt-BR",
+      "en"
+    ],
+    "format": "skill",
+    "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/skills/weavecode-skill-builder",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.0-rc.1.zip",
+    "sha256": "321207493f4713a1f93e3ac7f06a2238d29346ae1e6aabf11d09265793cabf57",
+    "description": {
+      "pt-BR": "Converta uma explicação por voz ou texto em uma skill com critérios de aceite.",
+      "en": "Turn a spoken or written explanation into an agent skill with acceptance checks."
+    }
+  },
+  {
+    "article": "02",
+    "slug": "parceria-tecnologica",
+    "name": "WeaveCode Business Technology Assessment",
+    "version": "1.0.0-rc.1",
+    "status": "preview",
+    "languages": [
+      "pt-BR",
+      "en"
+    ],
+    "format": "html",
+    "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/business-technology-assessment",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.0-rc.1.zip",
+    "sha256": "f7aba60444f8bfcfa21c3811b1b98c0618033b93dd2bcfa76d8ad1d542d9dbf5",
+    "description": {
+      "pt-BR": "Compare o tempo gasto em três rotinas e escolha uma melhoria para experimentar.",
+      "en": "Compare three workloads and pick one improvement to try."
+    }
+  },
+  {
+    "article": "03",
+    "slug": "evolucao-ia-na-programacao",
+    "name": "WeaveCode AI Engineering Starter Kit",
+    "version": "1.0.0-rc.1",
+    "status": "preview",
+    "languages": [
+      "pt-BR",
+      "en"
+    ],
+    "format": "kit",
+    "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/ai-engineering-starter-kit",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.0-rc.1.zip",
+    "sha256": "2b762a80deb1f6fdddc5703135bbc4b863d63e8ad2df18d3713844a3ff85fe93",
+    "description": {
+      "pt-BR": "Planeje, implemente e revise uma regra de frete com nove testes.",
+      "en": "Plan, implement and review a delivery rule with nine tests."
+    }
+  },
+  {
+    "article": "04",
+    "slug": "avaliar-site-com-ia",
+    "name": "WeaveCode Website Auditor",
+    "version": "1.0.0-rc.1",
+    "status": "preview",
+    "languages": [
+      "pt-BR",
+      "en"
+    ],
+    "format": "skill",
+    "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/skills/weavecode-website-auditor",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.0-rc.1.zip",
+    "sha256": "09bd5cded2f407e9d1a42a7b051da3dd7700c4139bcec24a4b0ced64b208cb87",
+    "description": {
+      "pt-BR": "Avalie a navegação e a jornada de contato e entregue um relatório com evidências.",
+      "en": "Review navigation and contact journeys and produce an evidence-based report."
+    }
+  },
+  {
+    "article": "05",
+    "slug": "infraestrutura-vps-deploy-com-ia",
+    "name": "WeaveCode VPS Starter Kit",
+    "version": "1.0.0-rc.1",
+    "status": "preview",
+    "languages": [
+      "pt-BR",
+      "en"
+    ],
+    "format": "kit",
+    "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/vps-starter-kit",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0-rc.1.zip",
+    "sha256": "33d4cbff0a0fc3a6af6fd43f89894c812d9e3fbdb9bf282ad2467a1ae63ecb47",
+    "description": {
+      "pt-BR": "Revise evidências de operação e recuperação com um diagnóstico local em JSON.",
+      "en": "Review operations and recovery evidence with a local JSON check."
+    }
+  },
+  {
+    "article": "06",
+    "slug": "esteiras-de-agentes-de-ia",
+    "name": "WeaveCode Agent Pipeline Starter Kit",
+    "version": "1.0.0-rc.1",
+    "status": "preview",
+    "languages": [
+      "pt-BR",
+      "en"
+    ],
+    "format": "kit",
+    "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/agent-pipeline-starter-kit",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.0.0-rc.1.zip",
+    "sha256": "0506d29b3b36936616834d1de58d10b924f5c729dfdf4ac681a14be03bb9d13b",
+    "description": {
+      "pt-BR": "Coordene seis papéis de IA e verifique escopo, dependências e paralelismo.",
+      "en": "Coordinate six AI roles and check scope, dependencies and parallel work."
+    }
+  },
+  {
+    "article": "07",
+    "slug": "git-github-cicd",
+    "name": "WeaveCode Git & CI/CD Starter Kit",
+    "version": "1.0.0-rc.1",
+    "status": "preview",
+    "languages": [
+      "pt-BR",
+      "en"
+    ],
+    "format": "kit",
+    "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/git-cicd-starter-kit",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.0-rc.1.zip",
+    "sha256": "b8d18e588a431a3060f7b32af2fdeffee35fe69526b8f8621ad580e3318edb8f",
+    "description": {
+      "pt-BR": "Reproduza uma falha em uma agenda, aplique a correção e ensaie a revisão e a entrega.",
+      "en": "Reproduce a booking failure, apply the fix and rehearse review and delivery."
+    }
+  },
+  {
+    "article": "08",
+    "slug": "atendimento-com-ia",
+    "name": "WeaveCode Customer Service Planner",
+    "version": "1.0.0-rc.1",
+    "status": "preview",
+    "languages": [
+      "pt-BR",
+      "en"
+    ],
+    "format": "html",
+    "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/customer-service-planner",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.0-rc.1.zip",
+    "sha256": "efe3d5f8186ccff99f6463f7b52a51ae6a6427f8252b36d66476f542d2acc9ae",
+    "description": {
+      "pt-BR": "Monte um roteiro de teste para WhatsApp, site e telefone com passagem para uma pessoa.",
+      "en": "Build a test plan for WhatsApp, web and phone with a handover to staff."
+    }
+  },
+  {
+    "article": "09",
+    "slug": "voz-como-interface",
+    "name": "WeaveCode Voice vs Keyboard",
+    "version": "1.0.0-rc.1",
+    "status": "preview",
+    "languages": [
+      "pt-BR",
+      "en"
+    ],
+    "format": "html",
+    "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/voice-vs-keyboard",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.0-rc.1.zip",
+    "sha256": "e7cbf15ee98c05e583eb274507642644fc595b2511884df61fc1b6a06367ed1f",
+    "description": {
+      "pt-BR": "Cronometre ditado e digitação, incluindo o tempo para revisar e corrigir.",
+      "en": "Time dictation and typing, including review and correction."
+    }
+  },
+  {
+    "article": "10",
+    "slug": "descomplicando-ia-para-iniciantes",
+    "name": "WeaveCode First AI Prompt",
+    "version": "1.0.0-rc.1",
+    "status": "preview",
+    "languages": [
+      "pt-BR",
+      "en"
+    ],
+    "format": "html",
+    "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/first-ai-prompt",
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-1.0.0-rc.1.zip",
+    "sha256": "bbd9acb50bb0af05216dc5b13dba416314102b74e32cf75414c7f71b9f039245",
+    "description": {
+      "pt-BR": "Transforme uma tarefa em um pedido pronto para revisar e levar ao seu chat.",
+      "en": "Turn a task into a prompt you can review and take to your chat."
+    }
+  }
+]

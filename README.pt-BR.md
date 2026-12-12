@@ -1,39 +1,30 @@
 # WeaveCode Resources
 
-Biblioteca de recursos educacionais gratuitos, skills para agentes de IA, frameworks de engenharia, modelos e guias práticos desenvolvidos pela WeaveCode para ajudar pessoas e empresas a desenvolver software e adotar inteligência artificial.
+[English](README.md) · [WeaveCode](https://weavecode.co.uk/pt-br) · **Prévia pública 1.0.0-rc.1**
 
-[English](README.md) · [Site da WeaveCode](https://weavecode.co.uk/)
+Escolha um artigo e baixe o ZIP correspondente. Cada pacote inclui os dois idiomas. Extraia os arquivos e abra o guia em português. Nos recursos 02, 08, 09 e 10, abra **index.html** no navegador. Essas quatro ferramentas funcionam sem cadastro e sem instalação.
 
-## Catálogo
-
-| Artigo | Recurso | Tipo | Situação |
+| Artigo | Recurso e guia | O que você pode fazer | Baixar |
 | --- | --- | --- | --- |
-| 01 — Skills de IA | [WeaveCode Skill Builder](skills/weavecode-skill-builder/README.md) | Skill para agentes de IA | Planejado |
-| 02 — Parceria tecnológica | [WeaveCode Business Technology Assessment](templates/business-technology-assessment/README.md) | Diagnóstico empresarial | Planejado |
-| 03 — Evolução da IA na programação | [WeaveCode AI Engineering Starter Kit](frameworks/ai-engineering-starter-kit/README.md) | Framework de engenharia | Planejado |
-| 04 — Avaliação de sites com IA | [WeaveCode Website Auditor](skills/weavecode-website-auditor/README.md) | Skill para agentes de IA | Planejado |
-| 05 — Infraestrutura e deploy em VPS | [WeaveCode VPS Starter Kit](frameworks/vps-starter-kit/README.md) | Framework de infraestrutura | Planejado |
-| 06 — Esteiras de agentes de IA | [WeaveCode Agent Pipeline Starter Kit](frameworks/agent-pipeline-starter-kit/README.md) | Framework de orquestração de agentes | Planejado |
-| 07 — Git, GitHub e CI/CD | [WeaveCode Git & CI/CD Starter Kit](frameworks/git-cicd-starter-kit/README.md) | Framework de versionamento e CI/CD | Planejado |
+| 01 · Skills de IA | [Skill Builder](skills/weavecode-skill-builder/pt-BR/GUIDE.md) | Converta uma explicação por voz ou texto em uma skill com critérios de aceite. | [ZIP 01](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.0-rc.1.zip) |
+| 02 · Parceria tecnológica | [Business Technology Assessment](templates/business-technology-assessment/pt-BR/GUIDE.md) | Compare o tempo gasto em três rotinas e escolha uma melhoria para experimentar. | [ZIP 02](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.0-rc.1.zip) |
+| 03 · Engenharia com IA | [AI Engineering Starter Kit](frameworks/ai-engineering-starter-kit/pt-BR/GUIDE.md) | Planeje, implemente e revise uma regra de frete com nove testes. | [ZIP 03](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.0-rc.1.zip) |
+| 04 · Avaliação de sites | [Website Auditor](skills/weavecode-website-auditor/pt-BR/GUIDE.md) | Avalie a navegação e a jornada de contato e entregue um relatório com evidências. | [ZIP 04](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.0-rc.1.zip) |
+| 05 · Infraestrutura e deploy | [VPS Starter Kit](frameworks/vps-starter-kit/pt-BR/GUIDE.md) | Revise evidências de operação e recuperação com um diagnóstico local em JSON. | [ZIP 05](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0-rc.1.zip) |
+| 06 · Esteiras de agentes | [Agent Pipeline Starter Kit](frameworks/agent-pipeline-starter-kit/pt-BR/GUIDE.md) | Coordene seis papéis de IA e verifique escopo, dependências e paralelismo. | [ZIP 06](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.0.0-rc.1.zip) |
+| 07 · Git e entrega de software | [Git & CI/CD Starter Kit](frameworks/git-cicd-starter-kit/pt-BR/GUIDE.md) | Reproduza uma falha em uma agenda, aplique a correção e ensaie a revisão e a entrega. | [ZIP 07](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.0-rc.1.zip) |
+| 08 · Atendimento com IA | [Customer Service Planner](templates/customer-service-planner/pt-BR/GUIDE.md) | Monte um roteiro de teste para WhatsApp, site e telefone com passagem para uma pessoa. | [ZIP 08](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.0-rc.1.zip) |
+| 09 · Voz como interface | [Voice vs Keyboard](templates/voice-vs-keyboard/pt-BR/GUIDE.md) | Cronometre ditado e digitação, incluindo o tempo para revisar e corrigir. | [ZIP 09](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.0-rc.1.zip) |
+| 10 · IA para iniciantes | [First AI Prompt](templates/first-ai-prompt/pt-BR/GUIDE.md) | Transforme uma tarefa em um pedido pronto para revisar e levar ao seu chat. | [ZIP 10](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-1.0.0-rc.1.zip) |
 
-Os itens acima são entradas do catálogo, ainda não são materiais publicados. Cada recurso terá um link individual para download, sem a necessidade de baixar o repositório inteiro.
+## Por onde começar?
 
-## Organização
+Experimente o **10** para montar um pedido e o **01** para transformar uma rotina em uma skill. Nos exercícios técnicos, use Python 3.9 ou superior e Git onde estiver indicado. Os guias identificam exemplos que falham de propósito. Use dados fictícios, principalmente em aplicativos de terceiros. Confira os resultados antes de alterar sistemas reais.
 
-- `skills/`: instruções reutilizáveis para agentes.
-- `templates/`: documentos, checklists e diagnósticos.
-- `frameworks/`: conjuntos de procedimentos, skills e modelos.
+[Links por artigo e versão](catalog.json) · [Somas de verificação dos ZIPs](downloads/SHA256SUMS) · [Verificações realizadas](docs/verification.md)
 
-Cada recurso publicado deverá possuir edição em inglês e português brasileiro, versão, instruções de uso, exemplos quando pertinentes, notas de verificação e licença aplicável.
+## Condições de uso
 
-## Licenciamento
+Esta é uma prévia pública para avaliação. A [minuta de licença](docs/licensing/LICENSE-DRAFT.md) ainda está em análise. Consulte o [aviso](docs/licensing/NOTICE.md) incluído em cada pacote.
 
-A proposta permite uso pessoal, educacional e empresarial, restringindo a comercialização dos próprios materiais. A [minuta de licença](docs/licensing/LICENSE-DRAFT.md) ainda não está em vigor e não concede direitos adicionais de uso. A publicação dos recursos e da licença definitiva depende de aprovação. Os direitos legais existentes e os termos do GitHub permanecem aplicáveis.
-
-Este é um repositório educacional público, não um projeto open source aprovado pela OSI.
-
-## Qualidade e confidencialidade
-
-Os recursos públicos serão versões educacionais independentes. Não serão incluídos códigos privados, detalhes confidenciais da infraestrutura, credenciais, dados de clientes ou procedimentos internos proprietários. Exemplos utilizarão dados fictícios ou expressamente autorizados. Resultados de testes só serão apresentados quando houver evidência.
-
-Copyright © 2026 WeaveCode. Direitos reservados, salvo autorização expressa em licença aplicável ou por lei.
+Copyright © 2026 WeaveCode.

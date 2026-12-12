@@ -1,19 +1,19 @@
 # WeaveCode VPS Starter Kit
 
-**Status: Planned / Planejado — not yet released / ainda não publicado.**
+**05 · 1.0.0-rc.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.0-rc.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
 
-Article 05 — VPS infrastructure and deployment
+## Infraestrutura e deploy
 
-## English
+Revise evidências de operação e recuperação com um diagnóstico local em JSON. Extraia o ZIP e comece pelo guia. Use uma cópia de trabalho com os dados fictícios incluídos.
 
-Plan a proportionate Ubuntu VPS environment, covering secure access, containers, reverse proxy, observability, backup and deployment. Planned deliverables: an educational framework, diagnostic skills and checklists using generic examples only.
+**Verificação** — O exemplo inclui três pendências intencionais. O exercício funciona sem acesso a uma VPS real.
 
-## Português (Brasil)
+Prévia pública para avaliação. [Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
-Planejar uma VPS Ubuntu proporcional à aplicação, com acesso seguro, containers, proxy reverso, observabilidade, backup e deploy. Entregáveis previstos: framework educacional, skills de diagnóstico e checklists com exemplos genéricos.
+## Infrastructure and deployment
 
-## Downloads / Downloads
+Review operations and recovery evidence with a local JSON check. Extract the ZIP and start with the guide. Work on a copy with the included fictional data.
 
-Links will be added after release approval. / Os links serão adicionados após aprovação da publicação.
+**Check** — The exercise includes three deliberate gaps. You can run it without access to a live server.
 
-[Resource catalogue / Catálogo](../../README.md) · [Proposed licence / Minuta de licença](../../docs/licensing/LICENSE-DRAFT.md)
+Public preview for evaluation. [Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)

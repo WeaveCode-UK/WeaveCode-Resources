@@ -1,0 +1,9 @@
+diff --git a/demo/booking.py b/demo/booking.py
+--- a/demo/booking.py
++++ b/demo/booking.py
+@@ -6,4 +6,4 @@ def fits(start, duration, deadline):
+         raise ValueError("integer minutes required")
+     if not (0 <= start < 1440 and 0 < duration <= 1440 and 0 < deadline <= 1440):
+         raise ValueError("invalid minute range")
+-    return start + duration < deadline
++    return start + duration <= deadline

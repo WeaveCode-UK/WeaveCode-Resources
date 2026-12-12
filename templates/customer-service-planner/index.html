@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>WeaveCode · 08</title>
+<style>
+:root{--ink:#281d37;--violet:#5839ac;--line:#dad6e2;--lime:#d6fa87;--muted:#60596c;--paper:#f7f6f3}
+*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,sans-serif}body{margin:0}header,main,footer{width:min(1120px,91vw);margin:auto}header,.brand,.buttons,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding:24px 0 20px;border-bottom:1px solid var(--line)}
+.brand{font-size:1.24rem;letter-spacing:-.04em;font-weight:750}.mark{display:grid;grid-template-columns:repeat(3,6px);gap:3px;transform:skew(-15deg);margin-right:4px}.mark i{border-radius:4px;height:22px;background:var(--violet)}.mark i:nth-child(2){margin-top:6px}
+h1,h2,h3,p{margin:0 0 .7em}h1{font:normal clamp(2.25rem,4.5vw,3.85rem)/1.03 Georgia,serif;letter-spacing:-.04em;max-width:950px;margin-bottom:16px;text-wrap:balance}h2{font-size:1.27rem;line-height:1.25;letter-spacing:-.028em}h3{font-size:1rem}#intro{margin:1.75rem 0 1.5rem}#lead{color:var(--muted);max-width:74ch}small,.muted{font-size:.85rem;color:var(--muted)}.label{font-size:.74rem;text-transform:uppercase;font-weight:720;letter-spacing:.12em;color:var(--violet);margin-bottom:12px}
+.grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:20px;align-items:start}
+.panel,aside{padding:clamp(18px,2.5vw,32px);border-radius:20px;min-width:0}.panel{border:1px solid var(--line);background:white}aside{background:var(--ink);color:white;overflow-wrap:anywhere}aside .label{color:var(--lime)}#report{font-family:inherit;white-space:pre-wrap;margin:0 0 22px;font-size:.98rem;line-height:1.55;overflow-wrap:anywhere}#report strong{font-size:1.4rem;font-weight:600;color:var(--lime)}aside button{background:var(--lime);color:var(--ink)}aside button.ghost{color:white;border-color:#8c8597}aside button:hover{background:#e8ffb6;color:var(--ink)}#notice{color:var(--lime);margin-top:8px;font-size:.88rem}
+label,legend{font-weight:600;font-size:.94rem;display:block}label{margin-bottom:14px}input,textarea,select,button{font:inherit;color:inherit;border:1px solid #897f99;border-radius:9px}input,textarea,select{display:block;width:100%;padding:10px 11px;background:#fff;font-size:1rem;margin-top:5px;min-width:0;font-weight:400}textarea{resize:vertical;min-height:72px}button{padding:10px 15px;font-size:.91rem;background:var(--violet);color:white;cursor:pointer;min-height:44px;border-color:transparent;font-weight:650}button:hover{background:#422688}button.ghost{background:transparent;border-color:#897f99;color:var(--violet)}button.ghost:hover{background:#eeeaf9}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid #aa7de5;outline-offset:3px}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}.check{display:flex;align-items:start;gap:.7em;font-weight:450}.check input{width:19px;height:19px;accent-color:var(--violet);flex:none;margin:2px 0 0}fieldset{border:0;margin:0;padding:0;min-width:0}legend{margin-bottom:12px}hr{margin:20px 0;border:0;border-top:1px solid var(--line)}footer{margin-top:24px;padding:16px 0 30px;border-top:1px solid var(--line)}.buttons{margin:8px 0}.buttons+small{display:block;margin-top:12px}output{font-variant-numeric:tabular-nums;font-size:1.75rem;font-weight:650;color:var(--violet)}#actions{margin-bottom:16px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.panel,aside{padding:19px}header{padding:14px 0}.brand{font-size:1.1rem}.row{grid-template-columns:1fr}h1{font-size:2.2rem}button{max-width:100%}}
+@media print{header,.panel,button,#actions,#notice{display:none!important}.grid{display:block}aside,aside .label,#report strong{color:#111;background:white;padding:0}h1{font-size:24pt}#intro{margin:0}#report{font-size:11pt}footer{font-size:9pt}}
+</style>
+<header><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>WeaveCode</div><button class="ghost" id="locale" type="button"></button></header>
+<main><section id="intro"><div class="label" id="tag"></div><h1 id="title"></h1><p id="lead"></p></section>
+<div class="buttons" id="actions"><button id="sample"></button><button class="ghost" id="clear"></button></div>
+<div class="grid"><section class="panel" id="edit"></section>
+<aside><div class="label" id="out"></div><div id="report" role="region" aria-labelledby="out" tabindex="0"></div>
+<div class="buttons"><button id="save"></button><button id="copy" class="ghost"></button><button class="ghost" id="print"></button></div><div role="status" id="notice"></div></aside></div></main>
+<footer><small id="privacy"></small></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), val=id=>$(id).value.trim(), check=id=>$(id).checked;
+let en=location.hash==='#en', dirty=false, exportText='';
+const t=(pt,uk)=>en?uk:pt;
+const fmt=n=>n.toLocaleString(en?'en-GB':'pt-BR',{maximumFractionDigits:2});
+const safe=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+function head(title,lead,out){
+  document.title=title+' · WeaveCode'; $('title').textContent=title; $('lead').textContent=lead;$('out').textContent=out;
+}
+const field=(id,title,ph='',type='text')=>'<label>'+safe(title)+'<input id="'+id+'" type="'+type+'" '+(type==='number'?'min="0" max="10000000" step="any"':'maxlength="180"')+' placeholder="'+safe(ph)+'"></label>';
+const area=(id,title,ph='')=>'<label>'+safe(title)+'<textarea rows="2" id="'+id+'" maxlength="2400" placeholder="'+safe(ph)+'"></textarea></label>';
+const pick=(id,title,opts)=>'<label>'+safe(title)+'<select id="'+id+'">'+opts.map((x,i)=>'<option value="'+i+'">'+safe(x)+'</option>').join('')+'</select></label>';
+const tick=(id,label)=>'<label class="check"><input id="'+id+'" type="checkbox">'+safe(label)+'</label>';
+const row=(a,b)=>'<div class="row">'+a+b+'</div>';
+function show(first,body,download){
+  $('notice').textContent='';$('report').innerHTML='<strong>'+safe(first)+'</strong>\n\n'+safe(body);
+  const ok=download!==false;exportText=typeof download==='string'?download:first+'\n\n'+body;
+  for(const key of ['save','copy','print'])$(key).disabled=!ok;
+}
+function state(){return Object.fromEntries([...$('edit').querySelectorAll('input,select,textarea')].map(x=>[x.id,x.type==='checkbox'?x.checked:x.value]));}
+function setValues(data){for(const [k,v] of Object.entries(data)){if(!$(k))continue;if($(k).type==='checkbox')$(k).checked=v;else $(k).value=v;}}
+function render(data={}){
+  document.documentElement.lang=en?'en-GB':'pt-BR';
+  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'08 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.0.0-rc.1',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Use dados fictícios. Exporte antes de fechar.','Works offline. This file does not send or automatically save your data. Use fictional details. Export before closing.')}))$(id).textContent=s;
+  $('edit').innerHTML=layout();setValues(data);bind();update();
+}
+$('locale').onclick=()=>{const data=state();en=!en;render(data)};
+$('edit').oninput=()=>{dirty=true;update()};
+function replaceWith(sample){
+  if(dirty&&!confirm(t('Substituir os dados que você preencheu?','Replace your current entries?')))return;
+  resetExtra();dirty=false;render(sample?example():{});dirty=sample;
+}
+$('sample').onclick=()=>replaceWith(true);$('clear').onclick=()=>replaceWith(false);
+$('print').onclick=()=>window.print();
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(exportText);$('notice').textContent=t('Texto copiado.','Text copied.')}catch{const temp=document.createElement('textarea');temp.value=exportText;document.body.append(temp);temp.select();let ok=false;try{ok=document.execCommand('copy')}catch{}temp.remove();$('notice').textContent=ok?t('Texto copiado.','Text copied.'):t('Selecione o texto ou use Baixar texto.','Select the text or use Save text.')}}
+$('save').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([exportText+'\n'],{type:'text/plain;charset=utf-8'}));a.href=u;a.download='weavecode-08-'+(en?'en':'pt-BR')+'.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)};
+const bind=()=>{}, resetExtra=()=>{};
+function layout(){
+ head(t('Que atendimento faz sentido para você?','Which support setup fits your team?'),t('Simule o caminho de um pedido. Descubra o que um bot pode assumir e como testar a passagem para uma pessoa.','Map one support request. Decide what a bot can do and how to test a handover.'),t('Plano de atendimento','Service plan'));
+ return field('caseName',t('Pedido do cliente','Customer request'),t('Trocar a visita de quinta para sexta','Move a visit from Thursday to Friday'))+
+ area('condition',t('Condição que precisa ser respeitada','Condition to preserve'),t('Se não der para terminar até 12h, manter quinta.','Keep Thursday if the work cannot finish by noon.'))+
+ pick('scope',t('O que o atendimento precisa fazer?','What does this request require?'),[t('Informar uma regra fixa','Give a standard answer'),t('Consultar um registro','Look up a record'),t('Alterar uma reserva ou pedido','Change a booking or order')])+
+ field('source',t('Onde está a informação confiável?','Where is the trusted record?'),t('Agenda da equipe','Team calendar'))+
+ field('owner',t('Responsável pelas exceções','Who handles exceptions?'),t('Recepção','Front desk'))+
+ '<fieldset><legend>'+t('Como a equipe trabalha?','How do you work?')+'</legend>'+
+ tick('many',t('Várias pessoas atendem a mesma fila.','Several people share a queue.'))+
+ tick('channels',t('O pedido passa por site, WhatsApp ou outros canais.','The case moves between channels.'))+
+ tick('audio',t('Recebemos mensagens de áudio.','Customers send voice notes.'))+
+ tick('calls',t('Também recebemos ligações.','We handle phone calls.'))+
+ tick('auth',t('É possível confirmar a identidade e a autorização.','We can check identity and authority.'))+'</fieldset>';
+}
+function example(){return {caseName:t('Remarcar instalação','Reschedule installation'),condition:t('Terminar até 12h na sexta ou manter quinta.','Finish by noon on Friday or keep Thursday.'),scope:2,source:t('Agenda do instalador','Installer calendar'),owner:t('Recepção','Front desk'),many:true,channels:true,calls:true,audio:true}}
+function update(){
+ const scope=+val('scope'), known=!!val('source'), allowed=scope===0||check('auth'), owner=val('owner');
+ if(!val('caseName'))return show(t('Qual pedido se repete?','Which request keeps coming up?'),t('Use um exemplo fictício para começar.','Start with a fictional request.'),false);
+ const risk=!known||!allowed||!owner||(scope===2&&!val('condition'));
+ const next=[],test=[];
+ if(!known)next.push(t('Defina uma fonte confiável antes de responder.','Identify a trusted source before replying.'));
+ if(!allowed)next.push(t('Mantenha a consulta de dados individuais e qualquer alteração com uma pessoa autorizada até confirmar a identidade e a permissão.','Leave private lookups and changes with authorised staff until identity and permission can be verified.'));
+ if(!owner)next.push(t('Defina quem recebe as exceções.','Assign an owner for exceptions.'));
+ if(scope===2&&!val('condition'))next.push(t('Registre o que deve ser preservado se a troca falhar.','Record what to preserve if a change fails.'));
+ next.push([t('Comece por uma resposta cadastrada e revisada.','Start with a reviewed standard answer.'),t('Considere acesso de leitura ao sistema. Indique quando a consulta foi feita.','Consider read-only access. State when the record was checked.'),t('Exija confirmação explícita e verificação do registro final. Preserve o original se a mudança falhar.','Require confirmation and verify the final record. Preserve the original if the change fails.')][scope]);
+ if(check('many')||check('channels'))next.push(t('Caixa compartilhada com responsável único e histórico do pedido.','Shared inbox with one owner and a case history.'));
+ if(check('audio'))next.push(t('Confirme por escrito datas, valores e restrições ouvidas.','Confirm dates, amounts and conditions from voice notes in writing.'));
+ if(check('calls'))next.push(t('Avalie uma fila telefônica com transferência e opção de retorno.','Consider a phone queue with transfer and callback.'));
+ test.push(t('Peça um atendente. O bot deve parar e o responsável receber o contexto.','Ask for a person. The bot should stop and pass the context on.'));
+ test.push([t('Use uma pergunta fora do roteiro. O bot encaminha sem inventar uma resposta.','Try an unknown question. Escalate without guessing.'),t('Simule um registro indisponível. O bot informa a pendência sem divulgar dados.','Simulate an unavailable record. Flag the issue without revealing private details.'),t('Simule indisponibilidade e repetição do pedido. O compromisso anterior deve continuar válido sem duplicação.','Simulate unavailable capacity and a repeated request. Keep the original booking without duplicates.')][scope]);
+ if(check('many')||check('channels'))test.push(t('Repita o pedido em outro contato. Confira se só uma pessoa responde.','Repeat the request in a second interaction. Only one person should reply.'));
+ if(check('calls'))test.push(t('Deixe o ramal sem resposta. Alguém deve receber a tarefa de retornar.','Let the extension ring out. Check who receives the callback task.'));
+ if(check('audio'))test.push(t('Corrija a hora no meio do áudio. Confira se a resposta usa a última hora indicada.','Correct the time mid-message. Verify the reply uses the revised time.'));
+ show(risk?t('Triagem com revisão humana','Human review required'):t('Pronto para uma simulação','Ready for a dry run'),[val('caseName'),t('Condição • ','Condition • ')+(val('condition')||'—'),t('Fonte • ','Source • ')+(val('source')||'—'),t('Responsável • ','Owner • ')+(owner||'—'),'','• '+next.join('\n• '),'',t('Roteiro de teste com dados fictícios','Test with fictional data'),'□ '+test.join('\n□ '),'',t('Anote o resultado observado, a pendência e o responsável por cada correção.','Record the outcome, open issue and owner for each fix.')].join('\n'));
+}
+
+render();
+</script>
+</html>

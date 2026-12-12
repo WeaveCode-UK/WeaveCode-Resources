@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>WeaveCode · 02</title>
+<style>
+:root{--ink:#281d37;--violet:#5839ac;--line:#dad6e2;--lime:#d6fa87;--muted:#60596c;--paper:#f7f6f3}
+*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,sans-serif}body{margin:0}header,main,footer{width:min(1120px,91vw);margin:auto}header,.brand,.buttons,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding:24px 0 20px;border-bottom:1px solid var(--line)}
+.brand{font-size:1.24rem;letter-spacing:-.04em;font-weight:750}.mark{display:grid;grid-template-columns:repeat(3,6px);gap:3px;transform:skew(-15deg);margin-right:4px}.mark i{border-radius:4px;height:22px;background:var(--violet)}.mark i:nth-child(2){margin-top:6px}
+h1,h2,h3,p{margin:0 0 .7em}h1{font:normal clamp(2.25rem,4.5vw,3.85rem)/1.03 Georgia,serif;letter-spacing:-.04em;max-width:950px;margin-bottom:16px;text-wrap:balance}h2{font-size:1.27rem;line-height:1.25;letter-spacing:-.028em}h3{font-size:1rem}#intro{margin:1.75rem 0 1.5rem}#lead{color:var(--muted);max-width:74ch}small,.muted{font-size:.85rem;color:var(--muted)}.label{font-size:.74rem;text-transform:uppercase;font-weight:720;letter-spacing:.12em;color:var(--violet);margin-bottom:12px}
+.grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:20px;align-items:start}
+.panel,aside{padding:clamp(18px,2.5vw,32px);border-radius:20px;min-width:0}.panel{border:1px solid var(--line);background:white}aside{background:var(--ink);color:white;overflow-wrap:anywhere}aside .label{color:var(--lime)}#report{font-family:inherit;white-space:pre-wrap;margin:0 0 22px;font-size:.98rem;line-height:1.55;overflow-wrap:anywhere}#report strong{font-size:1.4rem;font-weight:600;color:var(--lime)}aside button{background:var(--lime);color:var(--ink)}aside button.ghost{color:white;border-color:#8c8597}aside button:hover{background:#e8ffb6;color:var(--ink)}#notice{color:var(--lime);margin-top:8px;font-size:.88rem}
+label,legend{font-weight:600;font-size:.94rem;display:block}label{margin-bottom:14px}input,textarea,select,button{font:inherit;color:inherit;border:1px solid #897f99;border-radius:9px}input,textarea,select{display:block;width:100%;padding:10px 11px;background:#fff;font-size:1rem;margin-top:5px;min-width:0;font-weight:400}textarea{resize:vertical;min-height:72px}button{padding:10px 15px;font-size:.91rem;background:var(--violet);color:white;cursor:pointer;min-height:44px;border-color:transparent;font-weight:650}button:hover{background:#422688}button.ghost{background:transparent;border-color:#897f99;color:var(--violet)}button.ghost:hover{background:#eeeaf9}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid #aa7de5;outline-offset:3px}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}.check{display:flex;align-items:start;gap:.7em;font-weight:450}.check input{width:19px;height:19px;accent-color:var(--violet);flex:none;margin:2px 0 0}fieldset{border:0;margin:0;padding:0;min-width:0}legend{margin-bottom:12px}hr{margin:20px 0;border:0;border-top:1px solid var(--line)}footer{margin-top:24px;padding:16px 0 30px;border-top:1px solid var(--line)}.buttons{margin:8px 0}.buttons+small{display:block;margin-top:12px}output{font-variant-numeric:tabular-nums;font-size:1.75rem;font-weight:650;color:var(--violet)}#actions{margin-bottom:16px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.panel,aside{padding:19px}header{padding:14px 0}.brand{font-size:1.1rem}.row{grid-template-columns:1fr}h1{font-size:2.2rem}button{max-width:100%}}
+@media print{header,.panel,button,#actions,#notice{display:none!important}.grid{display:block}aside,aside .label,#report strong{color:#111;background:white;padding:0}h1{font-size:24pt}#intro{margin:0}#report{font-size:11pt}footer{font-size:9pt}}
+</style>
+<header><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>WeaveCode</div><button class="ghost" id="locale" type="button"></button></header>
+<main><section id="intro"><div class="label" id="tag"></div><h1 id="title"></h1><p id="lead"></p></section>
+<div class="buttons" id="actions"><button id="sample"></button><button class="ghost" id="clear"></button></div>
+<div class="grid"><section class="panel" id="edit"></section>
+<aside><div class="label" id="out"></div><div id="report" role="region" aria-labelledby="out" tabindex="0"></div>
+<div class="buttons"><button id="save"></button><button id="copy" class="ghost"></button><button class="ghost" id="print"></button></div><div role="status" id="notice"></div></aside></div></main>
+<footer><small id="privacy"></small></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), val=id=>$(id).value.trim(), check=id=>$(id).checked;
+let en=location.hash==='#en', dirty=false, exportText='';
+const t=(pt,uk)=>en?uk:pt;
+const fmt=n=>n.toLocaleString(en?'en-GB':'pt-BR',{maximumFractionDigits:2});
+const safe=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+function head(title,lead,out){
+  document.title=title+' · WeaveCode'; $('title').textContent=title; $('lead').textContent=lead;$('out').textContent=out;
+}
+const field=(id,title,ph='',type='text')=>'<label>'+safe(title)+'<input id="'+id+'" type="'+type+'" '+(type==='number'?'min="0" max="10000000" step="any"':'maxlength="180"')+' placeholder="'+safe(ph)+'"></label>';
+const area=(id,title,ph='')=>'<label>'+safe(title)+'<textarea rows="2" id="'+id+'" maxlength="2400" placeholder="'+safe(ph)+'"></textarea></label>';
+const pick=(id,title,opts)=>'<label>'+safe(title)+'<select id="'+id+'">'+opts.map((x,i)=>'<option value="'+i+'">'+safe(x)+'</option>').join('')+'</select></label>';
+const tick=(id,label)=>'<label class="check"><input id="'+id+'" type="checkbox">'+safe(label)+'</label>';
+const row=(a,b)=>'<div class="row">'+a+b+'</div>';
+function show(first,body,download){
+  $('notice').textContent='';$('report').innerHTML='<strong>'+safe(first)+'</strong>\n\n'+safe(body);
+  const ok=download!==false;exportText=typeof download==='string'?download:first+'\n\n'+body;
+  for(const key of ['save','copy','print'])$(key).disabled=!ok;
+}
+function state(){return Object.fromEntries([...$('edit').querySelectorAll('input,select,textarea')].map(x=>[x.id,x.type==='checkbox'?x.checked:x.value]));}
+function setValues(data){for(const [k,v] of Object.entries(data)){if(!$(k))continue;if($(k).type==='checkbox')$(k).checked=v;else $(k).value=v;}}
+function render(data={}){
+  document.documentElement.lang=en?'en-GB':'pt-BR';
+  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'02 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.0.0-rc.1',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Use dados fictícios. Exporte antes de fechar.','Works offline. This file does not send or automatically save your data. Use fictional details. Export before closing.')}))$(id).textContent=s;
+  $('edit').innerHTML=layout();setValues(data);bind();update();
+}
+$('locale').onclick=()=>{const data=state();en=!en;render(data)};
+$('edit').oninput=()=>{dirty=true;update()};
+function replaceWith(sample){
+  if(dirty&&!confirm(t('Substituir os dados que você preencheu?','Replace your current entries?')))return;
+  resetExtra();dirty=false;render(sample?example():{});dirty=sample;
+}
+$('sample').onclick=()=>replaceWith(true);$('clear').onclick=()=>replaceWith(false);
+$('print').onclick=()=>window.print();
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(exportText);$('notice').textContent=t('Texto copiado.','Text copied.')}catch{const temp=document.createElement('textarea');temp.value=exportText;document.body.append(temp);temp.select();let ok=false;try{ok=document.execCommand('copy')}catch{}temp.remove();$('notice').textContent=ok?t('Texto copiado.','Text copied.'):t('Selecione o texto ou use Baixar texto.','Select the text or use Save text.')}}
+$('save').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([exportText+'\n'],{type:'text/plain;charset=utf-8'}));a.href=u;a.download='weavecode-02-'+(en?'en':'pt-BR')+'.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)};
+const bind=()=>{}, resetExtra=()=>{};
+function layout(){
+ head(t('Onde sua empresa perde tempo?','Where does your team lose time?'),t('Compare até três rotinas. Estime o tempo mensal de trabalho manual e escolha uma mudança pequena para testar.','Compare up to three tasks. Estimate monthly manual work and choose a small change to try.'),t('Mapa de prioridades','Priority map'));
+ return [0,1,2].map(i=>'<fieldset><legend>'+t('Rotina ','Task ')+(i+1)+'</legend>'+
+ field('task'+i,t('Atividade','Activity'),t('Atualizar pedidos','Update orders'))+
+ field('tools'+i,t('Ferramentas e etapas atuais','Current tools and steps'),t('Copiar e-mail para planilha','Copy email to a spreadsheet'))+
+ row(field('n'+i,t('Vezes por mês','Times per month'),'80','number'),field('m'+i,t('Minutos por vez','Minutes each time'),'5','number'))+
+ pick('cause'+i,t('Principal dificuldade','Main difficulty'),[t('Digitar os mesmos dados em dois lugares','Re-entering the same data'),t('Repetir uma regra conhecida','Repeating a fixed rule'),t('Interpretar textos ou documentos','Interpreting text or documents'),t('Falta um recurso no sistema','Missing software feature'),t('A equipe não tem um padrão','No agreed process')])+
+ field('owner'+i,t('Quem confere o resultado?','Who checks the outcome?'),t('Equipe de operações','Operations team'))+'</fieldset>').join('<hr>');
+}
+function example(){return {task0:t('Cadastrar orçamentos','Log quotes'),tools0:t('Formulário → CRM','Form → CRM'),n0:80,m0:6,owner0:t('Comercial','Sales'),task1:t('Conferir comprovantes','Check receipts'),tools1:t('Anexo → lista de pedidos','Attachment → order list'),n1:20,m1:10,cause1:2,owner1:t('Operações','Operations')}}
+function update(){
+ const items=[],warnings=[],ideas=[
+ t('Integração. Verifique se há importação nativa e teste cinco registros, incluindo um repetido.','Integration. Check for a built-in import and test five records, including a duplicate.'),
+ t('Automação por regras. Escreva a condição, o resultado esperado e uma exceção. Simule ambos.','Rule-based automation. Write the condition, outcome and one exception. Simulate both.'),
+ t('IA com revisão. Compare a extração de dez exemplos fictícios com a leitura de uma pessoa.','AI with review. Compare extraction from ten fictional examples with a human reading.'),
+ t('Software. Confira os recursos do sistema atual antes de encomendar um protótipo sob medida.','Software. Check existing features before commissioning a custom prototype.'),
+ t('Padronização. Peça a duas pessoas para executar a rotina e registre onde as decisões divergem.','Standardisation. Have two people perform the task and record where their decisions differ.')];
+ for(let i=0;i<3;i++){
+  const name=val('task'+i),n=+val('n'+i),m=+val('m'+i);
+  if(![name,val('n'+i),val('m'+i),val('tools'+i),val('owner'+i)].some(Boolean)&&val('cause'+i)==='0')continue;
+  if(!name||!Number.isInteger(n)||n<1||n>1e7||!Number.isFinite(m)||m<=0||m>1e7){warnings.push(t('Rotina ','Task ')+(i+1)+t(' • informe nome, volume mensal inteiro e minutos positivos (até 10 milhões).',' • enter a name, whole monthly volume and positive minutes (up to 10 million).'));continue;}
+  items.push({name,n,m,minutes:n*m,owner:val('owner'+i)||t('a definir','unassigned'),tools:val('tools'+i)||'—',why:$('cause'+i).selectedOptions[0].textContent,idea:ideas[+val('cause'+i)]});
+ }
+ if(!items.length)return show(t('Comece por uma rotina','Start with one task'),warnings.join('\n')||t('Preencha nome, frequência e duração. A maior carga mensal aparece primeiro.','Enter a name, frequency and duration. The highest workload comes first.'),false);
+ items.sort((a,b)=>b.minutes-a.minutes);
+ const total=items.reduce((sum,x)=>sum+x.minutes,0);
+ show(fmt(total/60)+t(' h por mês',' h per month'),[t('Tempo atual das rotinas completas. A economia depende do teste.','Current time for complete tasks. Savings depend on the trial.'),...warnings,...items.map((x,i)=> (i+1)+'. '+x.name+' • '+fmt(x.n)+' × '+fmt(x.m)+' min = '+fmt(x.minutes/60)+' h\n'+x.tools+'\n'+x.why+'\n'+x.idea+'\n'+t('Revisão por ','Review by ')+x.owner),t('Primeiro teste sugerido • ','First trial • ')+items[0].name+'\n'+t('Compare minutos e retrabalho antes e depois com o mesmo volume. Verifique custo e risco antes de ampliar.','Compare time and rework before and after at the same volume. Check cost and risk before expanding.')].join('\n\n'),!warnings.length);
+}
+
+render();
+</script>
+</html>

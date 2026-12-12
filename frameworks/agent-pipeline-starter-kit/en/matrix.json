@@ -1,0 +1,86 @@
+{
+  "parallelism": 2,
+  "chunks": [
+    {
+      "id": "A",
+      "source": "R1",
+      "task": "Define the free delivery threshold in cents.",
+      "owner": "Lia",
+      "risk": "low",
+      "model": "general",
+      "limit": 2000,
+      "after": [],
+      "reads": [
+        "brief.md"
+      ],
+      "writes": [
+        "spec/fee.md"
+      ],
+      "accept": "The contract covers three boundary inputs.",
+      "check": "Confirm 49999, 50000 and 50001 with the shop."
+    },
+    {
+      "id": "B",
+      "source": "R1",
+      "task": "Compute the delivery fee in cents.",
+      "owner": "Rio",
+      "risk": "medium",
+      "model": "coding",
+      "limit": 3000,
+      "after": [
+        "A"
+      ],
+      "reads": [
+        "spec/fee.md"
+      ],
+      "writes": [
+        "src/fee.py"
+      ],
+      "accept": "Return 1500, 0 and 0 for the three inputs in order.",
+      "check": "Run the three cases against the isolated function."
+    },
+    {
+      "id": "C",
+      "source": "R1",
+      "task": "Display the delivery threshold in the basket.",
+      "owner": "Kim",
+      "risk": "low",
+      "model": "general",
+      "limit": 2500,
+      "after": [
+        "A"
+      ],
+      "reads": [
+        "spec/fee.md"
+      ],
+      "writes": [
+        "src/cart.html"
+      ],
+      "accept": "Show free delivery from $500 inclusive.",
+      "check": "Read the copy on mobile and desktop."
+    },
+    {
+      "id": "D",
+      "source": "R1",
+      "task": "Test the basket with both changes combined.",
+      "owner": "Noa",
+      "risk": "medium",
+      "model": "coding",
+      "limit": 4000,
+      "after": [
+        "B",
+        "C"
+      ],
+      "reads": [
+        "src/fee.py",
+        "src/cart.html",
+        "spec/fee.md"
+      ],
+      "writes": [
+        "tests/cart.py"
+      ],
+      "accept": "The total matches the message for all three cases.",
+      "check": "Check totals 51499, 50000 and 50001 in the test environment."
+    }
+  ]
+}

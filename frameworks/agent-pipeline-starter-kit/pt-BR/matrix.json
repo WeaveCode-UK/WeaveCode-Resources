@@ -1,0 +1,86 @@
+{
+  "parallelism": 2,
+  "chunks": [
+    {
+      "id": "A",
+      "source": "R1",
+      "task": "Definir o limite do frete grátis em centavos.",
+      "owner": "Lia",
+      "risk": "baixo",
+      "model": "geral",
+      "limit": 2000,
+      "after": [],
+      "reads": [
+        "brief.md"
+      ],
+      "writes": [
+        "spec/fee.md"
+      ],
+      "accept": "O contrato cobre os três valores de fronteira.",
+      "check": "Conferir 49999, 50000 e 50001 com a loja."
+    },
+    {
+      "id": "B",
+      "source": "R1",
+      "task": "Calcular o frete em centavos.",
+      "owner": "Rio",
+      "risk": "médio",
+      "model": "código",
+      "limit": 3000,
+      "after": [
+        "A"
+      ],
+      "reads": [
+        "spec/fee.md"
+      ],
+      "writes": [
+        "src/fee.py"
+      ],
+      "accept": "Retornar 1500, 0 e 0 para os três valores, na ordem.",
+      "check": "Rodar os três exemplos no cálculo isolado."
+    },
+    {
+      "id": "C",
+      "source": "R1",
+      "task": "Mostrar a condição de frete no carrinho.",
+      "owner": "Kim",
+      "risk": "baixo",
+      "model": "geral",
+      "limit": 2500,
+      "after": [
+        "A"
+      ],
+      "reads": [
+        "spec/fee.md"
+      ],
+      "writes": [
+        "src/cart.html"
+      ],
+      "accept": "Exibir frete grátis a partir de R$ 500, inclusive.",
+      "check": "Ler o texto no celular e no computador."
+    },
+    {
+      "id": "D",
+      "source": "R1",
+      "task": "Testar o carrinho com as entregas integradas.",
+      "owner": "Noa",
+      "risk": "médio",
+      "model": "código",
+      "limit": 4000,
+      "after": [
+        "B",
+        "C"
+      ],
+      "reads": [
+        "src/fee.py",
+        "src/cart.html",
+        "spec/fee.md"
+      ],
+      "writes": [
+        "tests/cart.py"
+      ],
+      "accept": "O total e o aviso concordam nos três casos.",
+      "check": "Conferir no ambiente de teste os totais 51499, 50000 e 50001."
+    }
+  ]
+}

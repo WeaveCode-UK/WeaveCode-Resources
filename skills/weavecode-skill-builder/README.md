@@ -1,19 +1,19 @@
 # WeaveCode Skill Builder
 
-**Status: Planned / Planejado — not yet released / ainda não publicado.**
+**01 · 1.0.0-rc.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.0-rc.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
 
-Article 01 — AI skills
+## Skills de IA
 
-## English
+Converta uma explicação por voz ou texto em uma skill com critérios de aceite. Extraia o ZIP e escolha uma das duas edições. Leia o guia antes de importar a pasta da skill ou de anexar os arquivos a um chat.
 
-Create a reusable agent skill from a conversation or an existing process. Planned deliverables: SKILL.md, instructions, a starter template and examples with acceptance checks.
+**Verificação** — Teste os dois casos da ficha e veja se a skill pede os dados ausentes antes de agir.
 
-## Português (Brasil)
+Prévia pública para avaliação. [Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
-Criar uma skill reutilizável a partir de uma conversa ou processo existente. Entregáveis previstos: SKILL.md, instruções, modelo inicial e exemplos com critérios de aceite.
+## AI skills
 
-## Downloads / Downloads
+Turn a spoken or written explanation into an agent skill with acceptance checks. Extract the ZIP and choose one edition. Read the guide before importing the skill directory or attaching files in a chat.
 
-Links will be added after release approval. / Os links serão adicionados após aprovação da publicação.
+**Check** — Try both worksheet cases and check whether the skill asks for missing information before acting.
 
-[Resource catalogue / Catálogo](../../README.md) · [Proposed licence / Minuta de licença](../../docs/licensing/LICENSE-DRAFT.md)
+Public preview for evaluation. [Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)

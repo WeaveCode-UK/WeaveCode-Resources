@@ -1,0 +1,14 @@
+{
+  "access": true,
+  "exposure": true,
+  "proxy": true,
+  "readiness": true,
+  "alert": null,
+  "backup": true,
+  "restore": true,
+  "recovery": false,
+  "backup_age_min": 90,
+  "max_loss_min": 60,
+  "recovery_min": 42,
+  "max_outage_min": 60
+}

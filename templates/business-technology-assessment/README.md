@@ -1,19 +1,19 @@
 # WeaveCode Business Technology Assessment
 
-**Status: Planned / Planejado — not yet released / ainda não publicado.**
+**02 · 1.0.0-rc.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.0-rc.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
 
-Article 02 — Technology partnership
+## Parceria tecnológica
 
-## English
+Compare o tempo gasto em três rotinas e escolha uma melhoria para experimentar. Extraia o ZIP e abra **index.html** no navegador. Os dois idiomas estão no mesmo arquivo.
 
-Map business processes, existing tools, manual work, bottlenecks and opportunities for automation, integration or bespoke software. Planned deliverables: a fillable assessment and guidance for prioritising opportunities.
+**Verificação** — No exemplo, a tarefa de 8 horas aparece antes da de 3 horas e 20 minutos.
 
-## Português (Brasil)
+Prévia pública para avaliação. [Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
-Mapear processos, ferramentas, trabalho manual, gargalos e oportunidades de automação, integração ou software sob medida. Entregáveis previstos: diagnóstico preenchível e orientações para priorizar oportunidades.
+## Technology partnership
 
-## Downloads / Downloads
+Compare three workloads and pick one improvement to try. Unzip and open **index.html** in a browser. Select English before loading the sample.
 
-Links will be added after release approval. / Os links serão adicionados após aprovação da publicação.
+**Check** — The eight-hour task should rank above the three-hour and twenty-minute task.
 
-[Resource catalogue / Catálogo](../../README.md) · [Proposed licence / Minuta de licença](../../docs/licensing/LICENSE-DRAFT.md)
+Public preview for evaluation. [Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)

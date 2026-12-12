@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>WeaveCode · 10</title>
+<style>
+:root{--ink:#281d37;--violet:#5839ac;--line:#dad6e2;--lime:#d6fa87;--muted:#60596c;--paper:#f7f6f3}
+*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,sans-serif}body{margin:0}header,main,footer{width:min(1120px,91vw);margin:auto}header,.brand,.buttons,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding:24px 0 20px;border-bottom:1px solid var(--line)}
+.brand{font-size:1.24rem;letter-spacing:-.04em;font-weight:750}.mark{display:grid;grid-template-columns:repeat(3,6px);gap:3px;transform:skew(-15deg);margin-right:4px}.mark i{border-radius:4px;height:22px;background:var(--violet)}.mark i:nth-child(2){margin-top:6px}
+h1,h2,h3,p{margin:0 0 .7em}h1{font:normal clamp(2.25rem,4.5vw,3.85rem)/1.03 Georgia,serif;letter-spacing:-.04em;max-width:950px;margin-bottom:16px;text-wrap:balance}h2{font-size:1.27rem;line-height:1.25;letter-spacing:-.028em}h3{font-size:1rem}#intro{margin:1.75rem 0 1.5rem}#lead{color:var(--muted);max-width:74ch}small,.muted{font-size:.85rem;color:var(--muted)}.label{font-size:.74rem;text-transform:uppercase;font-weight:720;letter-spacing:.12em;color:var(--violet);margin-bottom:12px}
+.grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:20px;align-items:start}
+.panel,aside{padding:clamp(18px,2.5vw,32px);border-radius:20px;min-width:0}.panel{border:1px solid var(--line);background:white}aside{background:var(--ink);color:white;overflow-wrap:anywhere}aside .label{color:var(--lime)}#report{font-family:inherit;white-space:pre-wrap;margin:0 0 22px;font-size:.98rem;line-height:1.55;overflow-wrap:anywhere}#report strong{font-size:1.4rem;font-weight:600;color:var(--lime)}aside button{background:var(--lime);color:var(--ink)}aside button.ghost{color:white;border-color:#8c8597}aside button:hover{background:#e8ffb6;color:var(--ink)}#notice{color:var(--lime);margin-top:8px;font-size:.88rem}
+label,legend{font-weight:600;font-size:.94rem;display:block}label{margin-bottom:14px}input,textarea,select,button{font:inherit;color:inherit;border:1px solid #897f99;border-radius:9px}input,textarea,select{display:block;width:100%;padding:10px 11px;background:#fff;font-size:1rem;margin-top:5px;min-width:0;font-weight:400}textarea{resize:vertical;min-height:72px}button{padding:10px 15px;font-size:.91rem;background:var(--violet);color:white;cursor:pointer;min-height:44px;border-color:transparent;font-weight:650}button:hover{background:#422688}button.ghost{background:transparent;border-color:#897f99;color:var(--violet)}button.ghost:hover{background:#eeeaf9}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid #aa7de5;outline-offset:3px}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}.check{display:flex;align-items:start;gap:.7em;font-weight:450}.check input{width:19px;height:19px;accent-color:var(--violet);flex:none;margin:2px 0 0}fieldset{border:0;margin:0;padding:0;min-width:0}legend{margin-bottom:12px}hr{margin:20px 0;border:0;border-top:1px solid var(--line)}footer{margin-top:24px;padding:16px 0 30px;border-top:1px solid var(--line)}.buttons{margin:8px 0}.buttons+small{display:block;margin-top:12px}output{font-variant-numeric:tabular-nums;font-size:1.75rem;font-weight:650;color:var(--violet)}#actions{margin-bottom:16px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.panel,aside{padding:19px}header{padding:14px 0}.brand{font-size:1.1rem}.row{grid-template-columns:1fr}h1{font-size:2.2rem}button{max-width:100%}}
+@media print{header,.panel,button,#actions,#notice{display:none!important}.grid{display:block}aside,aside .label,#report strong{color:#111;background:white;padding:0}h1{font-size:24pt}#intro{margin:0}#report{font-size:11pt}footer{font-size:9pt}}
+</style>
+<header><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>WeaveCode</div><button class="ghost" id="locale" type="button"></button></header>
+<main><section id="intro"><div class="label" id="tag"></div><h1 id="title"></h1><p id="lead"></p></section>
+<div class="buttons" id="actions"><button id="sample"></button><button class="ghost" id="clear"></button></div>
+<div class="grid"><section class="panel" id="edit"></section>
+<aside><div class="label" id="out"></div><div id="report" role="region" aria-labelledby="out" tabindex="0"></div>
+<div class="buttons"><button id="save"></button><button id="copy" class="ghost"></button><button class="ghost" id="print"></button></div><div role="status" id="notice"></div></aside></div></main>
+<footer><small id="privacy"></small></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), val=id=>$(id).value.trim(), check=id=>$(id).checked;
+let en=location.hash==='#en', dirty=false, exportText='';
+const t=(pt,uk)=>en?uk:pt;
+const fmt=n=>n.toLocaleString(en?'en-GB':'pt-BR',{maximumFractionDigits:2});
+const safe=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+function head(title,lead,out){
+  document.title=title+' · WeaveCode'; $('title').textContent=title; $('lead').textContent=lead;$('out').textContent=out;
+}
+const field=(id,title,ph='',type='text')=>'<label>'+safe(title)+'<input id="'+id+'" type="'+type+'" '+(type==='number'?'min="0" max="10000000" step="any"':'maxlength="180"')+' placeholder="'+safe(ph)+'"></label>';
+const area=(id,title,ph='')=>'<label>'+safe(title)+'<textarea rows="2" id="'+id+'" maxlength="2400" placeholder="'+safe(ph)+'"></textarea></label>';
+const pick=(id,title,opts)=>'<label>'+safe(title)+'<select id="'+id+'">'+opts.map((x,i)=>'<option value="'+i+'">'+safe(x)+'</option>').join('')+'</select></label>';
+const tick=(id,label)=>'<label class="check"><input id="'+id+'" type="checkbox">'+safe(label)+'</label>';
+const row=(a,b)=>'<div class="row">'+a+b+'</div>';
+function show(first,body,download){
+  $('notice').textContent='';$('report').innerHTML='<strong>'+safe(first)+'</strong>\n\n'+safe(body);
+  const ok=download!==false;exportText=typeof download==='string'?download:first+'\n\n'+body;
+  for(const key of ['save','copy','print'])$(key).disabled=!ok;
+}
+function state(){return Object.fromEntries([...$('edit').querySelectorAll('input,select,textarea')].map(x=>[x.id,x.type==='checkbox'?x.checked:x.value]));}
+function setValues(data){for(const [k,v] of Object.entries(data)){if(!$(k))continue;if($(k).type==='checkbox')$(k).checked=v;else $(k).value=v;}}
+function render(data={}){
+  document.documentElement.lang=en?'en-GB':'pt-BR';
+  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'10 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.0.0-rc.1',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Use dados fictícios. Exporte antes de fechar.','Works offline. This file does not send or automatically save your data. Use fictional details. Export before closing.')}))$(id).textContent=s;
+  $('edit').innerHTML=layout();setValues(data);bind();update();
+}
+$('locale').onclick=()=>{const data=state();en=!en;render(data)};
+$('edit').oninput=()=>{dirty=true;update()};
+function replaceWith(sample){
+  if(dirty&&!confirm(t('Substituir os dados que você preencheu?','Replace your current entries?')))return;
+  resetExtra();dirty=false;render(sample?example():{});dirty=sample;
+}
+$('sample').onclick=()=>replaceWith(true);$('clear').onclick=()=>replaceWith(false);
+$('print').onclick=()=>window.print();
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(exportText);$('notice').textContent=t('Texto copiado.','Text copied.')}catch{const temp=document.createElement('textarea');temp.value=exportText;document.body.append(temp);temp.select();let ok=false;try{ok=document.execCommand('copy')}catch{}temp.remove();$('notice').textContent=ok?t('Texto copiado.','Text copied.'):t('Selecione o texto ou use Baixar texto.','Select the text or use Save text.')}}
+$('save').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([exportText+'\n'],{type:'text/plain;charset=utf-8'}));a.href=u;a.download='weavecode-10-'+(en?'en':'pt-BR')+'.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)};
+const bind=()=>{$('edit').addEventListener('input',uncheck,true)},resetExtra=()=>{};
+function uncheck(e){if(e.target.id!=='safe')$('safe').checked=false}
+function kinds(){return [t('Preparar uma resposta','Prepare a reply'),t('Comparar duas opções','Compare two options'),t('Organizar um processo','Organise a process'),t('Aprender um assunto','Learn a subject')]}
+function layout(){
+ head(t('Seu primeiro pedido à IA','Your first AI request'),t('Descreva uma tarefa. Revise o pedido pronto e, se quiser, cole no chat de sua escolha. A página monta o texto no seu navegador.','Describe a task. Review the resulting request and paste it into your preferred chat. This page builds the text in your browser.'),t('Pedido pronto para copiar','Request to copy'));
+ return pick('type',t('O que quer fazer?','What do you need?'),kinds())+
+ field('goal',t('Qual resultado seria útil?','What outcome would help?'),t('Responder a uma encomenda de bolo','Reply to a cake enquiry'))+
+ field('who',t('Para quem?','Who is this for?'),t('Cliente que quer retirar na sexta','Customer collecting on Friday'))+
+ area('facts',t('Informações confirmadas','Known facts'),t('Fechamos às 18h. Bolo simples por R$ 180.','We close at 6 pm. Plain cake costs £30.'))+
+ area('unknown',t('O que ainda precisa ser conferido?','What still needs checking?'),t('Disponibilidade para sexta.','Availability on Friday.'))+
+ area('limits',t('O que a IA deve evitar?','What should the AI avoid?'),t('Não confirmar a encomenda nem inventar prazo.','Do not confirm the order or guess dates.'))+
+ field('format',t('Tamanho, tom ou formato','Length, tone or format'),t('Até três linhas, tom informal.','Up to three friendly lines.'))+
+ tick('safe',t('Revisei e retirei dados pessoais, segredos e informações confidenciais.','I have removed private details, secrets and confidential information.'));
+}
+function example(){return {type:0,goal:t('Responder a uma encomenda de bolo de chocolate para 30 pessoas.','Reply to a request for a chocolate cake for 30 people.'),who:t('Cliente que quer retirar na sexta depois das 18h. A festa é sábado.','Customer asking for collection after 6 pm Friday for a Saturday party.'),facts:t('A loja fecha às 18h na sexta. O bolo simples custa R$ 180 e a decoração é à parte.','The shop closes at 6 pm on Friday. A plain cake costs £30. Decorations are extra.'),unknown:t('Agenda e possibilidade de retirada antes das 18h.','Availability and whether earlier collection is possible.'),limits:t('Não prometa a data ou desconto.','Do not promise a date or a discount.'),format:t('Até três linhas. Tom cordial.','Up to three friendly lines.')}}
+function update(){
+ if(!val('goal')||!val('facts'))return show(t('Comece pelo resultado e pelos fatos','Start with the goal and facts'),t('Preencha os dois campos ou experimente a encomenda fictícia.','Complete both fields or try the example order.'),false);
+ const type=+val('type'), lines=[
+ kinds()[type]+'. '+val('goal'),
+ val('who')&&t('Público • ','Audience • ')+val('who'),
+ t('Informações confirmadas • ','Known facts • ')+val('facts'),
+ val('unknown')&&t('Ainda preciso verificar • ','Still to verify • ')+val('unknown'),
+ val('limits')&&t('Limites • ','Limits • ')+val('limits'),
+ [t('Escreva um rascunho e inclua uma pergunta que resolva a pendência mais importante.','Draft a reply. Ask one question to resolve the most important uncertainty.'),t('Compare pelos mesmos critérios e aponte os dados que poderiam mudar a escolha.','Compare using the same criteria and flag facts that might change the choice.'),t('Separe etapas, responsáveis, exceções e o que comprova a conclusão.','List steps, owners, exceptions and evidence of completion.'),t('Use um exemplo do cotidiano e termine com um exercício e a solução comentada.','Use an everyday example. Finish with an exercise and a worked solution.')][type],
+ val('format')&&t('Formato • ','Format • ')+val('format'),
+ t('Use apenas os dados fornecidos como fatos sobre o meu caso. Sinalize dúvidas. Não envie mensagens nem execute ações externas.','Use only supplied facts about my situation. Flag uncertainties. Do not send messages or perform external actions.')].filter(Boolean).join('\n\n');
+ const ok=check('safe');
+ show(ok?t('Seu pedido','Your request'):t('Revise os dados antes de copiar','Review the details before copying'),lines+'\n\n—\n'+t('Depois de receber a resposta, compare datas, valores e condições com os fatos. Peça que a IA marque o que presumiu. A exportação inclui apenas o pedido.','After the reply, compare dates, amounts and conditions with the facts. Ask which assumptions the AI made. Only the request is exported.'),ok?lines:false);
+}
+
+render();
+</script>
+</html>
