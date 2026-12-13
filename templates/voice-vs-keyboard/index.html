@@ -120,14 +120,32 @@ function state(){return Object.fromEntries([...$('edit').querySelectorAll('input
 function setValues(data){for(const [k,v] of Object.entries(data)){if(!$(k))continue;if($(k).type==='checkbox')$(k).checked=v;else $(k).value=v;}}
 function render(data={}){
   document.documentElement.lang=en?'en-GB':'pt-BR';
-  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'09 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.0.1',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Não inclua dados pessoais nem confidenciais. Exporte antes de fechar.','Works offline. This file does not send or automatically save your data. Leave out personal and confidential details. Export before closing.')}))$(id).textContent=s;
+  $('locale').lang=en?'pt-BR':'en-GB';
+  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'09 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.1.0',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Não inclua dados pessoais nem confidenciais. Exporte antes de fechar.','Works offline. This file never sends your data or saves it automatically. Leave out personal and confidential details. Export before closing.')}))$(id).textContent=s;
   $('edit').innerHTML=layout();setValues(data);bind();update();
 }
-$('locale').onclick=()=>{const data=state();en=!en;render(data)};
-$('edit').oninput=()=>{dirty=true;update()};
+// Translate only the sample text the reader has not edited.
+const sampleText=new Map();
+$('locale').onclick=()=>{
+  const data=state();
+  en=!en;
+  const translated=example();
+  for(const [id,original] of sampleText){
+    if(data[id]!==original){sampleText.delete(id);continue}
+    data[id]=translated[id];
+    sampleText.set(id,translated[id]);
+  }
+  render(data);
+};
+$('edit').oninput=e=>{if(e?.target)sampleText.delete(e.target.id);dirty=true;update()};
 function replaceWith(sample){
   if(dirty&&!confirm(t('Substituir os dados que você preencheu?','Replace your current entries?')))return;
-  resetExtra();dirty=false;render(sample?example():{});dirty=sample;
+  resetExtra();sampleText.clear();
+  const values=sample?example():{};
+  for(const [id,value] of Object.entries(values)){
+    if(typeof value==='string')sampleText.set(id,value);
+  }
+  dirty=sample;render(values);
 }
 $('sample').onclick=()=>replaceWith(true);$('clear').onclick=()=>replaceWith(false);
 $('print').onclick=()=>window.print();
@@ -135,7 +153,7 @@ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(exportText);
 $('save').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([exportText+'\n'],{type:'text/plain;charset=utf-8'}));a.href=u;a.download='weavecode-09-'+(en?'en':'pt-BR')+'.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)};
 let timer=null,started=0,target=null;
 const names=()=>[t('Teclado','Keyboard'),t('Voz','Voice')];
-const part=()=>[t('Explicar','Compose'),t('Revisar e corrigir','Review and correct')];
+const part=()=>[t('Explicar','Explain the task'),t('Revisar e corrigir','Review and correct')];
 function resetExtra(){clearInterval(timer);timer=target=null}
 function clock(){return Math.max(0,(performance.now()-started)/1000)}
 function displayTime(){if(target){$('time').textContent=fmt(Math.floor(clock()*10)/10)+' s';$('measure').textContent=t('Parar e registrar','Stop and record');$('to').disabled=true}}
@@ -148,21 +166,21 @@ function bind(){
 }
 function layout(){
  head(t('Voz ou teclado? Meça até ficar certo.','Voice or keyboard? Time the whole task.'),t('Execute a tarefa no aplicativo que já usa. Digite os tempos ou cronometre cada etapa. Esta página não ativa o microfone.','Work in your usual app. Enter the times or time each step here. This page never activates your microphone.'),t('Resultado do teste','Trial results'));
- return area('task',t('Tarefa e condição para aceitar','Task and acceptance rule'),t('Remarcar somente se houver vaga.','Reschedule only if there is a free slot.'))+
+ return area('task',t('Tarefa e condição para aceitar','Task and what counts as a correct result'),t('Remarcar somente se houver vaga.','Reschedule only if there is a free slot.'))+
   '<h2>'+t('Cronômetro opcional','Optional stopwatch')+'</h2><label>'+t('Registrar tempo em','Record time for')+'<select id="to">'+names().map((a,i)=>part().map((b,j)=>'<option value="x'+i+j+'">'+a+' · '+b+'</option>').join('')).join('')+'</select></label>'+
   '<div class="line"><button type="button" id="measure">'+t('Iniciar','Start')+'</button><output aria-live="off" id="time">0 s</output></div>'+
-  names().map((a,i)=>'<hr><h2>'+a+'</h2>'+row(field('x'+i+'0',part()[0]+' (s)','30','number'),field('x'+i+'1',part()[1]+' (s)','0','number'))+tick('ok'+i,t('Conferi negações, nomes, números e condições. O resultado serve.','Checked negatives, names, numbers and conditions. The result is usable.'))).join('')+
+  names().map((a,i)=>'<hr><h2>'+a+'</h2>'+row(field('x'+i+'0',part()[0]+' (s)','30','number'),field('x'+i+'1',part()[1]+' (s)','0','number'))+tick('ok'+i,t('Conferi negações, nomes, números e condições. O resultado serve.','I checked for missing words such as “not”, and checked names, numbers and conditions. I can use the result.'))).join('')+
   area('note',t('Que detalhe se perdeu ou ficou mais claro?','What was missed or explained better?'));
 }
-function example(){return {task:t('Remarcar para sexta. Manter a visita de quinta até a de sexta estar confirmada.','Confirm Friday only if Thursday is kept if the change fails.'),x00:55,x01:5,x10:25,x11:20,ok0:true,ok1:true,note:t('Precisei corrigir a hora no ditado.','I corrected the time in the transcript.')}}
+function example(){return {task:t('Remarcar para sexta. Manter a visita de quinta até a de sexta estar confirmada.','Move the appointment to Friday. Keep Thursday booked until Friday is confirmed.'),x00:55,x01:5,x10:25,x11:20,ok0:true,ok1:true,note:t('Precisei corrigir a hora no ditado.','I had to correct the time in the transcript.')}}
 function update(){
  if(target)return show(t('Medição em andamento','Timing in progress'),t('Pare o cronômetro antes de comparar.','Stop the clock to compare.'),false);
  const entries=['x00','x01','x10','x11'].map(k=>val(k));
- if(entries.some((x,i)=>!x||!Number.isFinite(+x)||+x<0||+x>1e7||(i%2===0&&+x===0)))return show(t('Faltam tempos válidos','Enter valid times'),t('Preencha as quatro durações em segundos. Explicar exige tempo acima de zero. Se não houve correção, escreva zero na revisão.','Enter all four times in seconds. Composition must be positive. Enter zero for review if none was needed.'),false);
+ if(entries.some((x,i)=>!x||!Number.isFinite(+x)||+x<0||+x>1e7||(i%2===0&&+x===0)))return show(t('Faltam tempos válidos','Enter valid times'),t('Preencha as quatro durações em segundos. Explicar exige tempo acima de zero. Se não houve correção, escreva zero na revisão.','Enter all four times in seconds. The time to explain the task must be greater than zero. Enter zero if no review was needed.'),false);
  const [a,b,c,d]=entries.map(x=>Math.round(+x*100)/100),left=a+b,right=c+d,delta=Math.round((left-right)*100)/100;
- if(Math.min(a,c)<=0)return show(t('Tempo muito curto','Duration too short'),t('Use pelo menos 0,01 s para explicar.','Use at least 0.01 s for composition.'),false);
+ if(Math.min(a,c)<=0)return show(t('Tempo muito curto','Duration too short'),t('Use pelo menos 0,01 s para explicar.','Allow at least 0.01 s to explain the task.'),false);
  const good=check('ok0')&&check('ok1'), headline=!good?t('Conferência pendente','Review still needed'):delta===0?t('Mesmo tempo total','Same total time'):(delta>0?names()[1]:names()[0])+' · '+fmt(Math.abs(delta))+t(' s a menos',' s less');
- show(headline,[val('task')||t('Uma rodada de teste','One trial'),...names().map((x,i)=>x+' • '+fmt(i?c:a)+' + '+fmt(i?d:b)+' = '+fmt(i?right:left)+' s'+(check('ok'+i)?' ✓':' …')),'',good?(delta===0?t('Compare a clareza dos pedidos.','Compare the clarity of the instructions.'):t('Diferença em relação ao tempo total do teclado • ','Difference relative to total keyboard time • ')+fmt(100*Math.abs(delta)/left)+'%'):t('Compare só quando os dois pedidos atenderem à mesma regra.','Compare only after both versions meet the same rule.'),val('note'),'',t('Repita com outra tarefa de dificuldade semelhante e inverta a ordem. Uma rodada mede apenas este caso.','Repeat with a similar task in reverse order. One trial only measures this case.')].filter(x=>x!==undefined).join('\n'));
+ show(headline,[val('task')||t('Uma rodada de teste','One trial'),...names().map((x,i)=>x+' • '+fmt(i?c:a)+' + '+fmt(i?d:b)+' = '+fmt(i?right:left)+' s'+(check('ok'+i)?' ✓':' …')),'',good?(delta===0?t('Compare a clareza dos pedidos.','Compare the clarity of the instructions.'):t('Diferença em relação ao tempo total do teclado • ','Difference as a percentage of total typing time • ')+fmt(100*Math.abs(delta)/left)+'%'):t('Compare só quando os dois pedidos atenderem à mesma regra.','Compare only after both versions meet the same rule.'),val('note'),'',t('Repita com outra tarefa de dificuldade semelhante e inverta a ordem. Uma rodada mede apenas este caso.','Try a similar task and swap the order of the two methods. A single trial tells you about this task only.')].filter(x=>x!==undefined).join('\n'));
 }
 
 render();

@@ -1,16 +1,18 @@
 # WeaveCode Skill Builder · Turn a conversation into a reusable skill
 
-Pick a routine you have explained to someone twice. You will leave with a set of instructions an agent can follow, a worked example and a way to tell whether the next version is better.
+**[Download English ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-en-1.1.0.zip)** · [Overview](README.md) · [Português (Brasil)](../pt-BR/GUIDE.md)
+
+Pick a task you’ve already explained to someone twice. By the end of this exercise, you’ll have instructions an agent can follow, a worked example and a way to check whether the next version works better.
 
 ## Try it now
 
-1. If your application supports skill folders, use its import option with the [weavecode-skill-builder](weavecode-skill-builder/) folder, including `assets` and `references`. Choose one language.
-2. In an ordinary chat, attach [SKILL.md](weavecode-skill-builder/SKILL.md), the [template](weavecode-skill-builder/assets/skill-template.md) and the [test sheet](weavecode-skill-builder/assets/acceptance.md). If the chat cannot take files, paste the instructions and template. In that case, keep the material in the conversation where you plan to use it.
+1. If your app supports skills, import the whole [en/weavecode-skill-builder](weavecode-skill-builder/) folder. Look for the folder containing `SKILL.md`, `assets` and `references`. Import just one language.
+2. If you’re using a chat app, attach [SKILL.md](weavecode-skill-builder/SKILL.md), the [template](weavecode-skill-builder/assets/skill-template.md) and the [test sheet](weavecode-skill-builder/assets/acceptance.md). If the app doesn’t accept files, paste the instructions and template into the conversation where you’ll use them.
 3. Say or type the request below. The example is fictional.
 
-> Use WeaveCode Skill Builder. I want to teach an assistant how to handle party quotes. Before quoting, I need the date, guest count and whether the customer needs delivery. Sometimes they only want to know if we cover another town. Ask me one question at a time. I only want a draft reply.
+> Use WeaveCode Skill Builder. I want to teach an assistant how to prepare quotes for parties. Before quoting, I need the date, guest count and whether the customer needs delivery. Sometimes they only want to know if we cover another town. Ask me one question at a time. I only want a draft reply.
 
-The question about towns matters. The agent should find out how you check coverage and what happens if the list is missing. If it invents a town or a price, you have found a gap in the instructions.
+Watch how the agent handles the question about another town. It should ask how you check which towns you serve and what to do if the list is missing. If it invents a town or a price, you have found a gap in the instructions.
 
 ## If you prefer to speak
 

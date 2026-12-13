@@ -1,6 +1,8 @@
 # Simule a passagem do atendimento para a equipe
 
-Extraia o ZIP e abra [index.html](../index.html) em um navegador atualizado. Use o exemplo ou preencha com um caso fictício. A página funciona localmente. Exporte o resultado antes de fechar.
+**[Baixar ZIP em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-pt-BR-1.1.0.zip)** · [Apresentação](README.md) · [English](../en/GUIDE.md)
+
+Extraia o ZIP e abra [index.html](../index.html#pt-BR) em um navegador atualizado. Use o exemplo ou preencha com um caso fictício. A página funciona localmente. Exporte o resultado antes de fechar.
 
 Escolha um pedido de atendimento. Registre a condição que precisa ser preservada, a fonte da informação e a pessoa que pode intervir. Marque só os canais e controles disponíveis.
 

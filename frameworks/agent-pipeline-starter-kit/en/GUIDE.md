@@ -1,5 +1,7 @@
 # Plan an agent pipeline
 
+**[Download English ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-en-1.2.0.zip)** · [Overview](README.md) · [Português (Brasil)](../pt-BR/GUIDE.md)
+
 A shop wants free delivery on orders of $500 or more. Can the developer calculating the fee and the person writing the basket message work in parallel? Yes, once both know what happens at exactly $500. This exercise shows where to split the work and where to bring the changes together.
 
 ## Run the pipeline without an AI coordinator
@@ -25,6 +27,8 @@ python3 -B test_matrix.py
 
 The [worked matrix](matrix.json) describes a fictional shop. Its paths refer to files in an imaginary project. The checker `check_matrix.py` only reads the JSON and computes a possible order. It never opens the paths listed, calls models, runs project commands or creates branches.
 
+The plan takes three rounds if each task passes first time. The live example takes four because B deliberately fails its first review.
+
 | Expected round | Decision |
 | --- | --- |
 | 01 · A | Specify a fee of 1,500 cents below 50,000 and zero from that point onwards. |
@@ -36,6 +40,8 @@ To try a failure, copy the matrix to `my-matrix.json` at the root. Add `"src/fee
 ## Create your matrix
 
 Replace the rows in your copy. Use JSON without comments. Each task, or *chunk*, should have an outcome someone else can test.
+
+The auditor’s verdict here corresponds to the audit report in the article. A blocked task is an *impasse*. In a Git project, the isolated workspace is a *worktree*.
 
 | Field | How to fill it in |
 | --- | --- |
@@ -55,9 +61,9 @@ The checker detects invalid IDs, missing dependencies, cycles and declared write
 Six roles do not require six AI sessions. The coordinator skill helps a person or an agent set up and oversee the script. The queue runs by itself. Choose one language. Open each instruction in a compatible agent or paste its body into a dedicated session. One person can cover several roles. Assign independent review to someone other than the author.
 
 1. [Interviewer](skills/weavecode-pipeline-interview/SKILL.md) records decisions and examples.
-2. [Manager](skills/weavecode-pipeline-plan/SKILL.md) splits work and requests matrix review.
+2. [Manager](skills/weavecode-pipeline-plan/SKILL.md) breaks the work into tasks and requests an audit of the matrix. In the article, the orchestrator coordinates the creation of the matrix and the manager resolves impasses. In a small pipeline, one person can do both.
 3. [Orchestrator](skills/weavecode-pipeline-coordinate/SKILL.md) checks the scheduling rules and handles exceptions flagged by the script.
-4. [Executor](skills/weavecode-pipeline-execute/SKILL.md) implements in an isolated branch and work area for each task.
+4. [Executor](skills/weavecode-pipeline-execute/SKILL.md) makes each change in a separate branch and worktree.
 5. [Auditor](skills/weavecode-pipeline-audit/SKILL.md) verifies the exact revision in a fresh session.
 6. [Dispatcher](skills/weavecode-pipeline-dispatch/SKILL.md) tracks the pull request, checks and decisions on integration and release.
 

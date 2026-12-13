@@ -1,6 +1,8 @@
 # Onde a tecnologia pode ajudar primeiro?
 
-Extraia o ZIP e abra [index.html](../index.html) em um navegador atualizado. Use o exemplo ou preencha com as rotinas da sua empresa, sem dados pessoais. A página funciona localmente. Exporte o resultado antes de fechar.
+**[Baixar ZIP em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-pt-BR-1.1.0.zip)** · [Apresentação](README.md) · [English](../en/GUIDE.md)
+
+Extraia o ZIP e abra [index.html](../index.html#pt-BR) em um navegador atualizado. Use o exemplo ou preencha com as rotinas da sua empresa, sem dados pessoais. A página funciona localmente. Exporte o resultado antes de fechar.
 
 Pense no último pedido que alguém precisou copiar de uma ferramenta para outra. Use uma semana típica para estimar quantas vezes isso ocorre por mês.
 

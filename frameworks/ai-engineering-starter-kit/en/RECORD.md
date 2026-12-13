@@ -3,11 +3,11 @@
 Copy this file for each task. Mark missing evidence as pending. Redact any real data in attachments.
 
 - Request and decision owner —
-- Environment, branch and starting revision or original copy —
+- Environment, branch and starting commit or original copy —
 - Expected outcome, units and exceptions —
 - Allowed files and limits —
 - Main risk and reversal step —
-- Implementer, final revision and observed change —
+- Implementer, final commit and observed change —
 
 | Case | Input | Expected | Before | After | Command or action and evidence |
 | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ Copy this file for each task. Mark missing evidence as pending. Redact any real 
 | Exception | | | | | |
 | New case chosen by reviewer | | | | | |
 
-- Independent reviewer, revision checked and date —
+- Independent reviewer, commit checked and date —
 - Reproduced failures and corrections —
 - Outstanding checks and impact —
 - Code decision and reason —

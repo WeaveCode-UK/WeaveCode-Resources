@@ -1,5 +1,7 @@
 # WeaveCode Website Auditor · Avalie o caminho do cliente
 
+**[Baixar ZIP em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-pt-BR-1.1.0.zip)** · [Apresentação](README.md) · [English](../en/GUIDE.md)
+
 Escolha algo que uma pessoa deveria conseguir fazer no seu site. Tente pedir um orçamento, descobrir se a empresa atende sua cidade ou localizar a opção de reagendamento. Uma tarefa por vez ajuda a perceber onde o visitante pode desistir.
 
 ## Comece pelo material que você tem

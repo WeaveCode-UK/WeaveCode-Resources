@@ -1,5 +1,7 @@
 # Planeje uma esteira de agentes
 
+**[Baixar ZIP em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-pt-BR-1.2.0.zip)** · [Apresentação](README.md) · [English](../en/GUIDE.md)
+
 Uma loja quer frete grátis a partir de R$ 500. Quem calcula a taxa e quem escreve o aviso do carrinho podem trabalhar ao mesmo tempo? Sim, desde que tenham combinado se R$ 500 exatos dão direito ao desconto. Este exemplo mostra onde separar trabalho e onde juntar as entregas para conferir o resultado.
 
 ## Rode a esteira sem um modelo de IA na coordenação

@@ -1,23 +1,16 @@
 # WeaveCode Website Auditor
 
-**04 · 1.0.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**[English](en/README.md)** · **[Português (Brasil)](pt-BR/README.md)**
 
-## Avaliação de sites
+| 04 · v1.1.0 | Website Auditor | ZIP |
+| --- | --- | --- |
+| [English](en/README.md) | Review navigation and the steps to get in touch, then write up your findings. | [Download in English](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-en-1.1.0.zip) |
+| [Português (Brasil)](pt-BR/README.md) | Avalie a navegação e a jornada de contato e entregue um relatório com evidências. | [Baixar em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-pt-BR-1.1.0.zip) |
 
-Avalie a navegação e a jornada de contato e entregue um relatório com evidências. Extraia o ZIP e escolha uma das duas edições. Leia o guia antes de importar a pasta da skill ou de anexar os arquivos a um chat.
+[English guide](en/GUIDE.md) · [Guia em português](pt-BR/GUIDE.md)
 
-**Verificação** — Com uma captura de tela apenas, o relatório deve deixar o recebimento do formulário como pendente de verificação.
-
-[Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
-
-## Website evaluation
-
-Review navigation and contact journeys and produce an evidence-based report. Extract the ZIP and choose one edition. Read the guide before importing the skill directory or attaching files in a chat.
-
-**Check** — With only a screenshot, the report should leave message delivery unverified.
-
-[Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)
+[All resources](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.md) · [Todos os materiais](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
 ---
 
-Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)
+[WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · [Terms](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#english) · [Condições de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#português)

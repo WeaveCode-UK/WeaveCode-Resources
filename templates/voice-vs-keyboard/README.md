@@ -1,23 +1,20 @@
 # WeaveCode Voice vs Keyboard
 
-**09 · 1.0.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**[English](en/README.md)** · **[Português (Brasil)](pt-BR/README.md)**
 
-## Voz como interface
+| 09 · v1.1.0 | Voice vs Keyboard | ZIP |
+| --- | --- | --- |
+| [English](en/README.md) | Time dictation and typing, including review and correction. | [Download in English](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-en-1.1.0.zip) |
+| [Português (Brasil)](pt-BR/README.md) | Cronometre ditado e digitação, incluindo o tempo para revisar e corrigir. | [Baixar em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-pt-BR-1.1.0.zip) |
 
-Cronometre ditado e digitação, incluindo o tempo para revisar e corrigir. Extraia o ZIP e abra **index.html** no navegador. Os dois idiomas estão no mesmo arquivo.
+[English guide](en/GUIDE.md) · [Guia em português](pt-BR/GUIDE.md)
 
-**Verificação** — O exemplo compara 60 e 45 segundos. Retire uma confirmação e confira o aviso “Conferência pendente”.
+Open **index.html** after extraction. Use **Português** to switch languages.
 
-[Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
+Depois de extrair o ZIP, abra **index.html**. Se quiser mudar de idioma, selecione **English**.
 
-## Voice as an interface
-
-Time dictation and typing, including review and correction. Unzip and open **index.html** in a browser. Select English before loading the sample.
-
-**Check** — The sample compares 60 and 45 seconds. Untick one check and confirm that a review is due.
-
-[Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)
+[All resources](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.md) · [Todos os materiais](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
 ---
 
-Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)
+[WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · [Terms](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#english) · [Condições de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#português)

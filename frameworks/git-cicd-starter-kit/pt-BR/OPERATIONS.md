@@ -1,5 +1,7 @@
 # Papéis e decisões de entrega
 
+[Apresentação](README.md) · [English](../en/OPERATIONS.md)
+
 ## Quem faz o quê
 
 | Papel | Instrução | Evidência que deve deixar |

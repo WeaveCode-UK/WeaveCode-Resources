@@ -1,23 +1,16 @@
 # WeaveCode Git & CI/CD Starter Kit
 
-**07 · 1.0.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**[English](en/README.md)** · **[Português (Brasil)](pt-BR/README.md)**
 
-## Git e entrega de software
+| 07 · v1.1.0 | Git & CI/CD Starter Kit | ZIP |
+| --- | --- | --- |
+| [English](en/README.md) | Reproduce a booking failure, apply the fix and practise reviewing changes with Git. | [Download in English](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-en-1.1.0.zip) |
+| [Português (Brasil)](pt-BR/README.md) | Reproduza uma falha em uma agenda, aplique a correção e ensaie a revisão e a entrega. | [Baixar em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-pt-BR-1.1.0.zip) |
 
-Reproduza uma falha em uma agenda, aplique a correção e ensaie a revisão e a entrega. Extraia o ZIP e comece pelo guia. Use uma cópia de trabalho com os dados fictícios incluídos.
+[English guide](en/GUIDE.md) · [Guia em português](pt-BR/GUIDE.md)
 
-**Verificação** — Espere uma falha em quatro testes antes da correção e quatro sucessos depois dela. Os workflows de exemplo ficam inativos.
-
-[Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
-
-## Git and software delivery
-
-Reproduce a booking failure, apply the fix and rehearse review and delivery. Extract the ZIP and start with the guide. Work on a copy with the included fictional data.
-
-**Check** — Expect one failure in four tests before the patch and four passes afterwards. The sample workflows are inactive.
-
-[Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)
+[All resources](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.md) · [Todos os materiais](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
 ---
 
-Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)
+[WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · [Terms](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#english) · [Condições de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#português)

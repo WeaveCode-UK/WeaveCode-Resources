@@ -1,5 +1,7 @@
 # Como coordenar uma esteira sem usar IA
 
+[Apresentação](README.md) · [English](../en/ORCHESTRATOR.md)
+
 Uma loja promete frete grátis a partir de R$ 500. Quem escreveu o aviso acertou, mas o cálculo ainda cobra R$ 15 em uma compra de R$ 500 exatos. **Qual tarefa precisa ser refeita?**
 
 O script lê as dependências da [matriz](matrix.json) e os pareceres do auditor para decidir o próximo passo. A cada tentativa, ele inicia um processo para executar a tarefa e outro para conferir o resultado. Neste exercício, ambos usam regras locais. Tudo funciona offline, sem modelo de IA, chave de API ou pacotes adicionais.
@@ -54,7 +56,7 @@ Confira que B teve duas tentativas e C apenas uma. Para segurar novas rodadas, c
 
 ## Leve a ideia para outro projeto
 
-A matriz descreve o trabalho. Ela não fornece comandos para o script executar. O exemplo não altera um repositório Git nem publica software. Para ligar outros executores e auditores, consulte o [contrato dos adaptadores](../ADAPTERS.md) e as opções `--executor` e `--auditor`. Esses programas podem usar IA e gerar custos. A coordenação continua a cargo do script.
+A matriz descreve o trabalho. Ela não fornece comandos para o script executar. O exemplo não altera um repositório Git nem publica software. Para ligar outros executores e auditores, consulte o [contrato dos adaptadores](../ADAPTERS.md#português) e as opções `--executor` e `--auditor`. Esses programas podem usar IA e gerar custos. A coordenação continua a cargo do script.
 
 ---
 

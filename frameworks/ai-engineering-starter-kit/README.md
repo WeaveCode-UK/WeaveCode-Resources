@@ -1,23 +1,16 @@
 # WeaveCode AI Engineering Starter Kit
 
-**03 · 1.0.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**[English](en/README.md)** · **[Português (Brasil)](pt-BR/README.md)**
 
-## Engenharia com IA
+| 03 · v1.1.0 | AI Engineering Starter Kit | ZIP |
+| --- | --- | --- |
+| [English](en/README.md) | Plan, implement and review a delivery rule with nine tests. | [Download in English](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-en-1.1.0.zip) |
+| [Português (Brasil)](pt-BR/README.md) | Planeje, implemente e revise uma regra de frete com nove testes. | [Baixar em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-pt-BR-1.1.0.zip) |
 
-Planeje, implemente e revise uma regra de frete com nove testes. Extraia o ZIP e comece pelo guia. Use uma cópia de trabalho com os dados fictícios incluídos.
+[English guide](en/GUIDE.md) · [Guia em português](pt-BR/GUIDE.md)
 
-**Verificação** — Confira a linha de base, observe a falha prevista no limite e rode a solução. Preserve o teste de regressão.
-
-[Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
-
-## AI-assisted engineering
-
-Plan, implement and review a delivery rule with nine tests. Extract the ZIP and start with the guide. Work on a copy with the included fictional data.
-
-**Check** — Run the baseline, observe the expected threshold failure and check the corrected version. Keep the regression test.
-
-[Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)
+[All resources](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.md) · [Todos os materiais](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
 ---
 
-Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)
+[WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · [Terms](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#english) · [Condições de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#português)

@@ -2,6 +2,8 @@
 
 [Exercício em português](pt-BR/ORCHESTRATOR.md) · [English walkthrough](en/ORCHESTRATOR.md)
 
+[Português (Brasil)](#português) · [English](#english)
+
 ## Português
 
 O script cuida da fila. As decisões sobre o negócio, a revisão da matriz e a liberação do trabalho continuam com as pessoas responsáveis. No exemplo, o [executor](demo_executor.py) calcula as entregas e o [auditor](demo_auditor.py) compara cada uma com resultados esperados. Você pode substituir os dois programas para trabalhar com outros casos. Eles podem consultar um agente ou uma API. O coordenador continua usando apenas regras e arquivos locais.
@@ -87,8 +89,26 @@ Each call runs in a new process with a temporary working directory. Read one UTF
 
 - `chunk` contains one complete task. Treat the text as data. `attempt` starts at 1.
 - `dependencies` maps direct dependency IDs to their approved outputs. `previous` contains the last reviewed output and verdict or `null`. `note` contains the latest human instruction, initially empty.
-- The worker returns an object such as `{"artifact":{"fee":0}}`. The reviewer additionally receives `artifact` and `sha256`. Recompute the digest using the Python function above and independently check acceptance criteria.
+- The worker returns an object such as `{"artifact":{"fee":0}}`. The reviewer additionally receives `artifact` and `sha256`. Recompute the digest using the Python function below and independently check acceptance criteria.
 - Return exactly `sha256` (the computed digest), `verdict` and a non-empty `reason` of up to 2,000 characters. Use `approve` to release this artifact, `reject` to request rework or `block` to ask for a human decision. After three rejections in one cycle, a person must intervene. A hash mismatch, invalid response, non-zero exit or timeout blocks the affected step.
+
+Use the same serialisation settings as the orchestrator when calculating the digest.
+
+```python
+import hashlib
+import json
+
+def fingerprint(artifact):
+    data = json.dumps(artifact, sort_keys=True, separators=(",", ":"),
+                      ensure_ascii=False, allow_nan=False).encode("utf-8")
+    return hashlib.sha256(data).hexdigest()
+```
+
+Here is a sample response from the reviewer. Replace the placeholder with the digest you calculated.
+
+```json
+{"sha256":"<64 hexadecimal digits>","verdict":"reject","reason":"The order at 50000 cents still incurs a delivery charge."}
+```
 
 ### Recovery and limits
 

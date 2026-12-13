@@ -1,5 +1,7 @@
 # O que você conseguiria recuperar se a VPS parasse agora?
 
+**[Baixar ZIP em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-pt-BR-1.1.0.zip)** · [Apresentação](README.md) · [English](../en/GUIDE.md)
+
 Antes de escolher o tamanho de uma VPS Ubuntu, descubra quanto tempo a empresa pode ficar sem o sistema e quantos pedidos admite reconstruir em uma recuperação. Uma loja que registra vinte pedidos por hora e aceita perder no máximo uma hora de dados precisa saber quais seriam os últimos vinte pedidos afetados, em média.
 
 ## Teste em cinco minutos

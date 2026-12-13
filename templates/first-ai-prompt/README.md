@@ -1,23 +1,20 @@
 # WeaveCode First AI Prompt
 
-**10 · 1.0.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-1.0.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**[English](en/README.md)** · **[Português (Brasil)](pt-BR/README.md)**
 
-## IA para iniciantes
+| 10 · v1.1.0 | First AI Prompt | ZIP |
+| --- | --- | --- |
+| [English](en/README.md) | Turn a task into a prompt you can review and take to your chat. | [Download in English](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-en-1.1.0.zip) |
+| [Português (Brasil)](pt-BR/README.md) | Transforme uma tarefa em um pedido pronto para revisar e levar ao seu chat. | [Baixar em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-pt-BR-1.1.0.zip) |
 
-Transforme uma tarefa em um pedido pronto para revisar e levar ao seu chat. Extraia o ZIP e abra **index.html** no navegador. Os dois idiomas estão no mesmo arquivo.
+[English guide](en/GUIDE.md) · [Guia em português](pt-BR/GUIDE.md)
 
-**Verificação** — Mude um fato da encomenda depois de conferir os dados. A cópia e a exportação devem aguardar nova revisão.
+Open **index.html** after extraction. Use **Português** to switch languages.
 
-[Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
+Depois de extrair o ZIP, abra **index.html**. Se quiser mudar de idioma, selecione **English**.
 
-## AI for beginners
-
-Turn a task into a prompt you can review and take to your chat. Unzip and open **index.html** in a browser. Select English before loading the sample.
-
-**Check** — Change a fact in the cake order after review. Copy and export should require a new check.
-
-[Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)
+[All resources](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.md) · [Todos os materiais](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
 ---
 
-Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)
+[WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · [Terms](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#english) · [Condições de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#português)

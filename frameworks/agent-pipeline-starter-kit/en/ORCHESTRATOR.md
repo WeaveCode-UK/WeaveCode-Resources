@@ -1,8 +1,22 @@
 # Run a pipeline without an AI coordinator
 
+[Overview](README.md) · [Português (Brasil)](../pt-BR/ORCHESTRATOR.md)
+
 A shop promises free delivery on orders of $500 or more. The basket message is correct, but the calculation still adds $15 to an order worth exactly $500. **Which task needs another attempt?**
 
 The script reads the dependencies in the [matrix](matrix.json) and the auditor’s verdicts to decide what can run next. Each attempt starts one process to do the work and a separate one to check it. In this exercise, both use local rules. Everything runs offline without an AI model, API key or extra packages.
+
+## How this exercise differs from the script in the article
+
+WeaveCode uses a larger script to coordinate work across large task matrices. In both versions, the script manages the queue while people and agents make the decisions.
+
+- **Timing.** The script in the article checks the queue every minute. This kit runs successive rounds and then exits. Repeat the command to resume.
+- **Pausing and concurrency.** The article uses files named `PARAR` and `TETO`. This kit uses a `PAUSE` file and the `parallelism` field in the matrix. The script runs up to 16 tasks at a time.
+- **Phases and groups.** The kit has no phase approvals or task groups. The `after` field sets the order. The checker uses `reads` and `writes` to flag conflicting file access.
+- **Code.** This script records attempts and verdicts. It creates no Git worktrees and does not merge changes into a branch.
+- **Failures.** A worker error blocks the task immediately. The script in the article retries before recording an impasse. In this kit, an auditor’s rejection allows a correction until the third rejection blocks the task.
+- **Decisions.** Look for “Needs a decision” in the kit’s status file. The article calls this section “Needs the Manager”.
+- **Size.** The kit accepts up to 100 tasks per matrix.
 
 ## Run the example
 
@@ -42,7 +56,7 @@ Check that B ran twice and C only once. To pause new rounds, create an empty fil
 
 ## Try another project
 
-The matrix describes work. It supplies no commands for the script to execute. The example makes no Git changes or deployments. To connect your own workers and reviewers, read the [adapter contract](../ADAPTERS.md) for `--executor` and `--auditor`. These programs may use AI and incur costs. The script still handles coordination.
+The matrix describes work. It supplies no commands for the script to execute. The example makes no Git changes or deployments. To connect your own workers and reviewers, read the [adapter contract](../ADAPTERS.md#english) for `--executor` and `--auditor`. These programs may use AI and incur costs. The script still handles coordination.
 
 ---
 

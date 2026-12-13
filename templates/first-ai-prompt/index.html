@@ -120,14 +120,33 @@ function state(){return Object.fromEntries([...$('edit').querySelectorAll('input
 function setValues(data){for(const [k,v] of Object.entries(data)){if(!$(k))continue;if($(k).type==='checkbox')$(k).checked=v;else $(k).value=v;}}
 function render(data={}){
   document.documentElement.lang=en?'en-GB':'pt-BR';
-  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'10 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.0.1',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Não inclua dados pessoais nem confidenciais. Exporte antes de fechar.','Works offline. This file does not send or automatically save your data. Leave out personal and confidential details. Export before closing.')}))$(id).textContent=s;
+  $('locale').lang=en?'pt-BR':'en-GB';
+  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'10 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.1.0',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Não inclua dados pessoais nem confidenciais. Exporte antes de fechar.','Works offline. This file never sends your data or saves it automatically. Leave out personal and confidential details. Export before closing.')}))$(id).textContent=s;
   $('edit').innerHTML=layout();setValues(data);bind();update();
 }
-$('locale').onclick=()=>{const data=state();en=!en;render(data)};
-$('edit').oninput=()=>{dirty=true;update()};
+// Translate only the sample text the reader has not edited.
+const sampleText=new Map();
+$('locale').onclick=()=>{
+  const data=state();
+  en=!en;
+  const translated=example();
+  for(const [id,original] of sampleText){
+    if(data[id]!==original){sampleText.delete(id);continue}
+    data[id]=translated[id];
+    sampleText.set(id,translated[id]);
+  }
+  data.safe=false; // The translated prompt needs a fresh review.
+  render(data);
+};
+$('edit').oninput=e=>{if(e?.target)sampleText.delete(e.target.id);dirty=true;update()};
 function replaceWith(sample){
   if(dirty&&!confirm(t('Substituir os dados que você preencheu?','Replace your current entries?')))return;
-  resetExtra();dirty=false;render(sample?example():{});dirty=sample;
+  resetExtra();sampleText.clear();
+  const values=sample?example():{};
+  for(const [id,value] of Object.entries(values)){
+    if(typeof value==='string')sampleText.set(id,value);
+  }
+  dirty=sample;render(values);
 }
 $('sample').onclick=()=>replaceWith(true);$('clear').onclick=()=>replaceWith(false);
 $('print').onclick=()=>window.print();
@@ -135,19 +154,19 @@ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(exportText);
 $('save').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([exportText+'\n'],{type:'text/plain;charset=utf-8'}));a.href=u;a.download='weavecode-10-'+(en?'en':'pt-BR')+'.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)};
 const bind=()=>{$('edit').addEventListener('input',uncheck,true)},resetExtra=()=>{};
 function uncheck(e){if(e.target.id!=='safe')$('safe').checked=false}
-function kinds(){return [t('Preparar uma resposta','Prepare a reply'),t('Comparar duas opções','Compare two options'),t('Organizar um processo','Organise a process'),t('Aprender um assunto','Learn a subject')]}
+function kinds(){return [t('Preparar uma resposta','Prepare a reply'),t('Comparar duas opções','Compare two options'),t('Organizar um processo','Organise a process'),t('Aprender um assunto','Learn about a topic')]}
 function layout(){
- head(t('Seu primeiro pedido à IA','Your first AI request'),t('Descreva uma tarefa. Revise o pedido pronto e, se quiser, cole no chat de sua escolha. A página monta o texto no seu navegador.','Describe a task. Review the resulting request and paste it into your preferred chat. This page builds the text in your browser.'),t('Pedido pronto para copiar','Request to copy'));
+ head(t('Seu primeiro pedido à IA','Your first AI prompt'),t('Descreva uma tarefa. Revise o pedido pronto e, se quiser, cole no chat de sua escolha. A página monta o texto no seu navegador.','Describe a task, check the prompt and paste it into a chat if you wish. Your browser builds the prompt locally.'),t('Pedido pronto para copiar','Prompt to copy'));
  return pick('type',t('O que quer fazer?','What do you need?'),kinds())+
  field('goal',t('Qual resultado seria útil?','What outcome would help?'),t('Responder a uma encomenda de bolo','Reply to a cake enquiry'))+
- field('who',t('Para quem?','Who is this for?'),t('Cliente que quer buscar na sexta','Customer collecting on Friday'))+
- area('facts',t('Informações confirmadas','Known facts'),t('Fechamos às 18h. Bolo simples por R$ 180.','We close at 6 pm. Plain cake costs £30.'))+
+ field('who',t('Para quem?','Who is this for?'),t('Cliente que quer buscar na sexta','Customer asking to collect on Friday'))+
+ area('facts',t('Informações confirmadas','Known facts'),t('Fechamos às 18h. Bolo simples por R$ 180.','We close at 6 pm. A plain cake costs R$180.'))+
  area('unknown',t('O que ainda precisa ser conferido?','What still needs checking?'),t('Disponibilidade para sexta.','Availability on Friday.'))+
  area('limits',t('O que a IA deve evitar?','What should the AI avoid?'),t('Não confirmar a encomenda nem inventar prazo.','Do not confirm the order or guess dates.'))+
  field('format',t('Tamanho, tom ou formato','Length, tone or format'),t('Até três linhas, tom informal.','Up to three friendly lines.'))+
  tick('safe',t('Revisei e retirei dados pessoais, segredos e informações confidenciais.','I have removed private details, secrets and confidential information.'));
 }
-function example(){return {type:0,goal:t('Responder a uma encomenda de bolo de chocolate para 30 pessoas.','Reply to a request for a chocolate cake for 30 people.'),who:t('Cliente que quer buscar na sexta depois das 18h. A festa é sábado de manhã.','Customer asking for collection after 6 pm Friday for a Saturday party.'),facts:t('A loja fecha às 18h na sexta. O bolo simples custa R$ 180 e a decoração é à parte.','The shop closes at 6 pm on Friday. A plain cake costs £30. Decorations are extra.'),unknown:t('Agenda e se ela consegue buscar antes das 18h.','Availability and whether earlier collection is possible.'),limits:t('Não confirme a data nem ofereça entrega.','Do not promise a date or a discount.'),format:t('Até três linhas, do jeito que eu falaria no WhatsApp.','Up to three friendly lines.')}}
+function example(){return {type:0,goal:t('Responder a uma encomenda de bolo de chocolate para 30 pessoas.','Reply to a request for a chocolate cake for 30 people.'),who:t('Cliente que quer buscar na sexta depois das 18h. A festa é sábado de manhã.','The customer would like to collect after 6 pm on Friday. The party is on Saturday morning.'),facts:t('A loja fecha às 18h na sexta. O bolo simples custa R$ 180 e a decoração é à parte.','The shop closes at 6 pm on Friday. A plain cake costs R$180. Custom decorations cost extra.'),unknown:t('Agenda e se ela consegue buscar antes das 18h.','Whether we have space in the diary and whether the customer can collect before 6 pm.'),limits:t('Não confirme a data nem ofereça entrega.','Do not confirm the date or offer delivery.'),format:t('Até três linhas, do jeito que eu falaria no WhatsApp.','Use up to three lines, in a conversational WhatsApp style.')}}
 function update(){
  if(!val('goal')||!val('facts'))return show(t('Comece pelo resultado e pelos fatos','Start with the goal and facts'),t('Preencha os dois campos ou experimente a encomenda fictícia.','Complete both fields or try the example order.'),false);
  const type=+val('type'), lines=[
@@ -160,7 +179,7 @@ function update(){
  val('format')&&t('Formato • ','Format • ')+val('format'),
  t('Use apenas os dados fornecidos como fatos sobre o meu caso. Sinalize dúvidas. Não envie mensagens nem execute ações externas.','Use only supplied facts about my situation. Flag uncertainties. Do not send messages or perform external actions.')].filter(Boolean).join('\n\n');
  const ok=check('safe');
- show(ok?t('Seu pedido','Your request'):t('Revise os dados antes de copiar','Review the details before copying'),lines+'\n\n—\n'+t('Depois de receber a resposta, compare datas, valores e condições com os fatos. Peça que a IA marque o que presumiu. A exportação inclui apenas o pedido.','After the reply, compare dates, amounts and conditions with the facts. Ask which assumptions the AI made. Only the request is exported.'),ok?lines:false);
+ show(ok?t('Seu pedido','Your prompt'):t('Revise os dados antes de copiar','Review the details before copying'),lines+'\n\n—\n'+t('Depois de receber a resposta, compare datas, valores e condições com os fatos. Peça que a IA marque o que presumiu. A exportação inclui apenas o pedido.','Check the dates, amounts and conditions in the reply against the facts. Ask the AI to flag any assumptions it made. Only the prompt is exported.'),ok?lines:false);
 }
 
 render();

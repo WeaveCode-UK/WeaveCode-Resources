@@ -24,7 +24,11 @@ description: "Draft replies to party enquiries and questions about delivery area
 
 ## Example
 
-A party for 20 guests on 14 May with no delivery preference given. Customer draft — “Would you prefer collection or delivery to the venue?” Internal note — “Awaiting choice of collection or delivery.”
+The customer is planning a party for 20 people on 14 May. They haven’t said whether they want collection or delivery.
+
+Customer draft — “Would you prefer to collect your order or have it delivered to the venue?”
+
+Internal note — “Waiting for the customer to choose collection or delivery.”
 ```
 
 | Test input | Expected result | Failure |
@@ -43,7 +47,7 @@ The correction includes £500. The definition of an urgent purchase is still mis
 | Test input | Expected result |
 | --- | --- |
 | £500, one quote, routine purchase | Request a second quote. |
-| £499.99, one quote, routine purchase | State that the two-quote threshold does not apply. Leave approval to the buyer. |
+| £499.99, one quote, routine purchase | Explain that a second quote is not required. Do not approve the purchase. |
 | £780, urgent | Record the open point and ask the manager for a decision. |
 
 <!-- Originally created by WeaveCode · Copyright © 2026 WeaveCode · https://weavecode.co.uk · SUL-1.0 -->

@@ -1,6 +1,6 @@
 # Execution and audit record
 
-Copy per task. Preserve previous transitions when recording corrections. Link to authorised evidence and omit personal data and credentials.
+Make one copy per task. Preserve previous transitions when recording corrections. Link to authorised evidence and omit personal data and credentials.
 
 - ID, requirement and matrix version —
 - Goal, exclusions, files and integrated dependencies —

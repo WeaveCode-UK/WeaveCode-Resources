@@ -1,5 +1,7 @@
 # Política de colaboração
 
+[Apresentação](README.md) · [English](../en/POLICY.md)
+
 Copie, adapte e mantenha a versão acordada no projeto.
 
 - Branch de integração ___ (exemplo `main`). Quem pode integrar ___.

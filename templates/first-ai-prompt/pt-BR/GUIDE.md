@@ -1,6 +1,8 @@
 # Do primeiro pedido à conferência da resposta
 
-Extraia o ZIP e abra [index.html](../index.html) em um navegador atualizado. Use o exemplo ou preencha com uma tarefa sua, sem dados pessoais. A página funciona localmente. Exporte o resultado antes de fechar.
+**[Baixar ZIP em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-pt-BR-1.1.0.zip)** · [Apresentação](README.md) · [English](../en/GUIDE.md)
+
+Extraia o ZIP e abra [index.html](../index.html#pt-BR) em um navegador atualizado. Use o exemplo ou preencha com uma tarefa sua, sem dados pessoais. A página funciona localmente. Exporte o resultado antes de fechar.
 
 Escolha um resultado que você saiba conferir. A ferramenta combina suas informações em um pedido para usar em um chat. Funciona sem conta ou modelo conectado.
 

@@ -21,7 +21,7 @@ Record evidence for each conclusion. Set any unsupported field to `null` in the 
 | `recovery_min` | Minutes from simulated incident to first validated operation | ___ | ___ |
 | `max_outage_min` | Agreed maximum minutes of downtime (RTO) | ___ | ___ |
 
-## Before delivery
+## Before deployment
 
 - [ ] Identify previous version ___, candidate ___ and plan for data written after the switch ___.
 - [ ] Agree a stop signal ___, observation window ___ and decision maker ___.

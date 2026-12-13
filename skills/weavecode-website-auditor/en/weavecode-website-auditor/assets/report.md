@@ -29,9 +29,9 @@ Use short references such as E1 and E2. Remove identifying information from the 
 
 ## Fixes in priority order
 
-Repeat this block only for demonstrated issues. Include up to three.
+Use this block for confirmed issues only. Describe up to three in detail. List any remaining findings in priority order, one line per finding.
 
-- **Priority** — blocker, friction or refinement
+- **Priority** — blocker (high), friction (medium) or refinement (low). The ratings in brackets match the article.
 - **Fact and evidence** ______
 - **Observed consequence** ______
 - **Suggested change** ______

@@ -120,14 +120,32 @@ function state(){return Object.fromEntries([...$('edit').querySelectorAll('input
 function setValues(data){for(const [k,v] of Object.entries(data)){if(!$(k))continue;if($(k).type==='checkbox')$(k).checked=v;else $(k).value=v;}}
 function render(data={}){
   document.documentElement.lang=en?'en-GB':'pt-BR';
-  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'02 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.0.1',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Não inclua dados pessoais nem confidenciais. Exporte antes de fechar.','Works offline. This file does not send or automatically save your data. Leave out personal and confidential details. Export before closing.')}))$(id).textContent=s;
+  $('locale').lang=en?'pt-BR':'en-GB';
+  for(const [id,s] of Object.entries({locale:t('English','Português'),tag:'02 / '+t('Ferramenta prática','Practical tool')+'  ·  v1.1.0',sample:t('Usar exemplo fictício','Load a sample'),clear:t('Limpar','Clear'),save:t('Baixar texto','Save text'),print:t('Imprimir','Print'),copy:t('Copiar','Copy'),privacy:t('Funciona offline. Este arquivo não envia nem salva seus dados automaticamente. Não inclua dados pessoais nem confidenciais. Exporte antes de fechar.','Works offline. This file never sends your data or saves it automatically. Leave out personal and confidential details. Export before closing.')}))$(id).textContent=s;
   $('edit').innerHTML=layout();setValues(data);bind();update();
 }
-$('locale').onclick=()=>{const data=state();en=!en;render(data)};
-$('edit').oninput=()=>{dirty=true;update()};
+// Translate only the sample text the reader has not edited.
+const sampleText=new Map();
+$('locale').onclick=()=>{
+  const data=state();
+  en=!en;
+  const translated=example();
+  for(const [id,original] of sampleText){
+    if(data[id]!==original){sampleText.delete(id);continue}
+    data[id]=translated[id];
+    sampleText.set(id,translated[id]);
+  }
+  render(data);
+};
+$('edit').oninput=e=>{if(e?.target)sampleText.delete(e.target.id);dirty=true;update()};
 function replaceWith(sample){
   if(dirty&&!confirm(t('Substituir os dados que você preencheu?','Replace your current entries?')))return;
-  resetExtra();dirty=false;render(sample?example():{});dirty=sample;
+  resetExtra();sampleText.clear();
+  const values=sample?example():{};
+  for(const [id,value] of Object.entries(values)){
+    if(typeof value==='string')sampleText.set(id,value);
+  }
+  dirty=sample;render(values);
 }
 $('sample').onclick=()=>replaceWith(true);$('clear').onclick=()=>replaceWith(false);
 $('print').onclick=()=>window.print();
@@ -135,32 +153,32 @@ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(exportText);
 $('save').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([exportText+'\n'],{type:'text/plain;charset=utf-8'}));a.href=u;a.download='weavecode-02-'+(en?'en':'pt-BR')+'.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)};
 const bind=()=>{}, resetExtra=()=>{};
 function layout(){
- head(t('Onde sua empresa perde tempo?','Where does your team lose time?'),t('Compare até três rotinas. Estime o tempo mensal de trabalho manual e escolha uma mudança pequena para testar.','Compare up to three tasks. Estimate monthly manual work and choose a small change to try.'),t('Mapa de prioridades','Priority map'));
+ head(t('Onde sua empresa perde tempo?','Where does your team lose time?'),t('Compare até três rotinas. Estime o tempo mensal de trabalho manual e escolha uma mudança pequena para testar.','Compare up to three tasks. Estimate how much time they take each month and choose one small change to test.'),t('Mapa de prioridades','Where to start'));
  return [0,1,2].map(i=>'<fieldset><legend>'+t('Rotina ','Task ')+(i+1)+'</legend>'+
  field('task'+i,t('Atividade','Activity'),t('Atualizar pedidos','Update orders'))+
  field('tools'+i,t('Ferramentas e etapas atuais','Current tools and steps'),t('Copiar e-mail para planilha','Copy email to a spreadsheet'))+
- row(field('n'+i,t('Vezes por mês','Times per month'),'80','number'),field('m'+i,t('Minutos por vez','Minutes each time'),'5','number'))+
- pick('cause'+i,t('Principal dificuldade','Main difficulty'),[t('Digitar os mesmos dados em dois lugares','Re-entering the same data'),t('Repetir uma regra conhecida','Repeating a fixed rule'),t('Interpretar textos ou documentos','Interpreting text or documents'),t('Falta um recurso no sistema','Missing software feature'),t('A equipe não tem um padrão','No agreed process')])+
+ row(field('n'+i,t('Vezes por mês','Times a month'),'80','number'),field('m'+i,t('Minutos por vez','Minutes each time'),'5','number'))+
+ pick('cause'+i,t('Principal dificuldade','Main difficulty'),[t('Digitar os mesmos dados em dois lugares','Entering the same details in two places'),t('Repetir uma regra conhecida','Applying the same rule repeatedly'),t('Interpretar textos ou documentos','Interpreting text or documents'),t('Falta um recurso no sistema','Missing software feature'),t('A equipe não tem um padrão','No agreed process')])+
  field('owner'+i,t('Quem confere o resultado?','Who checks the outcome?'),t('Equipe de operações','Operations team'))+'</fieldset>').join('<hr>');
 }
-function example(){return {task0:t('Cadastrar contatos do site','Log quotes'),tools0:t('Formulário → sistema da clínica','Form → CRM'),n0:80,m0:6,owner0:t('Recepção','Sales'),task1:t('Conferir comprovantes','Check receipts'),tools1:t('Anexo → lista de pedidos','Attachment → order list'),n1:20,m1:10,cause1:2,owner1:t('Administrativo','Operations')}}
+function example(){return {task0:t('Cadastrar contatos do site','Enter website enquiries'),tools0:t('Formulário → sistema da clínica','Website form → dental practice software'),n0:80,m0:6,owner0:t('Recepção','Reception'),task1:t('Conferir comprovantes','Check payment receipts'),tools1:t('Anexo → lista de pedidos','Attachment → order list'),n1:20,m1:10,cause1:2,owner1:t('Administrativo','Administration')}}
 function update(){
  const items=[],warnings=[],ideas=[
- t('Integração. Verifique se há importação nativa e teste cinco registros, incluindo um repetido.','Integration. Check for a built-in import and test five records, including a duplicate.'),
- t('Automação por regras. Escreva a condição, o resultado esperado e uma exceção. Simule os dois casos.','Rule-based automation. Write the condition, outcome and one exception. Simulate both.'),
- t('IA com revisão. Compare a extração de dez exemplos fictícios com a leitura de uma pessoa.','AI with review. Compare extraction from ten fictional examples with a human reading.'),
- t('Software. Confira os recursos do sistema atual antes de encomendar um protótipo sob medida.','Software. Check existing features before commissioning a custom prototype.'),
- t('Padronização. Peça a duas pessoas para executar a rotina e registre onde as decisões divergem.','Standardisation. Have two people perform the task and record where their decisions differ.')];
+ t('Integração. Verifique se há importação nativa e teste cinco registros, incluindo um repetido.','Check whether your software can import records. Try five fictional records, including one duplicate.'),
+ t('Automação por regras. Escreva a condição, o resultado esperado e uma exceção. Simule os dois casos.','Write down the rule, the expected result and one exception. Test both the routine case and the exception.'),
+ t('IA com revisão. Compare a extração de dez exemplos fictícios com a leitura de uma pessoa.','Ask a person and an AI tool to extract the same details from ten fictional documents. Compare their results.'),
+ t('Software. Confira os recursos do sistema atual antes de encomendar um protótipo sob medida.','Check what your software already offers before commissioning a custom prototype.'),
+ t('Padronização. Peça a duas pessoas para executar a rotina e registre onde as decisões divergem.','Ask two people to perform the task and note where their decisions differ.')];
  for(let i=0;i<3;i++){
   const name=val('task'+i),n=+val('n'+i),m=+val('m'+i);
   if(![name,val('n'+i),val('m'+i),val('tools'+i),val('owner'+i)].some(Boolean)&&val('cause'+i)==='0')continue;
-  if(!name||!Number.isInteger(n)||n<1||n>1e7||!Number.isFinite(m)||m<=0||m>1e7){warnings.push(t('Rotina ','Task ')+(i+1)+t(' • informe a atividade, um número inteiro de vezes por mês e minutos por vez acima de zero (até 10 milhões).',' • enter a name, whole monthly volume and positive minutes (up to 10 million).'));continue;}
+  if(!name||!Number.isInteger(n)||n<1||n>1e7||!Number.isFinite(m)||m<=0||m>1e7){warnings.push(t('Rotina ','Task ')+(i+1)+t(' • informe a atividade, um número inteiro de vezes por mês e minutos por vez acima de zero (até 10 milhões).',' • fill in Activity, Times a month and Minutes each time. Both numbers must be greater than zero and at most 10 million. Use a whole number for Times a month.'));continue;}
   items.push({name,n,m,minutes:n*m,owner:val('owner'+i)||t('a definir','unassigned'),tools:val('tools'+i)||'—',why:$('cause'+i).selectedOptions[0].textContent,idea:ideas[+val('cause'+i)]});
  }
- if(!items.length)return show(t('Comece por uma rotina','Start with one task'),warnings.join('\n')||t('Preencha atividade, vezes por mês e minutos por vez. A maior carga mensal aparece primeiro.','Enter a name, frequency and duration. The highest workload comes first.'),false);
+ if(!items.length)return show(t('Comece por uma rotina','Start with one task'),warnings.join('\n')||t('Preencha atividade, vezes por mês e minutos por vez. A maior carga mensal aparece primeiro.','Fill in Activity, Times a month and Minutes each time. The most time-consuming task appears first.'),false);
  items.sort((a,b)=>b.minutes-a.minutes);
  const total=items.reduce((sum,x)=>sum+x.minutes,0);
- show(fmt(total/60)+t(' h por mês',' h per month'),[t('Tempo gasto hoje com essas rotinas. A economia só aparece depois do teste.','Current time for complete tasks. Savings depend on the trial.'),...warnings,...items.map((x,i)=> (i+1)+'. '+x.name+' • '+fmt(x.n)+' × '+fmt(x.m)+' min = '+fmt(x.minutes/60)+' h\n'+x.tools+'\n'+x.why+'\n'+x.idea+'\n'+t('Revisão por ','Review by ')+x.owner),t('Primeiro teste sugerido • ','First trial • ')+items[0].name+'\n'+t('Compare minutos e retrabalho antes e depois com o mesmo volume. Verifique custo e risco antes de ampliar.','Compare time and rework before and after at the same volume. Check cost and risk before expanding.')].join('\n\n'),!warnings.length);
+ show(fmt(total/60)+t(' h por mês',' h per month'),[t('Tempo gasto hoje com essas rotinas. A economia só aparece depois do teste.','This is how long these tasks currently take. Measure any time saved after the trial.'),...warnings,...items.map((x,i)=> (i+1)+'. '+x.name+' • '+fmt(x.n)+' × '+fmt(x.m)+' min = '+fmt(x.minutes/60)+' h\n'+x.tools+'\n'+x.why+'\n'+x.idea+'\n'+t('Revisão por ','Checked by ')+x.owner),t('Primeiro teste sugerido • ','Suggested first trial • ')+items[0].name+'\n'+t('Compare minutos e retrabalho antes e depois com o mesmo volume. Verifique custo e risco antes de ampliar.','Compare the time and rework for the same number of cases before and after the trial. Check costs and risks before rolling out the change.')].join('\n\n'),!warnings.length);
 }
 
 render();

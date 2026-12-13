@@ -1,23 +1,20 @@
 # WeaveCode Customer Service Planner
 
-**08 · 1.0.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**[English](en/README.md)** · **[Português (Brasil)](pt-BR/README.md)**
 
-## Atendimento com IA
+| 08 · v1.1.0 | Customer Service Planner | ZIP |
+| --- | --- | --- |
+| [English](en/README.md) | Build a test plan for WhatsApp, web and phone with a handover to a person. | [Download in English](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-en-1.1.0.zip) |
+| [Português (Brasil)](pt-BR/README.md) | Monte um roteiro de teste para WhatsApp, site e telefone com passagem para uma pessoa. | [Baixar em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-pt-BR-1.1.0.zip) |
 
-Monte um roteiro de teste para WhatsApp, site e telefone com passagem para uma pessoa. Extraia o ZIP e abra **index.html** no navegador. Os dois idiomas estão no mesmo arquivo.
+[English guide](en/GUIDE.md) · [Guia em português](pt-BR/GUIDE.md)
 
-**Verificação** — No exemplo, marque a última caixa e depois retire a fonte de consulta. O plano deve voltar a solicitar revisão humana.
+Open **index.html** after extraction. Use **Português** to switch languages.
 
-[Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
+Depois de extrair o ZIP, abra **index.html**. Se quiser mudar de idioma, selecione **English**.
 
-## AI customer service
-
-Build a test plan for WhatsApp, web and phone with a handover to staff. Unzip and open **index.html** in a browser. Select English before loading the sample.
-
-**Check** — In the example, tick the last box, then clear the source. The plan should go back to requiring human review.
-
-[Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)
+[All resources](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.md) · [Todos os materiais](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
 ---
 
-Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)
+[WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · [Terms](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#english) · [Condições de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#português)

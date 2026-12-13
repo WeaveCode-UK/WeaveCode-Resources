@@ -1,6 +1,8 @@
 # Meça o tempo até um pedido ficar correto
 
-Extraia o ZIP e abra [index.html](../index.html) em um navegador atualizado. Use o exemplo ou preencha com os seus tempos. A página funciona localmente. Exporte o resultado antes de fechar.
+**[Baixar ZIP em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-pt-BR-1.1.0.zip)** · [Apresentação](README.md) · [English](../en/GUIDE.md)
+
+Extraia o ZIP e abra [index.html](../index.html#pt-BR) em um navegador atualizado. Use o exemplo ou preencha com os seus tempos. A página funciona localmente. Exporte o resultado antes de fechar.
 
 Faça dois pedidos de dificuldade parecida. Dite um no aplicativo que costuma usar e digite o outro. A ferramenta só mede o tempo. O microfone fica a cargo do seu aplicativo de ditado.
 

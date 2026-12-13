@@ -1,5 +1,7 @@
 # WeaveCode Skill Builder · Da conversa à primeira skill
 
+**[Baixar ZIP em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-pt-BR-1.1.0.zip)** · [Apresentação](README.md) · [English](../en/GUIDE.md)
+
 Escolha uma tarefa que você já ensinou duas vezes. Ao terminar, terá instruções que um agente pode seguir, um exemplo resolvido e uma forma de descobrir se a próxima versão melhorou.
 
 ## Faça o primeiro teste

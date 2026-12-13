@@ -1,17 +1,19 @@
-# Rehearse a customer handover
+# Test a handover from a bot to your team
 
-Extract the ZIP and open [index.html](../index.html) in a current browser. Select English, then load the example or enter fictional details. The page runs locally. Export results before closing.
+**[Download English ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-en-1.1.0.zip)** · [Overview](README.md) · [Português (Brasil)](../pt-BR/GUIDE.md)
 
-Choose one support request. Capture the condition to preserve, the trusted source and the person who can intervene. Select only available channels and controls.
+Extract the ZIP and open [index.html](../index.html#en) in a recent browser. If the page opens in Portuguese, select **English**. Use **Load a sample** or describe a fictional request. The tool runs offline. Save your test plan before closing the page.
 
-## Check the example
+Pick one customer request. Enter any conditions that must be met, where to check the facts and who can step in if something goes wrong. Tick only the channels and checks your team has available.
 
-1. Load the Thursday installation. A Friday visit must end before noon. Identity still needs checking. The initial output requires human review.
-2. Simulate an identity procedure with the last checkbox. The tool now suggests a dry run. Ticking a box cannot verify anyone’s identity.
-3. In a test calendar leave only a 30-minute Friday slot for a two-hour installation. The original booking must stand. Repeat the request by voice note and phone. A single owner should see the condition and the original booking.
-4. Remove the source. The tool should require human review again.
+## Try the installation example
 
-For each test record the actual result, what the customer heard and who is responsible for calling back. This planner generates a script. It never accesses messages, phone systems or calendars.
+1. Select **Load a sample**. A customer wants to move an installation from Thursday to Friday, but only if the team can finish **before noon on Friday**. Finishing at noon would be too late. The team still needs to check the customer’s identity, so the first result is **Human review required**.
+2. Tick the final box to simulate having a way to check identity and permission. The result changes to **Ready for a dry run**. The tick itself does not verify anyone’s identity.
+3. In a test calendar, leave only a 30-minute slot on Friday for a two-hour installation. The Thursday booking should stay in place. Repeat the request by voice note and phone. Correct the time halfway through the call. Check that the person taking over can see the latest time, the condition and the original appointment.
+4. Clear the field that identifies the source of the information. Check that the planner calls for human review again.
+
+For each test, record what happened, what the customer heard and who will call back. The planner creates a test plan for your team. It has no access to messages, phone systems or calendars.
 
 ---
 

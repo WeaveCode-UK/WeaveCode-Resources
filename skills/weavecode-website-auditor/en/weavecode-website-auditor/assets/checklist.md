@@ -24,6 +24,7 @@ Tick completed checks and record what happened. If access or evidence is missing
 ## 4. Contact
 
 - [ ] Identify the advertised destination, field labels, instructions and error messages available in test material.
+- [ ] Do the WhatsApp and phone buttons show the correct contact numbers for the business? Check the numbers displayed without starting a chat or making a call.
 - [ ] Where did the journey end? Separate “button visible”, “form opened”, “submission recorded”, “confirmation displayed” and “receipt verified”. For the last step, look for confirmation from the team using the same fictional reference.
 - [ ] If the main contact channel is unavailable, is there an identifiable alternative?
 
@@ -36,7 +37,7 @@ Tick completed checks and record what happened. If access or evidence is missing
 
 - [ ] Move through links and fields with Tab and Shift+Tab. Can you see the focus? Can you close the menu and continue? Stop before submitting data.
 - [ ] Zoom in and check whether the controls can still be read and used. Do errors and selected states make sense without relying on colour alone?
-- [ ] Check available labels and descriptions. Keep screen reader behaviour and contrast measurements open if untested.
+- [ ] Check available labels and descriptions. Mark screen reader behaviour and contrast as unverified if you did not test them.
 
 ## 7. Consistency
 

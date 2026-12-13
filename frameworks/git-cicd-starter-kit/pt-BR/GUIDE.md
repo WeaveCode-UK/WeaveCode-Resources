@@ -1,5 +1,7 @@
 # Da primeira falha ao pedido de revisão
 
+**[Baixar ZIP em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-pt-BR-1.1.0.zip)** · [Apresentação](README.md) · [English](../en/GUIDE.md)
+
 Uma visita começa às 10h e dura duas horas. A pessoa que marcou a visita pode ficar em casa até as 12h, inclusive. A agenda fictícia rejeita a visita. Sua tarefa é corrigir a regra, preservar o teste que revelou o erro e preparar a revisão.
 
 O Git guarda as versões locais. O GitHub hospeda repositórios e organiza revisões e verificações. As três primeiras etapas funcionam sem criar uma conta ou enviar arquivos.

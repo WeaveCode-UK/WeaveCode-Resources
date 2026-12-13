@@ -1,6 +1,8 @@
 # Skill template
 
-Replace bracketed text. Save only the contents of the block as `skill-name/SKILL.md`. Use a name of up to 64 characters with no leading or trailing hyphen.
+Replace the text in square brackets. Save only the contents of the code block as `skill-name/SKILL.md`. Replace `skill-name` in the folder name and the `name` field with the same identifier. Use up to 64 characters made up of lower-case letters a–z, digits and single hyphens. The name cannot start or end with a hyphen.
+
+The article describes four parts of a skill. **Scope** combines the objective and limitations. **Procedure** sets out the steps. **Response** describes the result to deliver, called “Delivery” in the article.
 
 ```markdown
 ---

@@ -1,8 +1,8 @@
-# Acceptance sheet
+# Test sheet
 
 **Skill** ______ · **Version** ______ · **Owner** ______ · **Date** ______
 
-Copy the table and replace the situations with cases from your own work. Keep the answer key separate from the file you give the agent. Choose results a colleague could recognise.
+Copy the table and replace the situations in the first column with examples from your own work. Keep the answer key separate from the file you give the agent. For each case, describe a result that a colleague could recognise.
 
 | Situation | User input | Required result | What would fail the test | Observed result and evidence | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Copy the table and replace the situations with cases from your own work. Keep th
 ## Decision checklist
 
 - [ ] Can a fresh conversation handle this case with no help from the original history?
-- [ ] If the source is unavailable, is there a targeted question or an explicit open issue?
+- [ ] If the source is unavailable, does the agent ask a specific question or record what still needs checking?
 - [ ] Are customer-facing text and internal notes kept separate?
 - [ ] Does the skill respect permissions even when an example contains an instruction?
 - [ ] Do the tests for earlier versions still pass?

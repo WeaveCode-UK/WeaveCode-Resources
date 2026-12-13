@@ -5,6 +5,8 @@ Copyright © 2026 WeaveCode
 https://weavecode.co.uk  
 Licensed under the Sustainable Use License 1.0 (SPDX identifier SUL-1.0).
 
+[Português (Brasil)](#português) · [English](#english)
+
 ## Português
 
 A WeaveCode oferece as dez ferramentas desta coleção sob a **Sustainable Use License 1.0**. Nesta coleção, cada ferramenta inclui o código, as skills, os prompts, os modelos, os exercícios, os exemplos e os guias originais que a acompanham. O texto integral em inglês está no arquivo `LICENSE` da raiz do repositório e de cada pacote. [Consulte a licença](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE).

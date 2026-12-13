@@ -3,7 +3,7 @@
     "article": "01",
     "slug": "skills-de-ia",
     "name": "WeaveCode Skill Builder",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -11,9 +11,9 @@
     ],
     "format": "skill",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/skills/weavecode-skill-builder",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.1.zip",
-    "sha256": "3cd1168c8b9c992232dc2100d7131c2c9600070fd5e48110f8271b1d08bc7063",
-    "bytes": 22242,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-pt-BR-1.1.0.zip",
+    "sha256": "294f05f831ad18b7793e473c72b708ac3504031c04b1357887317fafd1607483",
+    "bytes": 24279,
     "description": {
       "pt-BR": "Converta uma explicação por voz ou texto em uma skill com critérios de aceitação.",
       "en": "Turn a spoken or written explanation into an agent skill with acceptance checks."
@@ -32,6 +32,29 @@
         "button": "Baixar o criador de skills",
         "instructions": "Use em um chat de IA ou em um aplicativo compatível com skills.",
         "placement": "before-references"
+      },
+      "en": {
+        "title": "Create your first skill from a conversation",
+        "body": "Choose a task you’ve already explained twice. Tell the agent how you handle the hardest case and use the test sheet to spot any missing rules.",
+        "button": "Download the skill builder",
+        "instructions": "Use an AI chat or an app that supports skills.",
+        "placement": "before-references"
+      }
+    },
+    "pages": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-skill-builder/pt-BR/README.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-skill-builder/en/README.md"
+    },
+    "packages": {
+      "pt-BR": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-pt-BR-1.1.0.zip",
+        "sha256": "294f05f831ad18b7793e473c72b708ac3504031c04b1357887317fafd1607483",
+        "bytes": 24279
+      },
+      "en": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-en-1.1.0.zip",
+        "sha256": "aa7792279a078200f2f42b28f3986e99ef23bb742d05a512340f564d4adc4cf6",
+        "bytes": 24240
       }
     }
   },
@@ -39,7 +62,7 @@
     "article": "02",
     "slug": "parceria-tecnologica",
     "name": "WeaveCode Business Technology Assessment",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -47,12 +70,12 @@
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/business-technology-assessment",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-1.0.1.zip",
-    "sha256": "a8b3c844cbc227ede6d12629aab5e12742ded3f670e6b8ba331d26c56f0f6085",
-    "bytes": 14034,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-pt-BR-1.1.0.zip",
+    "sha256": "10703688389e60a97d419f8cb7722fa18a424c3f2ff15a63ed4d928b251ea4bc",
+    "bytes": 16331,
     "description": {
       "pt-BR": "Compare o tempo gasto em até três rotinas e escolha uma melhoria para experimentar.",
-      "en": "Compare three workloads and pick one improvement to try."
+      "en": "Compare up to three recurring tasks and choose one improvement to try."
     },
     "guide": {
       "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/business-technology-assessment/pt-BR/GUIDE.md",
@@ -68,6 +91,29 @@
         "button": "Baixar o diagnóstico de rotinas",
         "instructions": "Extraia o ZIP e abra index.html no navegador. Funciona offline.",
         "placement": "end"
+      },
+      "en": {
+        "title": "Which task takes up the most time in your business?",
+        "body": "Enter how often each task comes up and how many minutes it takes. The tool calculates your monthly workload and suggests a first experiment.",
+        "button": "Download the task assessment",
+        "instructions": "Unzip the file and open index.html in your browser. It works offline.",
+        "placement": "end"
+      }
+    },
+    "pages": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/business-technology-assessment/pt-BR/README.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/business-technology-assessment/en/README.md"
+    },
+    "packages": {
+      "pt-BR": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-pt-BR-1.1.0.zip",
+        "sha256": "10703688389e60a97d419f8cb7722fa18a424c3f2ff15a63ed4d928b251ea4bc",
+        "bytes": 16331
+      },
+      "en": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/02-business-technology-assessment-en-1.1.0.zip",
+        "sha256": "9f16b107ad32d4a0620006021c2b3c7b864d5047cfb46c13f7b7ed9b616222a2",
+        "bytes": 16273
       }
     }
   },
@@ -75,7 +121,7 @@
     "article": "03",
     "slug": "evolucao-ia-na-programacao",
     "name": "WeaveCode AI Engineering Starter Kit",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -83,9 +129,9 @@
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/ai-engineering-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-1.0.1.zip",
-    "sha256": "3686f57cb9b7df80f7d836ad51a29c5f152be6192541941e1e6a3b7c4c653abc",
-    "bytes": 22237,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-pt-BR-1.1.0.zip",
+    "sha256": "fe0c96f1af15eff3513683b486b444744c0181044ee772d001aa2992636c64ef",
+    "bytes": 24289,
     "description": {
       "pt-BR": "Planeje, implemente e revise uma regra de frete com nove testes.",
       "en": "Plan, implement and review a delivery rule with nine tests."
@@ -104,6 +150,29 @@
         "button": "Baixar o exercício de frete",
         "instructions": "O roteiro pode ser lido sem instalar nada. O exercício usa Python 3.9 ou superior.",
         "placement": "end"
+      },
+      "en": {
+        "title": "Does free delivery from R$500 include an order of exactly R$500?",
+        "body": "The shop promises free delivery, but the basket still adds R$15 at the threshold. Agree the rule, ask AI for a fix and check it in a separate session with nine tests.",
+        "button": "Download the delivery exercise",
+        "instructions": "Read the guide without installing anything. The exercise requires Python 3.9 or later.",
+        "placement": "end"
+      }
+    },
+    "pages": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/ai-engineering-starter-kit/pt-BR/README.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/ai-engineering-starter-kit/en/README.md"
+    },
+    "packages": {
+      "pt-BR": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-pt-BR-1.1.0.zip",
+        "sha256": "fe0c96f1af15eff3513683b486b444744c0181044ee772d001aa2992636c64ef",
+        "bytes": 24289
+      },
+      "en": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-en-1.1.0.zip",
+        "sha256": "ea4007365c6b0aacaf95cb6a847dec42362de0aff3f09a2509dab42825a672b1",
+        "bytes": 24232
       }
     }
   },
@@ -111,7 +180,7 @@
     "article": "04",
     "slug": "avaliar-site-com-ia",
     "name": "WeaveCode Website Auditor",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -119,12 +188,12 @@
     ],
     "format": "skill",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/skills/weavecode-website-auditor",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-1.0.1.zip",
-    "sha256": "495e4c849b9a169df23fd5dac65936b34722635510c0cd6b6033ce6baea05bf2",
-    "bytes": 23002,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-pt-BR-1.1.0.zip",
+    "sha256": "aa3fee318569b1566c5ced4468c5039a0a27058dea9ee8a89e5db31f3e275fd0",
+    "bytes": 25236,
     "description": {
       "pt-BR": "Avalie a navegação e a jornada de contato e entregue um relatório com evidências.",
-      "en": "Review navigation and contact journeys and produce an evidence-based report."
+      "en": "Review navigation and the steps to get in touch, then write up your findings."
     },
     "guide": {
       "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-website-auditor/pt-BR/GUIDE.md",
@@ -140,6 +209,29 @@
         "button": "Baixar o auditor de sites",
         "instructions": "Use a lista manualmente ou leve a skill ao seu agente de IA.",
         "placement": "before-references"
+      },
+      "en": {
+        "title": "Can customers request a quote on their phone?",
+        "body": "Explore the site as a first-time visitor. Use the checklist and report template to separate the obstacles you saw from the questions you still need to test with your team.",
+        "button": "Download the website auditor",
+        "instructions": "Use the checklist yourself or give the skill to your AI agent.",
+        "placement": "before-references"
+      }
+    },
+    "pages": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-website-auditor/pt-BR/README.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/skills/weavecode-website-auditor/en/README.md"
+    },
+    "packages": {
+      "pt-BR": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-pt-BR-1.1.0.zip",
+        "sha256": "aa3fee318569b1566c5ced4468c5039a0a27058dea9ee8a89e5db31f3e275fd0",
+        "bytes": 25236
+      },
+      "en": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/04-weavecode-website-auditor-en-1.1.0.zip",
+        "sha256": "af2a37096d6318d2d4091017e6a703e1ba4ea448cd571042b1b05f3f9996d094",
+        "bytes": 25173
       }
     }
   },
@@ -147,7 +239,7 @@
     "article": "05",
     "slug": "infraestrutura-vps-deploy-com-ia",
     "name": "WeaveCode VPS Starter Kit",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -155,12 +247,12 @@
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/vps-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-1.0.1.zip",
-    "sha256": "5555f4b645195f50a9ca6cf1e13708b9cebb9739adbf61e543f77d2a325fc2a6",
-    "bytes": 24985,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-pt-BR-1.1.0.zip",
+    "sha256": "eecbbc823dd37a21af3045030a1fe6505c7aefadd55a3d8a952d40e12861da60",
+    "bytes": 26864,
     "description": {
       "pt-BR": "Revise evidências de operação e recuperação com um diagnóstico local em JSON.",
-      "en": "Review operations and recovery evidence with a local JSON check."
+      "en": "Check how well you can document operations and recovery with a local diagnostic tool."
     },
     "guide": {
       "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/vps-starter-kit/pt-BR/GUIDE.md",
@@ -176,6 +268,29 @@
         "button": "Baixar o kit de revisão da VPS",
         "instructions": "O diagnóstico roda localmente com Python 3.9 ou superior, sem acesso ao servidor.",
         "placement": "before-references"
+      },
+      "en": {
+        "title": "What could you recover if your VPS stopped working now?",
+        "body": "A fictional shop can afford to lose up to an hour of orders, but its last usable backup is 90 minutes old. Review the findings and fill in the decision sheet for your own business.",
+        "button": "Download the VPS review kit",
+        "instructions": "The check runs locally with Python 3.9 or later, without connecting to your server.",
+        "placement": "before-references"
+      }
+    },
+    "pages": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/vps-starter-kit/pt-BR/README.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/vps-starter-kit/en/README.md"
+    },
+    "packages": {
+      "pt-BR": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-pt-BR-1.1.0.zip",
+        "sha256": "eecbbc823dd37a21af3045030a1fe6505c7aefadd55a3d8a952d40e12861da60",
+        "bytes": 26864
+      },
+      "en": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/05-vps-starter-kit-en-1.1.0.zip",
+        "sha256": "2a453ca00b0bdae7d994f71995f1935c9bcb8e7fe84602823b248191f4778325",
+        "bytes": 26835
       }
     }
   },
@@ -183,7 +298,7 @@
     "article": "06",
     "slug": "esteiras-de-agentes-de-ia",
     "name": "WeaveCode Agent Pipeline Starter Kit",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -191,12 +306,12 @@
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/agent-pipeline-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-1.1.1.zip",
-    "sha256": "df9fd13d575d282a09efe7d5d1886e6bf6f4d836a268f6e9c01a32137168a3ca",
-    "bytes": 68100,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-pt-BR-1.2.0.zip",
+    "sha256": "0692373d1327bdfa53cbba4a42efb855d983ace28ca2136685094b892b2e1148",
+    "bytes": 71150,
     "description": {
       "pt-BR": "Rode uma esteira com um orquestrador em Python. O script distribui tarefas, pede revisão e refaz só o que falhou. O exemplo funciona sem IA.",
-      "en": "Run a Python orchestrator that schedules tasks, requests reviews and retries only failed work. The example runs without AI."
+      "en": "Run a Python orchestrator that assigns tasks, requests reviews and retries failed tasks."
     },
     "guide": {
       "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/agent-pipeline-starter-kit/pt-BR/GUIDE.md",
@@ -212,6 +327,29 @@
         "button": "Baixar o orquestrador e as seis skills",
         "instructions": "Extraia o ZIP e abra o guia em português. O exemplo usa Python 3.9 ou superior e funciona offline, sem chave de API.",
         "placement": "before-references"
+      },
+      "en": {
+        "title": "Who coordinates the pipeline when a script runs it?",
+        "body": "A fictional shop gets the delivery charge wrong, but the message in the basket is correct. Watch how the script reruns just the failed task. The queue, review and recovery work without AI. The kit includes six skills and instructions for connecting your own agents.",
+        "button": "Download the orchestrator and six skills",
+        "instructions": "Unzip the file and open the English guide. The example runs offline with Python 3.9 or later. You won’t need an API key.",
+        "placement": "before-references"
+      }
+    },
+    "pages": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/agent-pipeline-starter-kit/pt-BR/README.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/agent-pipeline-starter-kit/en/README.md"
+    },
+    "packages": {
+      "pt-BR": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-pt-BR-1.2.0.zip",
+        "sha256": "0692373d1327bdfa53cbba4a42efb855d983ace28ca2136685094b892b2e1148",
+        "bytes": 71150
+      },
+      "en": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/06-agent-pipeline-starter-kit-en-1.2.0.zip",
+        "sha256": "48a53f22176f201a749d12ab9192b2af61ffc2b566d0b930dae35e2ec7d9410b",
+        "bytes": 71109
       }
     }
   },
@@ -219,7 +357,7 @@
     "article": "07",
     "slug": "git-github-cicd",
     "name": "WeaveCode Git & CI/CD Starter Kit",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -227,12 +365,12 @@
     ],
     "format": "kit",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/frameworks/git-cicd-starter-kit",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-1.0.1.zip",
-    "sha256": "042d3db5ff75f22c165faeb6b018f43b1696f5f9f375a62dbcd2c765ab797d56",
-    "bytes": 24758,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-pt-BR-1.1.0.zip",
+    "sha256": "c39978df5d5e7b5b397e00f63b8f660bd2667f0798e96fdd8101ae6c2e4ea4bf",
+    "bytes": 27025,
     "description": {
       "pt-BR": "Reproduza uma falha em uma agenda, aplique a correção e ensaie a revisão e a entrega.",
-      "en": "Reproduce a booking failure, apply the fix and rehearse review and delivery."
+      "en": "Reproduce a booking failure, apply the fix and practise reviewing changes with Git."
     },
     "guide": {
       "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/git-cicd-starter-kit/pt-BR/GUIDE.md",
@@ -248,6 +386,29 @@
         "button": "Baixar o kit de Git e CI/CD",
         "instructions": "Use Git 2.28 ou superior e Python 3.9 ou superior. O exercício começa no seu computador.",
         "placement": "replace-kit-announcement"
+      },
+      "en": {
+        "title": "Fix a booking error with Git",
+        "body": "A two-hour visit starts at 10 am and can finish at noon. Why does the calendar reject it? Reproduce the issue, fix the rule and run four tests in a separate copy. The kit includes a review skill, a pull request template and two sample workflows.",
+        "button": "Download the Git and CI/CD kit",
+        "instructions": "Start on your computer with Git 2.28 or later and Python 3.9 or later.",
+        "placement": "replace-kit-announcement"
+      }
+    },
+    "pages": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/git-cicd-starter-kit/pt-BR/README.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/frameworks/git-cicd-starter-kit/en/README.md"
+    },
+    "packages": {
+      "pt-BR": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-pt-BR-1.1.0.zip",
+        "sha256": "c39978df5d5e7b5b397e00f63b8f660bd2667f0798e96fdd8101ae6c2e4ea4bf",
+        "bytes": 27025
+      },
+      "en": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/07-git-cicd-starter-kit-en-1.1.0.zip",
+        "sha256": "3594dc5ea617fa31c40257ab67b44990159878dacbbf915b0d4def482aad1018",
+        "bytes": 26976
       }
     }
   },
@@ -255,7 +416,7 @@
     "article": "08",
     "slug": "atendimento-com-ia",
     "name": "WeaveCode Customer Service Planner",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -263,12 +424,12 @@
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/customer-service-planner",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-1.0.1.zip",
-    "sha256": "cf7df5e6f6544ad0a6a66c70b731704fc7c0b7448852d0ccd7cce6a6a9e7ece8",
-    "bytes": 14259,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-pt-BR-1.1.0.zip",
+    "sha256": "b845d9dd8e33ad389cbc0a439aed2326c67852c13b564c9400cdd7b5a81848d0",
+    "bytes": 16695,
     "description": {
       "pt-BR": "Monte um roteiro de teste para WhatsApp, site e telefone com passagem para uma pessoa.",
-      "en": "Build a test plan for WhatsApp, web and phone with a handover to staff."
+      "en": "Build a test plan for WhatsApp, web and phone with a handover to a person."
     },
     "guide": {
       "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/customer-service-planner/pt-BR/GUIDE.md",
@@ -284,6 +445,29 @@
         "button": "Baixar o planejador de atendimento",
         "instructions": "Extraia o ZIP e abra index.html no navegador. O roteiro funciona offline e não acessa a agenda.",
         "placement": "end"
+      },
+      "en": {
+        "title": "What happens when a customer switches channels?",
+        "body": "A customer only wants to reschedule Thursday’s visit if the team can finish before noon on Friday. Test all three channels and find out who takes over if no appointment is available.",
+        "button": "Download the customer service planner",
+        "instructions": "Unzip the file and open index.html in your browser. The exercise works offline and does not access your calendar.",
+        "placement": "end"
+      }
+    },
+    "pages": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/customer-service-planner/pt-BR/README.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/customer-service-planner/en/README.md"
+    },
+    "packages": {
+      "pt-BR": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-pt-BR-1.1.0.zip",
+        "sha256": "b845d9dd8e33ad389cbc0a439aed2326c67852c13b564c9400cdd7b5a81848d0",
+        "bytes": 16695
+      },
+      "en": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/08-customer-service-planner-en-1.1.0.zip",
+        "sha256": "9f03dfc5e1f18885b322375d9b0b7b21794714891e32472b159c0ebfe357542a",
+        "bytes": 16651
       }
     }
   },
@@ -291,7 +475,7 @@
     "article": "09",
     "slug": "voz-como-interface",
     "name": "WeaveCode Voice vs Keyboard",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -299,9 +483,9 @@
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/voice-vs-keyboard",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-1.0.1.zip",
-    "sha256": "376406d53257a6e22d9072c9b4a415b72e13c3086f57c7443fb94c1d82f7cfac",
-    "bytes": 13874,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-pt-BR-1.1.0.zip",
+    "sha256": "eed4619dfeb3b28178461ff286634c5f4c96cbc33e543926106327cdcab30c90",
+    "bytes": 16206,
     "description": {
       "pt-BR": "Cronometre ditado e digitação, incluindo o tempo para revisar e corrigir.",
       "en": "Time dictation and typing, including review and correction."
@@ -320,6 +504,29 @@
         "button": "Baixar o comparador de voz e teclado",
         "instructions": "Extraia o ZIP e abra index.html no navegador. Use o ditado do seu aplicativo e anote os tempos em segundos. O comparador não grava áudio.",
         "placement": "end"
+      },
+      "en": {
+        "title": "Is dictation still faster after corrections?",
+        "body": "Time how long it takes to write and review the request with each method. Include the time to fix a name, a date or a missing “not”. Compare the totals once both requests are correct.",
+        "button": "Download the voice and keyboard comparison",
+        "instructions": "Unzip the file and open index.html in your browser. Dictate using your own app and note the times in seconds. The comparison tool does not record audio.",
+        "placement": "end"
+      }
+    },
+    "pages": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/voice-vs-keyboard/pt-BR/README.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/voice-vs-keyboard/en/README.md"
+    },
+    "packages": {
+      "pt-BR": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-pt-BR-1.1.0.zip",
+        "sha256": "eed4619dfeb3b28178461ff286634c5f4c96cbc33e543926106327cdcab30c90",
+        "bytes": 16206
+      },
+      "en": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/09-voice-vs-keyboard-en-1.1.0.zip",
+        "sha256": "c77d6a7fa3de0da2d2b302103610e7163b134a8ddfb7105f134d5443846e7980",
+        "bytes": 16155
       }
     }
   },
@@ -327,7 +534,7 @@
     "article": "10",
     "slug": "descomplicando-ia-para-iniciantes",
     "name": "WeaveCode First AI Prompt",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "published",
     "languages": [
       "pt-BR",
@@ -335,9 +542,9 @@
     ],
     "format": "html",
     "page": "https://github.com/WeaveCode-UK/WeaveCode-Resources/tree/main/templates/first-ai-prompt",
-    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-1.0.1.zip",
-    "sha256": "e4f6f1194620d44e3b1158e712ff08f3facc3c1783e9a63ae1328e9fa7857c60",
-    "bytes": 13723,
+    "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-pt-BR-1.1.0.zip",
+    "sha256": "9812b79ce42ac45ba3a7e294b7c95d18a4597f86b6eabf6563a3588eb236b806",
+    "bytes": 15893,
     "description": {
       "pt-BR": "Transforme uma tarefa em um pedido pronto para revisar e levar ao seu chat.",
       "en": "Turn a task into a prompt you can review and take to your chat."
@@ -356,6 +563,29 @@
         "button": "Baixar o montador de pedidos",
         "instructions": "Extraia o ZIP e abra index.html no navegador. Só você decide se quer copiar o pedido para um chat.",
         "placement": "end"
+      },
+      "en": {
+        "title": "Write your first AI prompt",
+        "body": "Select the sample order and check the reply. Does it mention the R$180 price and closing time? Does it leave room to check availability? Then replace the example with a task of your own.",
+        "button": "Download the prompt builder",
+        "instructions": "Unzip the file and open index.html in your browser. You decide whether to copy the prompt into a chat.",
+        "placement": "end"
+      }
+    },
+    "pages": {
+      "pt-BR": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/first-ai-prompt/pt-BR/README.md",
+      "en": "https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/templates/first-ai-prompt/en/README.md"
+    },
+    "packages": {
+      "pt-BR": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-pt-BR-1.1.0.zip",
+        "sha256": "9812b79ce42ac45ba3a7e294b7c95d18a4597f86b6eabf6563a3588eb236b806",
+        "bytes": 15893
+      },
+      "en": {
+        "download": "https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/10-first-ai-prompt-en-1.1.0.zip",
+        "sha256": "4f3de4072aa917da932079530c891f90c02da4857126e942c51e368a2c42c3e8",
+        "bytes": 15818
       }
     }
   }

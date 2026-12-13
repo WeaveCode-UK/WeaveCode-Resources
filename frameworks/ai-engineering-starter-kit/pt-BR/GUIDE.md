@@ -1,5 +1,7 @@
 # Da regra do balcão ao teste de aceite
 
+**[Baixar ZIP em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/03-ai-engineering-starter-kit-pt-BR-1.1.0.zip)** · [Apresentação](README.md) · [English](../en/GUIDE.md)
+
 Uma loja promete frete grátis a partir de R$ 500. Uma cliente chega a R$ 500 exatos e vê R$ 15 de frete. O dono pede “conserta o preço”. Como garantir que o agente ajuste a regra certa sem mudar o preço dos produtos?
 
 Este exercício ensina a combinar uma mudança pequena, observar uma falha e pedir uma revisão independente. Se você cuida do negócio, use o quadro e o [registro de entrega](RECORD.md) com quem desenvolve o sistema. Quem quiser testar o exemplo precisa de Python 3.9 ou superior. Tudo roda localmente, sem pacotes externos.

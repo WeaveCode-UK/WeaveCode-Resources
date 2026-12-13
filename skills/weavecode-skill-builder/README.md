@@ -1,23 +1,16 @@
 # WeaveCode Skill Builder
 
-**01 · 1.0.1** · [Download ZIP](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-1.0.1.zip) · [PT-BR](pt-BR/GUIDE.md) · [English](en/GUIDE.md)
+**[English](en/README.md)** · **[Português (Brasil)](pt-BR/README.md)**
 
-## Skills de IA
+| 01 · v1.1.0 | Skill Builder | ZIP |
+| --- | --- | --- |
+| [English](en/README.md) | Turn a spoken or written explanation into an agent skill with acceptance checks. | [Download in English](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-en-1.1.0.zip) |
+| [Português (Brasil)](pt-BR/README.md) | Converta uma explicação por voz ou texto em uma skill com critérios de aceitação. | [Baixar em português](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-pt-BR-1.1.0.zip) |
 
-Converta uma explicação por voz ou texto em uma skill com critérios de aceitação. Extraia o ZIP e escolha uma das duas edições. Leia o guia antes de importar a pasta da skill ou de anexar os arquivos a um chat.
+[English guide](en/GUIDE.md) · [Guia em português](pt-BR/GUIDE.md)
 
-**Verificação** — Teste um caso comum e uma exceção da ficha e veja se a skill pede os dados ausentes antes de agir.
-
-[Aviso de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Catálogo em português](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
-
-## AI skills
-
-Turn a spoken or written explanation into an agent skill with acceptance checks. Extract the ZIP and choose one edition. Read the guide before importing the skill directory or attaching files in a chat.
-
-**Check** — Try one routine case and one exception from the worksheet and check whether the skill asks for missing information before acting.
-
-[Usage notice](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md) · [Resource catalogue](https://github.com/WeaveCode-UK/WeaveCode-Resources)
+[All resources](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.md) · [Todos os materiais](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/README.pt-BR.md)
 
 ---
 
-Originally created by [WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE)
+[WeaveCode](https://weavecode.co.uk) · Copyright © 2026 WeaveCode · [SUL-1.0](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/LICENSE) · [Terms](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#english) · [Condições de uso](https://github.com/WeaveCode-UK/WeaveCode-Resources/blob/main/docs/licensing/NOTICE.md#português)
