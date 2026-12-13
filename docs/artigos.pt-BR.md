@@ -2,7 +2,9 @@
 
 **Português (Brasil)** · [English](articles.en.md) · [Catálogo](../README.pt-BR.md) · [Links dos dez artigos](links.md#português) · [Licença](../LICENSE)
 
-Para o texto do bloco, use os campos `title`, `body` e `instructions` de `cta["pt-BR"]` em [catalog.json](../catalog.json). Mostre os dois links no bloco atual, com português primeiro. O texto de `cta["pt-BR"].button` serve para baixar o ZIP diretamente. Cada página do GitHub já oferece essa opção.
+Para o texto do bloco, use os campos `title`, `body` e `instructions` de `cta["pt-BR"]` em [catalog.json](../catalog.json). No início e no fim do artigo, mostre **Português (Brasil)** e **English** com os links de `pages`. Reserve os links de download direto abaixo para o GitHub.
+
+No bloco final, convide o leitor a apoiar o projeto se o material tiver sido útil. O link [Dê uma estrela no GitHub](https://github.com/WeaveCode-UK/WeaveCode-Resources/) abre o repositório, onde o leitor pode clicar em **Star**.
 
 O campo `placement` indica a posição do bloco. Use `before-references` antes das referências, `end` ao fim do texto e `replace-kit-announcement` no lugar do anúncio do kit. Se o anúncio do artigo 07 já tiver saído, coloque o bloco antes das referências. Mantenha um bloco por artigo.
 

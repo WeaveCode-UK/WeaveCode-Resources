@@ -4,6 +4,8 @@
 
 Escolha um material para ler o guia ou baixe o ZIP em português. Cada pacote inclui os dois idiomas. Depois de extrair, abra **README.md**. Nos materiais 02, 08, 09 e 10, você pode abrir **index.html** direto no navegador. Essas quatro ferramentas iniciam em português e funcionam offline.
 
+Algum material facilitou seu trabalho? Clique em **Star** no topo deste repositório para apoiar o projeto.
+
 | Artigo | Material | O que você pode fazer | Download |
 | --- | --- | --- | --- |
 | 01 | [Criador de skills](skills/weavecode-skill-builder/pt-BR/README.md) | Converta uma explicação por voz ou texto em uma skill com critérios de aceitação. | [ZIP 01](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-pt-BR-1.1.0.zip) |

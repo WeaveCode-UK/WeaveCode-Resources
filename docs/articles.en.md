@@ -2,7 +2,9 @@
 
 **English** · [Português (Brasil)](artigos.pt-BR.md) · [Catalogue](../README.md) · [All article links](links.md#english) · [Licence](../LICENSE)
 
-Use `cta.en.title`, `body` and `instructions` from [catalog.json](../catalog.json) for each resource card. Show both language links in the existing card, with English first. The download label in `cta.en.button` is for a direct ZIP download. Each GitHub page already offers one.
+Use `cta.en.title`, `body` and `instructions` from [catalog.json](../catalog.json) for each resource card. At the start and end of the article, link **English** and **Português (Brasil)** to the URLs in `pages`. Keep the direct download links below on GitHub.
+
+In the final card, invite readers to support the project if the resource helped them. The [Star the project on GitHub](https://github.com/WeaveCode-UK/WeaveCode-Resources/) link opens the repository, where readers can select **Star**.
 
 Use `placement` to put the card before the references (`before-references`), at the end of the article (`end`) or in place of the kit announcement (`replace-kit-announcement`). If the announcement in article 07 is gone, place the card before the references. Keep one card per article.
 

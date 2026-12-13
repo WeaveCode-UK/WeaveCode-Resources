@@ -4,6 +4,8 @@
 
 Choose a resource to read its guide or download the English ZIP. Each download includes both languages. Open **README.md** after extraction. For 02, 08, 09 and 10, you can open **index.html** straight away in your browser. These four tools start in English and work offline.
 
+Did a resource help you? Select **Star** at the top of this repository to support the project.
+
 | Article | Resource | What you can do | Download |
 | --- | --- | --- | --- |
 | 01 | [Skill Builder](skills/weavecode-skill-builder/en/README.md) | Turn a spoken or written explanation into an agent skill with acceptance checks. | [ZIP 01](https://raw.githubusercontent.com/WeaveCode-UK/WeaveCode-Resources/main/downloads/01-weavecode-skill-builder-en-1.1.0.zip) |
